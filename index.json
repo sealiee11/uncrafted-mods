@@ -160,5 +160,51 @@
   "size": 15561721,
   "sha256": "345d3ef469314a09f1f53d9ddd82c302087d64e6ed7a96b7cbf5ac11370bf600",
   "file": "3dd2b0469ef1a204/zoomify-60434980.uncmod"
+ },
+ {
+  "id": "33d2260fb036fcaa1b5c",
+  "base": "3dd2b0469ef1a204",
+  "versions": [
+   "JlOaVcRt",
+   "ttRU5elY",
+   "PBs6hru1"
+  ],
+  "at": 1798616862917,
+  "seconds": 218,
+  "mods": [
+   {
+    "project": "xv94TkTM",
+    "slug": "controlling",
+    "name": "Controlling",
+    "summary": "Adds a search bar to the Key-Bindings menu",
+    "icon": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp",
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Controlling"
+   }
+  ],
+  "libraries": [
+   {
+    "project": "fuuu3xnx",
+    "slug": "searchables",
+    "name": "Searchables",
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/searchables"
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api"
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "size": 15145668,
+  "sha256": "66d05339813e0f92c9eb99b42bc011655c7465b4d34a5551161722229dc78d50",
+  "file": "3dd2b0469ef1a204/controlling-33d2260f.uncmod"
  }
 ]
