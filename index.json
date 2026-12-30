@@ -29,5 +29,109 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-67d08c27bbf4215df0c7/netherite-instamine.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-67d08c27bbf4215df0c7/netherite-instamine.2.uncmod"
   ]
+ },
+ {
+  "id": "720a8efc6a7275ec7791",
+  "base": "b3b0816173913276",
+  "versions": [
+   "xV4m3YdH",
+   "8CDZT4bq",
+   "vOtUnmZZ",
+   "grGye6UL",
+   "FFM7lJli",
+   "PBs6hru1",
+   "QlKFQWl8",
+   "2j9AnLrn"
+  ],
+  "at": 1798663360193,
+  "seconds": 1761,
+  "mods": [
+   {
+    "project": "nfn13YXA",
+    "slug": "rei",
+    "name": "Roughly Enough Items (REI)",
+    "summary": "Clean and Customizable. Alternative to Just Enough Items/JEI.",
+    "icon": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp",
+    "version": "26.4.827+fabric",
+    "license": "MIT",
+    "source": "https://github.com/shedaniel/RoughlyEnoughItems",
+    "fabric": "roughlyenoughitems"
+   },
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads"
+   },
+   {
+    "project": "joEfVgkn",
+    "slug": "carry-on",
+    "name": "Carry On",
+    "summary": "Carry On allows you to pick up Tile Entities and Mobs and carry them around!",
+    "icon": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
+    "version": "2.13.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Tschipp/CarryOn",
+    "fabric": "carryon"
+   },
+   {
+    "project": "bEpr0Arc",
+    "slug": "litematica",
+    "name": "Litematica",
+    "summary": "A client-side schematic mod with extra features for creative mode work",
+    "icon": "https://cdn.modrinth.com/data/bEpr0Arc/25b5529d7a3b030ac136a6ce879d8ed2a1aa4a8d.png",
+    "version": "0.30.3",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/sakura-ryoko/litematica",
+    "fabric": "litematica"
+   }
+  ],
+  "libraries": [
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/"
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api"
+   },
+   {
+    "project": "lhGA9TYQ",
+    "slug": "architectury-api",
+    "name": "Architectury API",
+    "version": "23.3.6+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/architectury/architectury"
+   },
+   {
+    "project": "GcWjdA9I",
+    "slug": "malilib",
+    "name": "MaLiLib",
+    "version": "0.31.2",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/maruohon/malilib/"
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "size": 32204726,
+  "sha256": "549f0e03e2a66376a2a9e452254c57f8186c8998595bae4f8e77ceb6bf867d61",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-720a8efc6a7275ec7791/rei-chat-heads-carry-on-litematica.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-720a8efc6a7275ec7791/rei-chat-heads-carry-on-litematica.2.uncmod"
+  ]
  }
 ]
