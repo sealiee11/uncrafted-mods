@@ -1,264 +1,33 @@
 [
  {
-  "id": "be64f5360230fbc1ce96",
-  "base": "3dbad8ee636a785e",
-  "at": 1798610940363,
-  "seconds": 175,
-  "mods": [
-   {
-    "project": "aC3cM3Vq",
-    "slug": "mouse-tweaks",
-    "name": "Mouse Tweaks",
-    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
-    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
-    "version": "26.4-2.32-fabric",
-    "license": "BSD-3-Clause",
-    "source": "https://github.com/YaLTeR/MouseTweaks"
-   }
-  ],
-  "libraries": [
-   {
-    "project": "P7dR8mSH",
-    "slug": "fabric-api",
-    "name": "Fabric API",
-    "version": "0.170.1+26.4.1",
-    "license": "Apache-2.0",
-    "source": "https://github.com/FabricMC/fabric-api"
-   }
-  ],
-  "world": false,
-  "leftOut": 0,
-  "size": 15058931,
-  "sha256": "b55aa1da75826f54fd8afa12b1f2942ae7d39ccede96eac970d2587ef6659b9f",
-  "file": "3dbad8ee636a785e/mouse-tweaks-be64f536.uncmod"
- },
- {
-  "id": "ea5f4c6d295a5126f83e",
-  "base": "dd2d0619d32a4922",
-  "at": 1798610940363,
-  "seconds": 175,
-  "mods": [
-   {
-    "project": "aC3cM3Vq",
-    "slug": "mouse-tweaks",
-    "name": "Mouse Tweaks",
-    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
-    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
-    "version": "26.4-2.32-fabric",
-    "license": "BSD-3-Clause",
-    "source": "https://github.com/YaLTeR/MouseTweaks"
-   }
-  ],
-  "libraries": [
-   {
-    "project": "P7dR8mSH",
-    "slug": "fabric-api",
-    "name": "Fabric API",
-    "version": "0.170.1+26.4.1",
-    "license": "Apache-2.0",
-    "source": "https://github.com/FabricMC/fabric-api"
-   }
-  ],
-  "world": false,
-  "leftOut": 0,
-  "size": 15058931,
-  "sha256": "343dbf8fcf5a2beaa8899168b6fe93df4896c28f037262f3684e507378ccc09c",
+  "id": "67d08c27bbf4215df0c7",
+  "base": "b3b0816173913276",
   "versions": [
-   "pzdze2tj",
-   "PBs6hru1"
+   "V7ox8cGL"
   ],
-  "file": "dd2d0619d32a4922/mouse-tweaks-ea5f4c6d.uncmod"
- },
- {
-  "id": "af9c04d80a4c38fba69b",
-  "base": "3dd2b0469ef1a204",
-  "versions": [
-   "pzdze2tj",
-   "PBs6hru1"
-  ],
-  "at": 1798612211698,
-  "seconds": 195,
+  "at": 1798661474611,
+  "seconds": 587,
   "mods": [
    {
-    "project": "aC3cM3Vq",
-    "slug": "mouse-tweaks",
-    "name": "Mouse Tweaks",
-    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
-    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
-    "version": "26.4-2.32-fabric",
-    "license": "BSD-3-Clause",
-    "source": "https://github.com/YaLTeR/MouseTweaks"
-   }
-  ],
-  "libraries": [
-   {
-    "project": "P7dR8mSH",
-    "slug": "fabric-api",
-    "name": "Fabric API",
-    "version": "0.170.1+26.4.1",
-    "license": "Apache-2.0",
-    "source": "https://github.com/FabricMC/fabric-api"
-   }
-  ],
-  "world": false,
-  "leftOut": 0,
-  "size": 15052477,
-  "sha256": "189b11eaf4637137a6e9f550b9202d5c430cc3fc7f17c98f970170239cddd57e",
-  "file": "3dd2b0469ef1a204/mouse-tweaks-af9c04d8.uncmod"
- },
- {
-  "id": "604349806c3b225ffca6",
-  "base": "3dd2b0469ef1a204",
-  "versions": [
-   "4zz5dAAC",
-   "PBs6hru1",
-   "f3Fh91cl",
-   "5gm6MHc3"
-  ],
-  "at": 1798616047600,
-  "seconds": 268,
-  "mods": [
-   {
-    "project": "w7ThoJFB",
-    "slug": "zoomify",
-    "name": "Zoomify (Zoom)",
-    "summary": "A zoom mod with infinite customizability.",
-    "icon": "https://cdn.modrinth.com/data/w7ThoJFB/e2de67a0bfb9e8aa2347982ab3ec5463f26cca31_96.webp",
-    "version": "2.17.2+mc26.4",
-    "license": "LGPL-3.0-only",
-    "source": "https://github.com/isXander/Zoomify"
-   }
-  ],
-  "libraries": [
-   {
-    "project": "P7dR8mSH",
-    "slug": "fabric-api",
-    "name": "Fabric API",
-    "version": "0.170.1+26.4.1",
-    "license": "Apache-2.0",
-    "source": "https://github.com/FabricMC/fabric-api"
-   },
-   {
-    "project": "1eAoo2KR",
-    "slug": "yacl",
-    "name": "YetAnotherConfigLib (YACL)",
-    "version": "3.9.12+26.4-fabric",
-    "license": "LGPL-3.0-or-later",
-    "source": "https://github.com/isXander/YetAnotherConfigLib"
-   },
-   {
-    "project": "Ha28R6CL",
-    "slug": "fabric-language-kotlin",
-    "name": "Fabric Language Kotlin",
-    "version": "1.14.4+kotlin.2.5.0",
-    "license": "Apache-2.0",
-    "source": "https://github.com/FabricMC/fabric-language-kotlin/"
-   }
-  ],
-  "world": false,
-  "leftOut": 0,
-  "size": 15561721,
-  "sha256": "345d3ef469314a09f1f53d9ddd82c302087d64e6ed7a96b7cbf5ac11370bf600",
-  "file": "3dd2b0469ef1a204/zoomify-60434980.uncmod"
- },
- {
-  "id": "33d2260fb036fcaa1b5c",
-  "base": "3dd2b0469ef1a204",
-  "versions": [
-   "JlOaVcRt",
-   "ttRU5elY",
-   "PBs6hru1"
-  ],
-  "at": 1798616862917,
-  "seconds": 218,
-  "mods": [
-   {
-    "project": "xv94TkTM",
-    "slug": "controlling",
-    "name": "Controlling",
-    "summary": "Adds a search bar to the Key-Bindings menu",
-    "icon": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp",
-    "version": "26.4.1",
+    "project": "c8sklsoI",
+    "slug": "netherite-instamine",
+    "name": "Netherite Instamine",
+    "summary": "Instamine deepslate, nether bricks, end stone, any wood type and more using Efficiency V and Haste II.",
+    "icon": "https://cdn.modrinth.com/data/c8sklsoI/b2af5ade5b841c529bc14bec54ee00ddff668f95.png",
+    "version": "1.0-mc26.4.1+mod",
     "license": "MIT",
-    "source": "https://github.com/jaredlll08/Controlling"
-   }
-  ],
-  "libraries": [
-   {
-    "project": "fuuu3xnx",
-    "slug": "searchables",
-    "name": "Searchables",
-    "version": "1.0.1",
-    "license": "MIT",
-    "source": "https://github.com/jaredlll08/searchables"
-   },
-   {
-    "project": "P7dR8mSH",
-    "slug": "fabric-api",
-    "name": "Fabric API",
-    "version": "0.170.1+26.4.1",
-    "license": "Apache-2.0",
-    "source": "https://github.com/FabricMC/fabric-api"
-   }
-  ],
-  "world": false,
-  "leftOut": 0,
-  "size": 15145668,
-  "sha256": "66d05339813e0f92c9eb99b42bc011655c7465b4d34a5551161722229dc78d50",
-  "file": "3dd2b0469ef1a204/controlling-33d2260f.uncmod"
- },
- {
-  "id": "284934eb1c1f56aedb6c",
-  "base": "3dd2b0469ef1a204",
-  "versions": [
-   "CGyl1P7E"
-  ],
-  "at": 1798617475072,
-  "seconds": 236,
-  "mods": [
-   {
-    "project": "ETlrkaYF",
-    "slug": "cubes-without-borders",
-    "name": "Cubes Without Borders",
-    "summary": "Allows you to play Minecraft in a borderless fullscreen window.",
-    "icon": "https://cdn.modrinth.com/data/ETlrkaYF/6c1711b4b788b5f25cc1e99ed8805aea94d9e167_96.webp",
-    "version": "5.0.1+26.3",
-    "license": "MIT",
-    "source": "https://github.com/Kira-NT/cubes-without-borders"
+    "source": "https://github.com/TheLokin/mc-packs",
+    "fabric": "netherite_instamine"
    }
   ],
   "libraries": [],
-  "world": false,
+  "world": true,
   "leftOut": 0,
-  "size": 15143127,
-  "sha256": "1d5f05c687043ea8cfdd4c8111a72b8251a4aeaed1d20667a6150ff15171c89f",
-  "file": "3dd2b0469ef1a204/cubes-without-borders-284934eb.uncmod"
- },
- {
-  "id": "5575a060f5cb310382da",
-  "base": "3dd2b0469ef1a204",
-  "versions": [
-   "8CDZT4bq"
-  ],
-  "at": 1798640761797,
-  "seconds": 217,
-  "mods": [
-   {
-    "project": "Wb5oqrBJ",
-    "slug": "chat-heads",
-    "name": "Chat Heads",
-    "summary": "See who you're chatting with!",
-    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
-    "version": "1.3.8",
-    "license": "MPL-2.0",
-    "source": "https://github.com/dzwdz/chat_heads"
-   }
-  ],
-  "libraries": [],
-  "world": false,
-  "leftOut": 3,
-  "size": 14924996,
-  "sha256": "361c372e39f5f91ab472fa3f62490ee00f0ce5ab5afb2a364b12239cbce01b31",
-  "file": "3dd2b0469ef1a204/chat-heads-5575a060.uncmod"
+  "size": 24115596,
+  "sha256": "b6123076a0a30a859d4360502874c2a5845ca7078b559ea1bdbdef1a42a7d17c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-67d08c27bbf4215df0c7/netherite-instamine.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-67d08c27bbf4215df0c7/netherite-instamine.2.uncmod"
+  ]
  }
 ]
