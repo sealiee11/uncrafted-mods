@@ -206,5 +206,32 @@
   "size": 15145668,
   "sha256": "66d05339813e0f92c9eb99b42bc011655c7465b4d34a5551161722229dc78d50",
   "file": "3dd2b0469ef1a204/controlling-33d2260f.uncmod"
+ },
+ {
+  "id": "284934eb1c1f56aedb6c",
+  "base": "3dd2b0469ef1a204",
+  "versions": [
+   "CGyl1P7E"
+  ],
+  "at": 1798617475072,
+  "seconds": 236,
+  "mods": [
+   {
+    "project": "ETlrkaYF",
+    "slug": "cubes-without-borders",
+    "name": "Cubes Without Borders",
+    "summary": "Allows you to play Minecraft in a borderless fullscreen window.",
+    "icon": "https://cdn.modrinth.com/data/ETlrkaYF/6c1711b4b788b5f25cc1e99ed8805aea94d9e167_96.webp",
+    "version": "5.0.1+26.3",
+    "license": "MIT",
+    "source": "https://github.com/Kira-NT/cubes-without-borders"
+   }
+  ],
+  "libraries": [],
+  "world": false,
+  "leftOut": 0,
+  "size": 15143127,
+  "sha256": "1d5f05c687043ea8cfdd4c8111a72b8251a4aeaed1d20667a6150ff15171c89f",
+  "file": "3dd2b0469ef1a204/cubes-without-borders-284934eb.uncmod"
  }
 ]
