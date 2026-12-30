@@ -105,51 +105,5 @@
   "size": 15052477,
   "sha256": "189b11eaf4637137a6e9f550b9202d5c430cc3fc7f17c98f970170239cddd57e",
   "file": "3dd2b0469ef1a204/mouse-tweaks-af9c04d8.uncmod"
- },
- {
-  "id": "bc52b4eace98ba2f230b",
-  "base": "3dd2b0469ef1a204",
-  "versions": [
-   "YGfRZrvk",
-   "JQNA7QrS",
-   "PBs6hru1"
-  ],
-  "at": 1798613678355,
-  "seconds": 334,
-  "mods": [
-   {
-    "project": "mOgUt4GM",
-    "slug": "modmenu",
-    "name": "Mod Menu",
-    "summary": "Adds a mod menu to view the list of mods you have installed.",
-    "icon": "https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png",
-    "version": "22.0.0-rc.3",
-    "license": "MIT",
-    "source": "https://github.com/TerraformersMC/ModMenu"
-   }
-  ],
-  "libraries": [
-   {
-    "project": "eXts2L7r",
-    "slug": "placeholder-api",
-    "name": "Text Placeholder API",
-    "version": "3.3.0+26.4",
-    "license": "LGPL-3.0-only",
-    "source": "https://github.com/Patbox/TextPlaceholderAPI"
-   },
-   {
-    "project": "P7dR8mSH",
-    "slug": "fabric-api",
-    "name": "Fabric API",
-    "version": "0.170.1+26.4.1",
-    "license": "Apache-2.0",
-    "source": "https://github.com/FabricMC/fabric-api"
-   }
-  ],
-  "world": false,
-  "leftOut": 2,
-  "size": 15218311,
-  "sha256": "bc6ac9cb1b8cfb789235b91d4c0a15ba8d5cf0ef5a9b75c5bfbb6e068bdbae47",
-  "file": "3dd2b0469ef1a204/modmenu-bc52b4ea.uncmod"
  }
 ]
