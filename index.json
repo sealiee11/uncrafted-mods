@@ -105,5 +105,60 @@
   "size": 15052477,
   "sha256": "189b11eaf4637137a6e9f550b9202d5c430cc3fc7f17c98f970170239cddd57e",
   "file": "3dd2b0469ef1a204/mouse-tweaks-af9c04d8.uncmod"
+ },
+ {
+  "id": "604349806c3b225ffca6",
+  "base": "3dd2b0469ef1a204",
+  "versions": [
+   "4zz5dAAC",
+   "PBs6hru1",
+   "f3Fh91cl",
+   "5gm6MHc3"
+  ],
+  "at": 1798615439045,
+  "seconds": 256,
+  "mods": [
+   {
+    "project": "w7ThoJFB",
+    "slug": "zoomify",
+    "name": "Zoomify (Zoom)",
+    "summary": "A zoom mod with infinite customizability.",
+    "icon": "https://cdn.modrinth.com/data/w7ThoJFB/e2de67a0bfb9e8aa2347982ab3ec5463f26cca31_96.webp",
+    "version": "2.17.2+mc26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/isXander/Zoomify"
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api"
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib"
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/"
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "size": 15647636,
+  "sha256": "7f7be7a5dd4cae5e0ed7f3e502fb58c29d33c3878bbdf8c3c9916a385c50a907",
+  "file": "3dd2b0469ef1a204/zoomify-60434980.uncmod"
  }
 ]
