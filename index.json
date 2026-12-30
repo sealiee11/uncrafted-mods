@@ -1,50 +1,19 @@
 [
  {
-  "id": "67d08c27bbf4215df0c7",
-  "base": "b3b0816173913276",
-  "versions": [
-   "V7ox8cGL"
-  ],
-  "at": 1798661474611,
-  "seconds": 587,
-  "mods": [
-   {
-    "project": "c8sklsoI",
-    "slug": "netherite-instamine",
-    "name": "Netherite Instamine",
-    "summary": "Instamine deepslate, nether bricks, end stone, any wood type and more using Efficiency V and Haste II.",
-    "icon": "https://cdn.modrinth.com/data/c8sklsoI/b2af5ade5b841c529bc14bec54ee00ddff668f95.png",
-    "version": "1.0-mc26.4.1+mod",
-    "license": "MIT",
-    "source": "https://github.com/TheLokin/mc-packs",
-    "fabric": "netherite_instamine"
-   }
-  ],
-  "libraries": [],
-  "world": true,
-  "leftOut": 0,
-  "size": 24115596,
-  "sha256": "b6123076a0a30a859d4360502874c2a5845ca7078b559ea1bdbdef1a42a7d17c",
-  "files": [
-   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-67d08c27bbf4215df0c7/netherite-instamine.1.uncmod",
-   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-67d08c27bbf4215df0c7/netherite-instamine.2.uncmod"
-  ]
- },
- {
-  "id": "720a8efc6a7275ec7791",
-  "base": "b3b0816173913276",
+  "id": "34f2020dba8e9d830be9",
+  "base": "e3b3faf7f3b7f4fd",
   "versions": [
    "xV4m3YdH",
    "8CDZT4bq",
    "vOtUnmZZ",
    "grGye6UL",
-   "FFM7lJli",
    "PBs6hru1",
    "QlKFQWl8",
+   "FFM7lJli",
    "2j9AnLrn"
   ],
-  "at": 1798663360193,
-  "seconds": 1761,
+  "at": 1798673341448,
+  "seconds": 1084,
   "mods": [
    {
     "project": "nfn13YXA",
@@ -93,14 +62,6 @@
   ],
   "libraries": [
    {
-    "project": "9s6osm5g",
-    "slug": "cloth-config",
-    "name": "Cloth Config API",
-    "version": "26.4.173+fabric",
-    "license": "LGPL-3.0-only",
-    "source": "https://github.com/shedaniel/ClothConfig/"
-   },
-   {
     "project": "P7dR8mSH",
     "slug": "fabric-api",
     "name": "Fabric API",
@@ -117,6 +78,14 @@
     "source": "https://github.com/architectury/architectury"
    },
    {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/"
+   },
+   {
     "project": "GcWjdA9I",
     "slug": "malilib",
     "name": "MaLiLib",
@@ -127,11 +96,11 @@
   ],
   "world": true,
   "leftOut": 0,
-  "size": 32204726,
-  "sha256": "549f0e03e2a66376a2a9e452254c57f8186c8998595bae4f8e77ceb6bf867d61",
+  "size": 31336674,
+  "sha256": "094967c54e62cde92ba63e18dc4992d6fec31ab1be4ccde09b1118844bdbc0e3",
   "files": [
-   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-720a8efc6a7275ec7791/rei-chat-heads-carry-on-litematica.1.uncmod",
-   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-720a8efc6a7275ec7791/rei-chat-heads-carry-on-litematica.2.uncmod"
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-34f2020dba8e9d830be9/rei-chat-heads-carry-on-litematica.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-34f2020dba8e9d830be9/rei-chat-heads-carry-on-litematica.2.uncmod"
   ]
  }
 ]
