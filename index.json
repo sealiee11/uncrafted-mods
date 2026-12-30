@@ -233,5 +233,32 @@
   "size": 15143127,
   "sha256": "1d5f05c687043ea8cfdd4c8111a72b8251a4aeaed1d20667a6150ff15171c89f",
   "file": "3dd2b0469ef1a204/cubes-without-borders-284934eb.uncmod"
+ },
+ {
+  "id": "5575a060f5cb310382da",
+  "base": "3dd2b0469ef1a204",
+  "versions": [
+   "8CDZT4bq"
+  ],
+  "at": 1798640761797,
+  "seconds": 217,
+  "mods": [
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads"
+   }
+  ],
+  "libraries": [],
+  "world": false,
+  "leftOut": 3,
+  "size": 14924996,
+  "sha256": "361c372e39f5f91ab472fa3f62490ee00f0ce5ab5afb2a364b12239cbce01b31",
+  "file": "3dd2b0469ef1a204/chat-heads-5575a060.uncmod"
  }
 ]
