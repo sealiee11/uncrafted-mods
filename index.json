@@ -339,5 +339,42 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8aceb6f8cbf347d6559c/do-a-barrel-roll.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8aceb6f8cbf347d6559c/do-a-barrel-roll.2.uncmod"
   ]
+ },
+ {
+  "id": "dd7c3a02dfa6530f7aba",
+  "base": "60f61d24d8c8c908",
+  "versions": [
+   "5C1GGVsL"
+  ],
+  "at": 1798752338345,
+  "seconds": 274,
+  "mods": [
+   {
+    "project": "V1c2WNSt",
+    "slug": "glowing-trims-mod",
+    "name": "Glowing Trims Mod",
+    "summary": "Glowing Trims adds permanent glow to armor trims.",
+    "icon": "https://cdn.modrinth.com/data/V1c2WNSt/3e5157b8a5b7a6e35388faf98f41d588126d978c_96.webp",
+    "version": "fabric-1.1.26.4.x",
+    "license": "MIT",
+    "source": null,
+    "fabric": "glowing_trims",
+    "authors": [
+     "terex-mint"
+    ],
+    "about": "Glowing Trims adds permanent glow or a configurable pulse to armor trims.",
+    "page": "",
+    "issues": ""
+   }
+  ],
+  "libraries": [],
+  "world": false,
+  "leftOut": 0,
+  "size": 13099742,
+  "sha256": "05b31a6bc7bc58da92e1b0ef993871cf8b1967ae79a351b7a923e67b207ad0b0",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-dd7c3a02dfa6530f7aba/glowing-trims-mod.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/52ab75a7008fb2ad5068066fad3d00baa987005e/glowing-trims-mod.uncmod"
  }
 ]
