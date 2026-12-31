@@ -1,7 +1,7 @@
 [
  {
-  "id": "bacac4ea91fbdb2835ba",
-  "base": "e3b3faf7f3b7f4fd",
+  "id": "8624f4a6f8f61941bd3f",
+  "base": "5db5619520380e31",
   "versions": [
    "xV4m3YdH",
    "8CDZT4bq",
@@ -12,8 +12,8 @@
    "QlKFQWl8",
    "2j9AnLrn"
   ],
-  "at": 1798679642568,
-  "seconds": 816,
+  "at": 1798711219370,
+  "seconds": 512,
   "mods": [
    {
     "project": "nfn13YXA",
@@ -96,11 +96,11 @@
   ],
   "world": true,
   "leftOut": 0,
-  "size": 31347456,
-  "sha256": "4a1a051e2b1887deb59f07e8319b9cf9c89cc3851377608233359236000f27d4",
+  "size": 31313412,
+  "sha256": "7a717d8440b7de94487216266476a7fb47c1ede727e04ef14d19d8c4131d42d0",
   "files": [
-   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bacac4ea91fbdb2835ba/rei-chat-heads-carry-on-litematica.1.uncmod",
-   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bacac4ea91fbdb2835ba/rei-chat-heads-carry-on-litematica.2.uncmod"
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8624f4a6f8f61941bd3f/rei-chat-heads-carry-on-litematica.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8624f4a6f8f61941bd3f/rei-chat-heads-carry-on-litematica.2.uncmod"
   ]
  }
 ]
