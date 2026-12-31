@@ -102,5 +102,79 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0207b4f762268b2d6ee6/rei-chat-heads-carry-on-litematica.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0207b4f762268b2d6ee6/rei-chat-heads-carry-on-litematica.2.uncmod"
   ]
+ },
+ {
+  "id": "e7ec01b642ea610bfab4",
+  "base": "a9597fee34e55089",
+  "versions": [
+   "qGE9AZuv",
+   "sNfvmGHX",
+   "hXCYxZBM",
+   "h6zutTWd",
+   "PBs6hru1"
+  ],
+  "at": 1798730144291,
+  "seconds": 330,
+  "mods": [
+   {
+    "project": "9cL6HLUK",
+    "slug": "give-me-that-back",
+    "name": "Give me that back",
+    "summary": "Get your chests/hoppers/... back by putting minecart and boat variants into a crafting grid to get all uncombined items! (ex: 1 minecart AND 1 chest)",
+    "icon": "https://cdn.modrinth.com/data/9cL6HLUK/fd0f026c2afe5da79961ce5aa2f2fd3df5f5a217.png",
+    "version": "1.0.3+mc1.21-26.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/SozoKa/Give-Me-That-Back",
+    "fabric": "mr_give_methatback"
+   },
+   {
+    "project": "qmHOufqN",
+    "slug": "wishful-recipes",
+    "name": "Wishful Recipes",
+    "summary": "Dynamically generates recipes that should be vanilla",
+    "icon": "https://cdn.modrinth.com/data/qmHOufqN/f5cf8943113e1efe0f18800e1618a2ee4081c2c4_96.webp",
+    "version": "26.4.1-fabric-2.0.1",
+    "license": "MIT",
+    "source": "https://github.com/Mars-The-Planet/wishful-recipes",
+    "fabric": "wishfulrecipes"
+   },
+   {
+    "project": "ItRzabx0",
+    "slug": "modulation",
+    "name": "Modulation",
+    "summary": "A growing collection of quality-of-life tweaks, bug fixes, and cross-mod integrations for modpack creators!",
+    "icon": "https://cdn.modrinth.com/data/ItRzabx0/7456cb5babd3ec4006955398df2613ad0bd77e32_96.webp",
+    "version": "5.0.1+26.4.1-fabric",
+    "license": "MIT",
+    "source": "https://github.com/evanbones/Modulation",
+    "fabric": "modulation"
+   }
+  ],
+  "libraries": [
+   {
+    "project": "WQaxNzFg",
+    "slug": "deimos",
+    "name": "Deimos",
+    "version": "26.4.1-fabric-3",
+    "license": "MIT",
+    "source": "https://github.com/Mars-The-Planet/Deimos"
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api"
+   }
+  ],
+  "world": true,
+  "leftOut": 4,
+  "size": 23103332,
+  "sha256": "6cec22df03bde42a694e965caaabe68411062b14bd1622357b51a10e0fbb980f",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e7ec01b642ea610bfab4/give-me-that-back-wishful-recipes-modulation.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e7ec01b642ea610bfab4/give-me-that-back-wishful-recipes-modulation.2.uncmod"
+  ]
  }
 ]
