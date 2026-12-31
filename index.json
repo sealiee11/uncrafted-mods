@@ -547,5 +547,72 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-649b9c91ff6a3482c0ad/glowing-trims-mod.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/4acecc12c061de41220ed5c94365013b45438062/glowing-trims-mod.uncmod"
+ },
+ {
+  "id": "4748b9d38b9e5e5f0f7a",
+  "base": "65438da3bd369bfb",
+  "versions": [
+   "IcyPWWdE",
+   "EkSNXhIQ",
+   "PBs6hru1"
+  ],
+  "at": 1798761306093,
+  "seconds": 225,
+  "mods": [
+   {
+    "project": "6FtRfnLg",
+    "slug": "do-a-barrel-roll",
+    "name": "Do a Barrel Roll",
+    "summary": "Microsoft flight simulator for Minecraft elytras.",
+    "icon": "https://cdn.modrinth.com/data/6FtRfnLg/adc87c81f55b75a07d29349452c1c8da0ad925a4_96.webp",
+    "version": "3.8.5+26.4.1-fabric",
+    "license": "GPL-3.0-only",
+    "source": "https://codeberg.org/enjarai/do-a-barrel-roll",
+    "fabric": "do_a_barrel_roll",
+    "authors": [
+     "enjarai"
+    ],
+    "about": "Microsoft flight simulator for Minecraft elytras.",
+    "page": "https://enjarai.dev/",
+    "issues": "https://github.com/enjarai/do-a-barrel-roll/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "IwCkru1D",
+    "slug": "cicada",
+    "name": "CICADA",
+    "icon": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png",
+    "version": "0.15.4+26.4.1",
+    "license": "MIT",
+    "source": "https://codeberg.org/enjarai/cicada-lib",
+    "fabric": "cicada",
+    "authors": [
+     "enjarai"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "size": 21626033,
+  "sha256": "fd83b06aad274e972de1f2c1c3d7bb810cc61672f8b8574089fd66220bf5d79b",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4748b9d38b9e5e5f0f7a/do-a-barrel-roll.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4748b9d38b9e5e5f0f7a/do-a-barrel-roll.2.uncmod"
+  ]
  }
 ]
