@@ -4,6 +4,7 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Trees Drop Logs](https://modrinth.com/mod/trees-drop-logs) | 1.0.9+mod | MIT |  |
 | [Roughly Enough Items (REI)](https://modrinth.com/mod/rei) | 26.4.827+fabric | MIT | [source](https://github.com/shedaniel/RoughlyEnoughItems) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |

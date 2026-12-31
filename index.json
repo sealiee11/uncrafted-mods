@@ -102,5 +102,36 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fba4b3ee43f597225a76/rei-chat-heads-carry-on-litematica.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fba4b3ee43f597225a76/rei-chat-heads-carry-on-litematica.2.uncmod"
   ]
+ },
+ {
+  "id": "3b32073b75b30ae5f971",
+  "base": "60f61d24d8c8c908",
+  "versions": [
+   "JSLXDBOy"
+  ],
+  "at": 1798740346927,
+  "seconds": 462,
+  "mods": [
+   {
+    "project": "cRHQSD0g",
+    "slug": "trees-drop-logs",
+    "name": "Trees Drop Logs",
+    "summary": "Wood blocks will now drop their respective Log equivalent instead",
+    "icon": "https://cdn.modrinth.com/data/cRHQSD0g/353e729e6d04bdbf1421eae5e476ace1b4b16f11_96.webp",
+    "version": "1.0.9+mod",
+    "license": "MIT",
+    "source": null,
+    "fabric": "mr_trees_droplogs"
+   }
+  ],
+  "libraries": [],
+  "world": true,
+  "leftOut": 0,
+  "size": 20828482,
+  "sha256": "2bf8f1594bae1716ba20f79e96527cf8c7998bbd687fc9dee1ee77c88f4c3bfc",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3b32073b75b30ae5f971/trees-drop-logs.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3b32073b75b30ae5f971/trees-drop-logs.2.uncmod"
+  ]
  }
 ]
