@@ -289,5 +289,55 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a912db133ec0da4f308b/mouse-tweaks.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/769776e0d453383e41f515e66bbad27417aa1368/mouse-tweaks.uncmod"
+ },
+ {
+  "id": "8aceb6f8cbf347d6559c",
+  "base": "60f61d24d8c8c908",
+  "versions": [
+   "IcyPWWdE",
+   "EkSNXhIQ",
+   "PBs6hru1"
+  ],
+  "at": 1798750231692,
+  "seconds": 486,
+  "mods": [
+   {
+    "project": "6FtRfnLg",
+    "slug": "do-a-barrel-roll",
+    "name": "Do a Barrel Roll",
+    "summary": "Microsoft flight simulator for Minecraft elytras.",
+    "icon": "https://cdn.modrinth.com/data/6FtRfnLg/adc87c81f55b75a07d29349452c1c8da0ad925a4_96.webp",
+    "version": "3.8.5+26.4.1-fabric",
+    "license": "GPL-3.0-only",
+    "source": "https://codeberg.org/enjarai/do-a-barrel-roll",
+    "fabric": "do_a_barrel_roll"
+   }
+  ],
+  "libraries": [
+   {
+    "project": "IwCkru1D",
+    "slug": "cicada",
+    "name": "CICADA",
+    "version": "0.15.4+26.4.1",
+    "license": "MIT",
+    "source": "https://codeberg.org/enjarai/cicada-lib"
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api"
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "size": 21437299,
+  "sha256": "1564aaef52bbeeeb66428e53ff3686d27697c8d1e63038e076060fbf2e2b64ef",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8aceb6f8cbf347d6559c/do-a-barrel-roll.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8aceb6f8cbf347d6559c/do-a-barrel-roll.2.uncmod"
+  ]
  }
 ]
