@@ -4,6 +4,7 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Trees Drop Logs](https://modrinth.com/mod/trees-drop-logs) | 1.0.9+mod | MIT |  |
 | [Give me that back](https://modrinth.com/mod/give-me-that-back) | 1.0.3+mc1.21-26.4 | Apache-2.0 | [source](https://github.com/SozoKa/Give-Me-That-Back) |
 | [Wishful Recipes](https://modrinth.com/mod/wishful-recipes) | 26.4.1-fabric-2.0.1 | MIT | [source](https://github.com/Mars-The-Planet/wishful-recipes) |
 | [Modulation](https://modrinth.com/mod/modulation) | 5.0.1+26.4.1-fabric | MIT | [source](https://github.com/evanbones/Modulation) |
