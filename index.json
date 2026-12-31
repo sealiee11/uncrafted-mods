@@ -1,19 +1,19 @@
 [
  {
-  "id": "ff2967dc10ea03682f71",
+  "id": "63b60da4497bf0b9fe59",
   "base": "e3b3faf7f3b7f4fd",
   "versions": [
    "xV4m3YdH",
    "8CDZT4bq",
    "vOtUnmZZ",
    "grGye6UL",
-   "FFM7lJli",
    "PBs6hru1",
    "QlKFQWl8",
+   "FFM7lJli",
    "2j9AnLrn"
   ],
-  "at": 1798675585969,
-  "seconds": 619,
+  "at": 1798678152764,
+  "seconds": 792,
   "mods": [
    {
     "project": "nfn13YXA",
@@ -62,14 +62,6 @@
   ],
   "libraries": [
    {
-    "project": "9s6osm5g",
-    "slug": "cloth-config",
-    "name": "Cloth Config API",
-    "version": "26.4.173+fabric",
-    "license": "LGPL-3.0-only",
-    "source": "https://github.com/shedaniel/ClothConfig/"
-   },
-   {
     "project": "P7dR8mSH",
     "slug": "fabric-api",
     "name": "Fabric API",
@@ -86,6 +78,14 @@
     "source": "https://github.com/architectury/architectury"
    },
    {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/"
+   },
+   {
     "project": "GcWjdA9I",
     "slug": "malilib",
     "name": "MaLiLib",
@@ -96,11 +96,11 @@
   ],
   "world": true,
   "leftOut": 0,
-  "size": 31480372,
-  "sha256": "ead1867f979052a00e4c678a92dc7ad26a2be4905715539a2a7b170825714877",
+  "size": 31354096,
+  "sha256": "4d6594b6b7539e2a882e2627c8370fe775c95b6a1e4a109e74c6d9721e30af90",
   "files": [
-   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ff2967dc10ea03682f71/rei-chat-heads-carry-on-litematica.1.uncmod",
-   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ff2967dc10ea03682f71/rei-chat-heads-carry-on-litematica.2.uncmod"
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-63b60da4497bf0b9fe59/rei-chat-heads-carry-on-litematica.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-63b60da4497bf0b9fe59/rei-chat-heads-carry-on-litematica.2.uncmod"
   ]
  }
 ]
