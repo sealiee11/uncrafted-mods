@@ -207,5 +207,46 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9aa4af11412e62c2aef0/give-me-that-back-wishful-recipes-modulation.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9aa4af11412e62c2aef0/give-me-that-back-wishful-recipes-modulation.2.uncmod"
   ]
+ },
+ {
+  "id": "ee0e46c766c65a4fa39c",
+  "base": "60f61d24d8c8c908",
+  "versions": [
+   "KdyofmCJ",
+   "PBs6hru1"
+  ],
+  "at": 1798745318988,
+  "seconds": 447,
+  "mods": [
+   {
+    "project": "2M01OLQq",
+    "slug": "shulkerboxtooltip",
+    "name": "Shulker Box Tooltip",
+    "summary": "View the contents of shulker boxes from your inventory",
+    "icon": "https://cdn.modrinth.com/data/2M01OLQq/bb490716cf2590cf84100a495931c3d4743bce43_96.webp",
+    "version": "5.4.4+26.4-fabric",
+    "license": "MIT",
+    "source": "https://github.com/MisterPeModder/ShulkerBoxTooltip",
+    "fabric": "shulkerboxtooltip"
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api"
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "size": 21285100,
+  "sha256": "79da6b927bc11074de6e6ecd4739603673b2b1aabf132c31be0d2763d5f054b1",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ee0e46c766c65a4fa39c/shulkerboxtooltip.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ee0e46c766c65a4fa39c/shulkerboxtooltip.2.uncmod"
+  ]
  }
 ]
