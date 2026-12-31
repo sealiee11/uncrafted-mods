@@ -509,5 +509,43 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-544eaff0e537216aed47/veinminer.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-544eaff0e537216aed47/veinminer.2.uncmod"
   ]
+ },
+ {
+  "id": "649b9c91ff6a3482c0ad",
+  "base": "65438da3bd369bfb",
+  "versions": [
+   "5C1GGVsL"
+  ],
+  "at": 1798761031656,
+  "seconds": 154,
+  "mods": [
+   {
+    "project": "V1c2WNSt",
+    "slug": "glowing-trims-mod",
+    "name": "Glowing Trims Mod",
+    "summary": "Glowing Trims adds permanent glow to armor trims.",
+    "icon": "https://cdn.modrinth.com/data/V1c2WNSt/3e5157b8a5b7a6e35388faf98f41d588126d978c_96.webp",
+    "version": "fabric-1.1.26.4.x",
+    "license": "MIT",
+    "source": null,
+    "fabric": "glowing_trims",
+    "authors": [
+     "terex-mint"
+    ],
+    "about": "Glowing Trims adds permanent glow or a configurable pulse to armor trims.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [],
+  "world": false,
+  "leftOut": 0,
+  "size": 13133933,
+  "sha256": "0f0558636ad8509f3e84ba41e562f199f18bb0fbdfb89a7b560de0f05d90e60f",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-649b9c91ff6a3482c0ad/glowing-trims-mod.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/4acecc12c061de41220ed5c94365013b45438062/glowing-trims-mod.uncmod"
  }
 ]
