@@ -4,8 +4,9 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip) | 5.4.4+26.4-fabric | MIT | [source](https://github.com/MisterPeModder/ShulkerBoxTooltip) |
+| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip) | 5.4.4+26.4-fabric | MIT | [source](https://github.com/MisterPeModder/ShulkerBoxTooltip) |
 | [Give me that back](https://modrinth.com/mod/give-me-that-back) | 1.0.3+mc1.21-26.4 | Apache-2.0 | [source](https://github.com/SozoKa/Give-Me-That-Back) |
 | [Wishful Recipes](https://modrinth.com/mod/wishful-recipes) | 26.4.1-fabric-2.0.1 | MIT | [source](https://github.com/Mars-The-Planet/wishful-recipes) |
 | [Modulation](https://modrinth.com/mod/modulation) | 5.0.1+26.4.1-fabric | MIT | [source](https://github.com/evanbones/Modulation) |

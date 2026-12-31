@@ -248,5 +248,46 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ee0e46c766c65a4fa39c/shulkerboxtooltip.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ee0e46c766c65a4fa39c/shulkerboxtooltip.2.uncmod"
   ]
+ },
+ {
+  "id": "a912db133ec0da4f308b",
+  "base": "60f61d24d8c8c908",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1"
+  ],
+  "at": 1798747130674,
+  "seconds": 263,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks"
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api"
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "size": 13157103,
+  "sha256": "c90981a70772d348b4fbec471112cc5a1ee75335bae83149a50efd7374105f03",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a912db133ec0da4f308b/mouse-tweaks.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/769776e0d453383e41f515e66bbad27417aa1368/mouse-tweaks.uncmod"
  }
 ]
