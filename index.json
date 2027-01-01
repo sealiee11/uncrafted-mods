@@ -10863,6 +10863,68 @@
   ]
  },
  {
+  "id": "a3a7a5abd7ea0cbb47ec",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "YeeViF2l",
+   "PBs6hru1",
+   "k4hDkApQ",
+   "UPY3LKqg",
+   "VtlA3h1m",
+   "8CDZT4bq",
+   "only:NvW8IqUj"
+  ],
+  "at": 1798801462162,
+  "seconds": 886,
+  "mods": [
+   {
+    "project": "NvW8IqUj",
+    "slug": "stunslambot",
+    "name": "Stun Slam Bot",
+    "summary": "Uses Carpet Mod or HeroBot to add a practice Stun-Slam Bot",
+    "icon": "https://cdn.modrinth.com/data/NvW8IqUj/108fe6f512e898e8593554fe7dc0e8fa86121a75_96.webp",
+    "downloads": 4422,
+    "version": "3.2+mod",
+    "license": "MIT",
+    "source": null,
+    "fabric": "mr_stunslambot",
+    "authors": [
+     "rtsnaki",
+     "CommandCrafter77"
+    ],
+    "about": "Uses Carpet Mod or HeroBot to add a practice Stun-Slam Bot",
+    "page": "https://modrinth.com/datapack/stunslambot",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "69598881d0c365f97091",
+  "size": 22310956,
+  "sha256": "cfa0f016ebf0d8500854074ccd338cdded26d123ae6ebccfd67c30b4e0261b3e",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a3a7a5abd7ea0cbb47ec/stunslambot.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a3a7a5abd7ea0cbb47ec/stunslambot.2.uncmod"
+  ]
+ },
+ {
   "id": "bd4ff57eea33c436989f",
   "base": "949c34240cb11e44",
   "versions": [
