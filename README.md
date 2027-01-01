@@ -4,6 +4,8 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Show My Maps](https://modrinth.com/mod/show-my-maps) | 1.4.2+26.4.1 | MIT | [source](https://github.com/DragonX1901/show-my-maps) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
@@ -11,7 +13,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [MapSyncer-for-XaeroWorldmap](https://modrinth.com/mod/mapsyncer-for-xaeroworldmap) | v1.0.6-fabric-26.4 | LGPL-3.0-only | [source](https://github.com/RuoChennn/MapSyncer-for-XaeroWorldmap) |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [HCsCR](https://modrinth.com/mod/hcscr) | 2.1.16+26.4.1-fabric | Apache-2.0 | [source](https://github.com/VidTu/HCsCR) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
 | [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | 4.7.2+26.4.x | MIT | [source](https://github.com/JamCoreModding/RightClickHarvest) |

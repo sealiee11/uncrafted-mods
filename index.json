@@ -22829,5 +22829,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5caa9d77e1ed2305d3ff/mouse-tweaks-clumps-chatanimation-chunky-mapsyncer-for-xaeroworldmap-carpet-hcsc.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5caa9d77e1ed2305d3ff/mouse-tweaks-clumps-chatanimation-chunky-mapsyncer-for-xaeroworldmap-carpet-hcsc.2.uncmod"
   ]
+ },
+ {
+  "id": "b4caa6d1b6aae6edccd1",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Ir03SZbj",
+   "PBs6hru1"
+  ],
+  "at": 1798847747660,
+  "seconds": 1149,
+  "mods": [
+   {
+    "project": "ANHah0JE",
+    "slug": "show-my-maps",
+    "name": "Show My Maps",
+    "summary": "See what a filled map shows without putting it in your hand \u2014 as the item icon, in tooltips, in chests, and on the ground.",
+    "icon": "https://cdn.modrinth.com/data/ANHah0JE/42e8f42ce32228de02f9697eca76a7c83d0f1f9a.png",
+    "downloads": 25928,
+    "version": "1.4.2+26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/DragonX1901/show-my-maps",
+    "fabric": "show_my_maps",
+    "authors": [
+     "DragonX1901"
+    ],
+    "about": "See a filled map's picture in its slot, its tooltip and on the ground, without holding the map.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 21182033,
+  "sha256": "8649e2785461ac8b23b69240436e92a983c60cf25b4f3157b5ba1b9d4b35729a",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b4caa6d1b6aae6edccd1/show-my-maps.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b4caa6d1b6aae6edccd1/show-my-maps.2.uncmod"
+  ]
  }
 ]
