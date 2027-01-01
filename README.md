@@ -4,11 +4,16 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
-| [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
-| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
+| [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |
+| [Chunky](https://modrinth.com/mod/chunky) | 1.5.123 | GPL-3.0-only | [source](https://github.com/pop4959/Chunky) |
+| [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel-roll) | 3.8.5+26.4.1-fabric | GPL-3.0-only | [source](https://codeberg.org/enjarai/do-a-barrel-roll) |
+| [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
+| [CICADA](https://modrinth.com/mod/cicada) | 0.15.4+26.4.1 | MIT | [source](https://codeberg.org/enjarai/cicada-lib) |
+| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
+| [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Custom Clear Lag](https://modrinth.com/mod/custom-clear-lag) | 1.2.0+fabric-26.4.1 | MIT | [source](https://github.com/Dreyka-Oas/CustomClearLag) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
@@ -18,11 +23,9 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Client Sort](https://modrinth.com/mod/clientsort) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/ClientSort) |
-| [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |
 | [FallingTree](https://modrinth.com/mod/fallingtree) | 26.4.1-26.4.1.2 | LGPL-3.0-only | [source](https://github.com/RakambdaOrg/FallingTree) |
 | [Particle Rain](https://modrinth.com/mod/particle-rain) | v4.0.5+26.4-fabric | MIT | [source](https://github.com/PigCart/particle-rain) |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
-| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Command Keys](https://modrinth.com/mod/commandkeys) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/CommandKeys/) |
 | [Time Controller](https://modrinth.com/mod/time-controller) | 1.1.0+26.4.1 | Apache-2.0 | [source](https://github.com/xhyrom/timecontrol) |
 | [Stun Slam Bot](https://modrinth.com/mod/stunslambot) | 3.2+mod | MIT |  |
@@ -47,7 +50,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Beautify: Refabricated](https://modrinth.com/mod/beautify-refabricated) | 3.7.6-fabric+26.4.1 | MIT | [source](https://github.com/Suel-ki/beautify-stonecutter) |
 | [Roughly Enough Items (REI)](https://modrinth.com/mod/rei) | 26.4.827+fabric | MIT | [source](https://github.com/shedaniel/RoughlyEnoughItems) |
 | [Architectury API](https://modrinth.com/mod/architectury-api) | 23.3.6+fabric | LGPL-3.0-only | [source](https://github.com/architectury/architectury) |
-| [Chunky](https://modrinth.com/mod/chunky) | 1.5.123 | GPL-3.0-only | [source](https://github.com/pop4959/Chunky) |
 | [Merl](https://modrinth.com/mod/downloadableducks-merl) | 1.0.0-26.4 | MIT | [source](https://github.com/downloadableduck/merl) |
 | [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
 | [Auto Totem](https://modrinth.com/mod/autototemmod) | 2.1.1 | MIT | [source](https://github.com/MrLan112/Auto-Totem) |
@@ -134,8 +136,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [PandaLib](https://modrinth.com/mod/pandalib) | 1.0.1+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/ThePandaOliver/PandaLib) |
 | [Minecraft but Crouching dupes items](https://modrinth.com/mod/minecraft-but-crouching-dupes-items) | 1.3 | MIT |  |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
-| [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel-roll) | 3.8.5+26.4.1-fabric | GPL-3.0-only | [source](https://codeberg.org/enjarai/do-a-barrel-roll) |
-| [CICADA](https://modrinth.com/mod/cicada) | 0.15.4+26.4.1 | MIT | [source](https://codeberg.org/enjarai/cicada-lib) |
 | [HitRange](https://modrinth.com/mod/hitrange) | 1.10.0+mc26.4-fabric | MIT | [source](https://github.com/uku3lig/hitrange) |
 | [X Ray (no cheats)](https://modrinth.com/mod/x_ray) | 1.1.1 | MIT |  |
 | [PatPat [Mod & Plugin]](https://modrinth.com/mod/patpat) | 1.3.3+26.4+fabric | LGPL-3.0-only | [source](https://github.com/LopyMine/PatPat) |
