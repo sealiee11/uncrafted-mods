@@ -5479,5 +5479,95 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-294f055b8b3502596dfb/polyreflex.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-294f055b8b3502596dfb/polyreflex.2.uncmod"
   ]
+ },
+ {
+  "id": "fee627469a7bea0b745f",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "BqT7op64",
+   "PNtplZhQ",
+   "PBs6hru1",
+   "FFM7lJli",
+   "iAxK81AW",
+   "HU7vrY5x",
+   "wlOXHqXZ",
+   "SXxZSxrm",
+   "12nx2Vif",
+   "only:f5J5N4a3"
+  ],
+  "at": 1798785457885,
+  "seconds": 785,
+  "mods": [
+   {
+    "project": "f5J5N4a3",
+    "slug": "always-shield",
+    "name": "Always Shield",
+    "summary": "Removes the obnoxious block delay of the shield, so it works the moment you press Right-Click. No more delay and confusion!",
+    "icon": "https://cdn.modrinth.com/data/f5J5N4a3/a8031c3f681cd155cb20ae56b2fddc17b8e95782_96.webp",
+    "downloads": 93810,
+    "version": "1.2.2+mc2x.x-Fabric",
+    "license": "MIT",
+    "source": "https://github.com/Lumynity-Studios/Always-Shield",
+    "fabric": "alwaysshield",
+    "authors": [
+     "JustMili"
+    ],
+    "about": "Removes the obnoxious block delay of the shield, so it works the moment you press Right-Click. No more delay and confusion!",
+    "page": "https://modrinth.com/mod/always-shield",
+    "issues": "https://github.com/JustMili0/Always-Shield/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "S9H9TVdr",
+    "slug": "proteus",
+    "name": "Proteus - UI Library",
+    "icon": "https://cdn.modrinth.com/data/S9H9TVdr/8f9997b47c07d8b6e5455d670debb6a5f054004e_96.webp",
+    "version": "1.2.1+fabric-26.4.1",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/OlympusMods/Proteus",
+    "fabric": "proteus",
+    "authors": [
+     "Akis"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "f2b1a3c6fac252ca24d4",
+  "size": 22135206,
+  "sha256": "635a3bcb0e3e05838f5cb99581076cccaa6cc99443c67724560cea62210a51a6",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fee627469a7bea0b745f/always-shield.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fee627469a7bea0b745f/always-shield.2.uncmod"
+  ]
  }
 ]
