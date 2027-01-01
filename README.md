@@ -4,15 +4,16 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.7.1+26.4.fabric | MIT | [source](https://github.com/squeeglii/BridgingMod) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.9.12+26.4-fabric | LGPL-3.0-or-later | [source](https://github.com/isXander/YetAnotherConfigLib) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
 | [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
 | [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
 | [Skyboxify](https://modrinth.com/mod/skyboxify) | 3.6.3 | GPL-3.0-only | [source](https://github.com/Nostalgica-Reverie/Skyboxify/) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Searchables](https://modrinth.com/mod/searchables) | 1.0.1 | MIT | [source](https://github.com/jaredlll08/searchables) |
-| [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.9.12+26.4-fabric | LGPL-3.0-or-later | [source](https://github.com/isXander/YetAnotherConfigLib) |
 | [Enchantment Descriptions](https://modrinth.com/mod/enchantment-descriptions) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/Enchantment-Descriptions) |
 | [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel-roll) | 3.8.5+26.4.1-fabric | GPL-3.0-only | [source](https://codeberg.org/enjarai/do-a-barrel-roll) |
 | [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
@@ -46,7 +47,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
 | [Nuit](https://modrinth.com/mod/nuit) | mc26.4-1.0.0+fabric | MIT | [source](https://github.com/FlashyReese/nuit) |
-| [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.7.1+26.4.fabric | MIT | [source](https://github.com/squeeglii/BridgingMod) |
 | [Chunky](https://modrinth.com/mod/chunky) | 1.5.123 | GPL-3.0-only | [source](https://github.com/pop4959/Chunky) |
 | [VeinMiner Enchantment](https://modrinth.com/mod/veinminer-enchantment) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | 26.4.1-0.0.12-fabric | LGPL-3.0-only | [source](https://github.com/50ap5ud5/BoatItemView) |

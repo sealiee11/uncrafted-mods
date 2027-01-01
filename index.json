@@ -10651,5 +10651,75 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d6fa6d410c35cbeb129b/skyboxify.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d6fa6d410c35cbeb129b/skyboxify.2.uncmod"
   ]
+ },
+ {
+  "id": "7dcbe719bd255f4ed10f",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "o97WFVEj",
+   "PBs6hru1",
+   "f3Fh91cl"
+  ],
+  "at": 1798801096169,
+  "seconds": 617,
+  "mods": [
+   {
+    "project": "lO3s8hjs",
+    "slug": "bridging-mod",
+    "name": "Bridging Mod",
+    "summary": "Reacharound Placement / Bedrock Bridging for Fabric, Forge & Quilt with a few extra tweaks",
+    "icon": "https://cdn.modrinth.com/data/lO3s8hjs/1796c63ace243a670a9a9e4a40265aaf3773b2c9_96.webp",
+    "downloads": 7420690,
+    "version": "2.7.1+26.4.fabric",
+    "license": "MIT",
+    "source": "https://github.com/squeeglii/BridgingMod",
+    "fabric": "bridgingmod",
+    "authors": [
+     "CG360"
+    ],
+    "about": "Adds bridging assist similar to Bedrock & Quark's building mechanics",
+    "page": "",
+    "issues": "https://github.com/squeeglii/BridgingMod/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 19097722,
+  "sha256": "54321a684bcc7c6278f50fce566032642ae3df8ed68338a27b297b7da088e3c2",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7dcbe719bd255f4ed10f/bridging-mod.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7dcbe719bd255f4ed10f/bridging-mod.2.uncmod"
+  ]
  }
 ]
