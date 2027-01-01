@@ -11960,5 +11960,63 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0d5879dfdf96f22e249a/titanium-budgetgamer1503-crystalcarpetaddition.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0d5879dfdf96f22e249a/titanium-budgetgamer1503-crystalcarpetaddition.2.uncmod"
   ]
+ },
+ {
+  "id": "aeb241c77cd03c07a7d7",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT",
+   "ptla8gjQ",
+   "3vL3AIxh",
+   "only:G26sLP13"
+  ],
+  "at": 1798804941659,
+  "seconds": 799,
+  "mods": [
+   {
+    "project": "G26sLP13",
+    "slug": "crystalcarpetaddition",
+    "name": "Crystal Carpet Addition",
+    "summary": "Crystal0404's Carpet(fabric-carpet) Extension!",
+    "icon": "https://cdn.modrinth.com/data/G26sLP13/f75f5a29370b03b1c5b94a63a52bc598fe5de675_96.webp",
+    "downloads": 230436,
+    "version": "1.15.1+mc26.4",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/Crystal0404/CrystalCarpetAddition",
+    "fabric": "cca",
+    "authors": [
+     "Crystal0404"
+    ],
+    "about": "Crystal0404's Carpet!",
+    "page": "https://modrinth.com/mod/crystalcarpetaddition",
+    "issues": "https://github.com/Crystal0404/CrystalCarpetAddition/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "0d5879dfdf96f22e249a",
+  "size": 23375740,
+  "sha256": "667763eccf39b2375299ee510d771f048ffd78f8a00b05bb31a18a37c6283ae6",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-aeb241c77cd03c07a7d7/crystalcarpetaddition.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-aeb241c77cd03c07a7d7/crystalcarpetaddition.2.uncmod"
+  ]
  }
 ]
