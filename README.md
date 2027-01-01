@@ -4,8 +4,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Sift Dimension Backport](https://modrinth.com/mod/sift-backport) | 1.1.0.3 | MIT | [source](https://github.com/Derec-Mods/Sift-Backport) |
+| [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | 4.7.2+26.4.x | MIT | [source](https://github.com/JamCoreModding/RightClickHarvest) |
+| [JamLib](https://modrinth.com/mod/jamlib) | 2.3.3+26.4.x | MIT | [source](https://github.com/JamCoreModding/jam-lib) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Sift Dimension Backport](https://modrinth.com/mod/sift-backport) | 1.1.0.3 | MIT | [source](https://github.com/Derec-Mods/Sift-Backport) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | 26.4.3 | MPL-2.0 | [source](https://github.com/Fuzss/armorstatues) |
 | [Inventory Sorting](https://modrinth.com/mod/inventory-sorting) | 3.0.3+fabric-26.4 | MIT | [source](https://github.com/meza/Inventory-Sorter) |
