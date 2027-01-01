@@ -1214,6 +1214,93 @@
   ]
  },
  {
+  "id": "9aac84db29565d361aff",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "xV4m3YdH",
+   "FFM7lJli",
+   "QlKFQWl8",
+   "8CDZT4bq",
+   "vOtUnmZZ",
+   "only:nfn13YXA"
+  ],
+  "at": 1798767129231,
+  "seconds": 272,
+  "mods": [
+   {
+    "project": "nfn13YXA",
+    "slug": "rei",
+    "name": "Roughly Enough Items (REI)",
+    "summary": "Clean and Customizable. Alternative to Just Enough Items/JEI.",
+    "icon": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp",
+    "version": "26.4.827+fabric",
+    "license": "MIT",
+    "source": "https://github.com/shedaniel/RoughlyEnoughItems",
+    "fabric": "roughlyenoughitems",
+    "authors": [
+     "shedaniel"
+    ],
+    "about": "Clean and Customizable.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items",
+    "issues": "https://github.com/shedaniel/RoughlyEnoughItems/issues",
+    "downloads": 28461752,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "lhGA9TYQ",
+    "slug": "architectury-api",
+    "name": "Architectury API",
+    "icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+    "version": "23.3.6+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/architectury/architectury",
+    "fabric": "architectury",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "1d4e7b1e4335a10f1dbd",
+  "size": 27659797,
+  "sha256": "a9d05d59f8300dc737e4c64acb3d495141069ab34a76c20dd751d61733902994",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9aac84db29565d361aff/rei.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9aac84db29565d361aff/rei.2.uncmod"
+  ]
+ },
+ {
   "id": "db2bc49ec3cd7d4add38",
   "base": "949c34240cb11e44",
   "versions": [
@@ -3259,6 +3346,78 @@
   "files": [
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-347993983b181095b051/mouse-tweaks-do-a-barrel-roll.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-347993983b181095b051/mouse-tweaks-do-a-barrel-roll.2.uncmod"
+  ]
+ },
+ {
+  "id": "54519dba910f74aae1f2",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "IcyPWWdE",
+   "EkSNXhIQ",
+   "only:aC3cM3Vq"
+  ],
+  "at": 1798782651892,
+  "seconds": 595,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69468834,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "IwCkru1D",
+    "slug": "cicada",
+    "name": "CICADA",
+    "icon": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png",
+    "version": "0.15.4+26.4.1",
+    "license": "MIT",
+    "source": "https://codeberg.org/enjarai/cicada-lib",
+    "fabric": "cicada",
+    "authors": [
+     "enjarai"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "347993983b181095b051",
+  "size": 22179933,
+  "sha256": "713941a7880fb179650251d286908e01f04278bf15fd9970aa9a69b9cf0c3431",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-54519dba910f74aae1f2/mouse-tweaks.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-54519dba910f74aae1f2/mouse-tweaks.2.uncmod"
   ]
  },
  {
