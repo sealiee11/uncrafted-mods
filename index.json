@@ -10558,5 +10558,98 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-32e4a615c142855b5322/dynamiccrosshair.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-32e4a615c142855b5322/dynamiccrosshair.2.uncmod"
   ]
+ },
+ {
+  "id": "d6fa6d410c35cbeb129b",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "VtlA3h1m",
+   "PBs6hru1",
+   "JlOaVcRt",
+   "ttRU5elY",
+   "FIckfIc3",
+   "k4hDkApQ",
+   "oOgq1Bj9",
+   "f3Fh91cl",
+   "only:DWuwk8aA"
+  ],
+  "at": 1798800456570,
+  "seconds": 1361,
+  "mods": [
+   {
+    "project": "DWuwk8aA",
+    "slug": "skyboxify",
+    "name": "Skyboxify",
+    "summary": "A skybox mod that allows you to use OptiFine skies in Fabric 1.21+",
+    "icon": "https://cdn.modrinth.com/data/DWuwk8aA/7fe3045177b02be3aaf2706fdbbe469a1e268bd6_96.webp",
+    "downloads": 17594826,
+    "version": "3.6.3",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/Nostalgica-Reverie/Skyboxify/",
+    "fabric": "skyboxify",
+    "authors": [
+     "lowercasebtw",
+     "FlashyReese",
+     "AMereBagatelle"
+    ],
+    "about": "A skybox mod that allows you to use OptiFine skies in Fabric 1.21+",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "fuuu3xnx",
+    "slug": "searchables",
+    "name": "Searchables",
+    "icon": "https://cdn.modrinth.com/data/fuuu3xnx/206971d54b37b30a2e728b1c194f7f096963d05a_96.webp",
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/searchables",
+    "fabric": "searchables",
+    "authors": [
+     "Jaredlll08"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "24827a84e2aa11321a35",
+  "size": 22437168,
+  "sha256": "c5c8b3750260b1c765ea313302528717c1be91053d9fc874eff687566f642a06",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d6fa6d410c35cbeb129b/skyboxify.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d6fa6d410c35cbeb129b/skyboxify.2.uncmod"
+  ]
  }
 ]
