@@ -2133,5 +2133,193 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e7ce00b484e70e0bdf6f/simple-snowy-fix-forge-fabric.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e7ce00b484e70e0bdf6f/simple-snowy-fix-forge-fabric.2.uncmod"
   ]
+ },
+ {
+  "id": "a7c845af53aa37fc3ffa",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "3vL3AIxh",
+   "PNtplZhQ",
+   "FFM7lJli",
+   "9NmDcxay",
+   "iAxK81AW",
+   "fhHZjRph",
+   "TlU2wfsm"
+  ],
+  "at": 1798780676172,
+  "seconds": 423,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69473203,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "summary": "Take full control over your vanilla game",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "downloads": 12543393,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ],
+    "about": "Carpet made out of fabric",
+    "page": "https://github.com/gnembon/fabric-carpet",
+    "issues": "https://github.com/gnembon/fabric-carpet/issues",
+    "needs": [],
+    "fixed": true
+   },
+   {
+    "project": "dvXkdgAc",
+    "slug": "optimal-aim",
+    "name": "Optimal Aim",
+    "summary": "Optimal aim renders a cube on other entities to aid in aiming and best utilizing your reach. Aimed towards pvp.",
+    "icon": "https://cdn.modrinth.com/data/dvXkdgAc/935b3c3c7c0e019c9e63b2707d080cac1ad493c1_96.webp",
+    "downloads": 389994,
+    "version": "1.1.7",
+    "license": "Apache-2.0",
+    "source": "https://github.com/sootysplash/optimal-aim",
+    "fabric": "optimalaim",
+    "authors": [
+     "Sootysplash"
+    ],
+    "about": "This mod renders a cube at the best place to aim for optimal reach utilization.",
+    "page": "https://github.com/sootysplash",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "1vPuYC4Y",
+    "slug": "auto-aim",
+    "name": "Auto Aim",
+    "summary": "A small adjustment of the arrow to the target.",
+    "icon": "https://cdn.modrinth.com/data/1vPuYC4Y/1145e02e67116536a5116aef45eb5d7d076b8740_96.webp",
+    "downloads": 188180,
+    "version": "1.4.3",
+    "license": "MIT",
+    "source": null,
+    "fabric": "auto_aim",
+    "authors": [
+     "BizCub"
+    ],
+    "about": "A small adjustment of the arrow to the target\n\nHow to use\n\nBy default, all arrows will target entities. To prevent arrows from being aimed at you, you need to use this command.\n\n/function auto_aiming:cheat\n\nIn order to return you need to use this command.\n\n/function auto_aiming:no_cheat",
+    "page": "https://modrinth.com/project/1vPuYC4Y",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24938293,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "b9olMQ2D",
+    "slug": "hitrange",
+    "name": "HitRange",
+    "summary": "shows player's hit range with a circle",
+    "icon": "https://cdn.modrinth.com/data/b9olMQ2D/35b8d8e12957942a99595af49b18f03d98842fd4_96.webp",
+    "downloads": 552939,
+    "version": "1.10.0+mc26.4-fabric",
+    "license": "MIT",
+    "source": "https://github.com/uku3lig/hitrange",
+    "fabric": "hitrange",
+    "authors": [
+     "uku"
+    ],
+    "about": "show a circle around players' feet",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "Y8uFrUil",
+    "slug": "ukulib",
+    "name": "ukulib",
+    "icon": "https://cdn.modrinth.com/data/Y8uFrUil/3306adc6d3ba21b11bb14f06f00c21cd5f47e506.webp",
+    "version": "2.3.0+26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/ukulib",
+    "fabric": "ukulib",
+    "authors": [
+     "uku"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 4,
+  "size": 22958741,
+  "sha256": "417ae92cabd2e05b25d312c53258666dd53ae31b7de544516c0387308f8ebc64",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a7c845af53aa37fc3ffa/mouse-tweaks-carpet-optimal-aim-auto-aim-freecam-hitrange.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a7c845af53aa37fc3ffa/mouse-tweaks-carpet-optimal-aim-auto-aim-freecam-hitrange.2.uncmod"
+  ]
  }
 ]
