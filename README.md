@@ -4,16 +4,18 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Mindful Darkness](https://modrinth.com/mod/mindful-darkness) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/mindfuldarkness) |
+| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [Freecam](https://modrinth.com/mod/easy-freecam) | 3.0.3+26.4.1 | Apache-2.0 | [source](https://github.com/Elpu7/easy-freecam) |
 | [Elib](https://modrinth.com/mod/elib) | 2.0.2+26.4.1 | Apache-2.0 | [source](https://github.com/Elpu7/Elib) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |
 | [Chunky](https://modrinth.com/mod/chunky) | 1.5.123 | GPL-3.0-only | [source](https://github.com/pop4959/Chunky) |
 | [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel-roll) | 3.8.5+26.4.1-fabric | GPL-3.0-only | [source](https://codeberg.org/enjarai/do-a-barrel-roll) |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
-| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [CICADA](https://modrinth.com/mod/cicada) | 0.15.4+26.4.1 | MIT | [source](https://codeberg.org/enjarai/cicada-lib) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
@@ -46,7 +48,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Deimos](https://modrinth.com/mod/deimos) | 26.4.1-fabric-3 | MIT | [source](https://github.com/Mars-The-Planet/Deimos) |
 | [VeinMiner Enchantment](https://modrinth.com/mod/veinminer-enchantment) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Cut Through](https://modrinth.com/mod/cut-through) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/cutthrough) |
-| [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
 | [Dupe Fix](https://modrinth.com/mod/dupefix) | 1.1.4+26.4.1 | CC0-1.0 | [source](https://github.com/TreeOfSelf/PandaAntiDupe/) |
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
 | [Beautify: Refabricated](https://modrinth.com/mod/beautify-refabricated) | 3.7.6-fabric+26.4.1 | MIT | [source](https://github.com/Suel-ki/beautify-stonecutter) |

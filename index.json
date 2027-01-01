@@ -21472,5 +21472,89 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3b6bc288bc00b9491a1d/easy-freecam.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/14766cac7219f50d0cd3ddd7d44ea28520bacffd/easy-freecam.uncmod"
+ },
+ {
+  "id": "fec5595a8b2d85d4a9ee",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "N3azTYOX",
+   "m3XFVcWH",
+   "PBs6hru1",
+   "l7g01Nk8"
+  ],
+  "at": 1798839627062,
+  "seconds": 1893,
+  "mods": [
+   {
+    "project": "pzCY6C3e",
+    "slug": "mindful-darkness",
+    "name": "Mindful Darkness",
+    "summary": "Turning all the lights off! Automatic dark mode for guis; as configurable as possible.",
+    "icon": "https://cdn.modrinth.com/data/pzCY6C3e/a721715caf9b390707765c5ada1dcd04afa86ae9_96.webp",
+    "downloads": 5777411,
+    "version": "26.4.1",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/mindfuldarkness",
+    "fabric": "mindfuldarkness",
+    "authors": [
+     "Fuzs"
+    ],
+    "about": "Turning all the lights off! Automatic dark mode for guis; as configurable as possible.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mindful-darkness",
+    "issues": "https://github.com/Fuzss/mindful-darkness/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "QAGBst4M",
+    "slug": "puzzles-lib",
+    "name": "Puzzles Lib",
+    "icon": "https://cdn.modrinth.com/data/QAGBst4M/c78216c61f65b6ce82593e4e92e9c358402bb524_96.webp",
+    "version": "26.4.6",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/puzzleslib",
+    "fabric": "puzzleslib",
+    "authors": [
+     "Fuzs"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14057969,
+  "sha256": "438902b8dbab3c80b3ebaa78a6273bcc054cbfbf468dd59e5c5fa0d2429c6870",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fec5595a8b2d85d4a9ee/mindful-darkness.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/852b93c2d737fef467e7860d398282599947dcce/mindful-darkness.uncmod"
  }
 ]
