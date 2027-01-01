@@ -13383,5 +13383,194 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ae47d638c0c6155ffc62/always-shield-hotbar-momentum-clumps-chunky-titanium-budgetgamer1503-anchors-no-.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ae47d638c0c6155ffc62/always-shield-hotbar-momentum-clumps-chunky-titanium-budgetgamer1503-anchors-no-.2.uncmod"
   ]
+ },
+ {
+  "id": "8d8a1e80a55380038cab",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "lrcEeONR",
+   "lsOzwrs6",
+   "PBs6hru1",
+   "AzTyvqTN",
+   "iAxK81AW",
+   "PSRv4vFM",
+   "bxggH06Z",
+   "m3XFVcWH"
+  ],
+  "at": 1798811099683,
+  "seconds": 745,
+  "mods": [
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56478993,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "UVtY3ZAC",
+    "slug": "enchantment-descriptions",
+    "name": "Enchantment Descriptions",
+    "summary": "Provides a way to get enchantment descriptions from enchanted books.",
+    "icon": "https://cdn.modrinth.com/data/UVtY3ZAC/1f857baf3d1f78e40343925176c084838c91a891_96.webp",
+    "downloads": 42270673,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/Enchantment-Descriptions",
+    "fabric": "enchdesc",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Adds descriptions of enchantment effects to their descriptions.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions",
+    "issues": "https://github.com/Darkhax-Minecraft/Enchantment-Descriptions/issues",
+    "needs": []
+   },
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26146372,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24945499,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Fb4jn8m6",
+    "slug": "fallingtree",
+    "name": "FallingTree",
+    "summary": "Break down your trees by only cutting one piece of it",
+    "icon": "https://cdn.modrinth.com/data/Fb4jn8m6/02610e2f41e1a4ea06b36ad5034be2b3d03b8f88_96.webp",
+    "downloads": 13876229,
+    "version": "26.4.1-26.4.1.2",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/RakambdaOrg/FallingTree",
+    "fabric": "fallingtree",
+    "authors": [
+     "Rakambda"
+    ],
+    "about": "Change the way you cut trees.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/falling-tree",
+    "issues": "https://github.com/Rakambda/FallingTree/issues",
+    "needs": []
+   },
+   {
+    "project": "kepjj2sy",
+    "slug": "shoulder-surfing-reloaded",
+    "name": "Shoulder Surfing Reloaded",
+    "summary": "Highly configurable third person camera mod",
+    "icon": "https://cdn.modrinth.com/data/kepjj2sy/4e83375b655b3a9f0e981bd747b095a4009df4e9_96.webp",
+    "downloads": 13698705,
+    "version": "26.4.1-5.4.1+fabric",
+    "license": "MIT",
+    "source": "https://github.com/Exopandora/ShoulderSurfing",
+    "fabric": "shouldersurfing",
+    "authors": [
+     "Exopandora"
+    ],
+    "about": "Shoulder Surfing Reloaded is a highly configurable third person camera mod for Minecraft, originally made by Sabar.",
+    "page": "https://github.com/Exopandora/ShoulderSurfing",
+    "issues": "https://github.com/Exopandora/ShoulderSurfing/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 1,
+  "room": 59,
+  "size": 22264684,
+  "sha256": "152c679b0da43f75916f1ccd7f9dca37d5462d0c7408b122284c62aac74930ef",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8d8a1e80a55380038cab/chat-heads-enchantment-descriptions-chatanimation-freecam-fallingtree-shoulder-s.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8d8a1e80a55380038cab/chat-heads-enchantment-descriptions-chatanimation-freecam-fallingtree-shoulder-s.2.uncmod"
+  ]
  }
 ]
