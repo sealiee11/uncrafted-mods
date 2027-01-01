@@ -1894,6 +1894,78 @@
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/043803b99eb96dc20f878d92080c3eb662e20484/glowing-trims-mod-smooth-swapping.uncmod"
  },
  {
+  "id": "15ca5f417c2a0c7e3638",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "only:V1c2WNSt"
+  ],
+  "at": 1798776519125,
+  "seconds": 210,
+  "mods": [
+   {
+    "project": "V1c2WNSt",
+    "slug": "glowing-trims-mod",
+    "name": "Glowing Trims Mod",
+    "summary": "Glowing Trims adds permanent glow to armor trims.",
+    "icon": "https://cdn.modrinth.com/data/V1c2WNSt/3e5157b8a5b7a6e35388faf98f41d588126d978c_96.webp",
+    "downloads": 798103,
+    "version": "fabric-1.1.26.4.x",
+    "license": "MIT",
+    "source": null,
+    "fabric": "glowing_trims",
+    "authors": [
+     "terex-mint"
+    ],
+    "about": "Glowing Trims adds permanent glow or a configurable pulse to armor trims.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/2e2a12dd75c98c912e8273f33b3c29efccf088fc/glowing-trims-mod.uncmod",
+  "only": "1deda6a5cb6e52e75959",
+  "size": 13707532,
+  "sha256": "4e9a59fcde60bfd61fa2c2037827d94bdeef62542ea28a516e58770c5947baaa",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-15ca5f417c2a0c7e3638/glowing-trims-mod.uncmod"
+  ]
+ },
+ {
   "id": "ea3e7efdf2dfbbac4d1d",
   "base": "949c34240cb11e44",
   "versions": [
