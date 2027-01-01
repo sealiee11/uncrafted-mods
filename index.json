@@ -20837,6 +20837,87 @@
   ]
  },
  {
+  "id": "87bf2cda669f4e4a17f2",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "vOtUnmZZ",
+   "PBs6hru1",
+   "AzTyvqTN",
+   "iAxK81AW",
+   "only:DnNYdJsx+XeEZ3fK2"
+  ],
+  "at": 1798829483348,
+  "seconds": 847,
+  "mods": [
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26160518,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24959630,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "6ab2bce90a35429b5049",
+  "size": 22253976,
+  "sha256": "e430437004e98d8ae97795beb4044612b6bcc8082c2f2eaba39c0f911805a898",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-87bf2cda669f4e4a17f2/chatanimation-freecam.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-87bf2cda669f4e4a17f2/chatanimation-freecam.2.uncmod"
+  ]
+ },
+ {
   "id": "0a619975ae013f1d54e9",
   "base": "949c34240cb11e44",
   "versions": [
