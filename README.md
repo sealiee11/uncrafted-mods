@@ -7,12 +7,19 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Bedrock Bridging](https://modrinth.com/mod/bedrock-bridging) | 1.2+mod | MIT | [source](https://github.com/sniffercraft34/Bedrock-Bridging) |
+| [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
+| [Tick Sync](https://modrinth.com/mod/tick-sync) | 2.2.1 | MIT |  |
+| [FastChest Update](https://modrinth.com/mod/fastchest-update) | 1.12+26.4.1 | MIT |  |
+| [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
+| [RailOptimization](https://modrinth.com/mod/railoptimization) | 2.5 | GPL-3.0-only | [source](https://github.com/EasterGhost/RailOptimization) |
+| [Input Optimizer](https://modrinth.com/mod/inputoptimizer) | 1.3.0-mc26.4.1 | LGPL-3.0-only | [source](https://github.com/Kemmlow/inputoptimizer/) |
+| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
+| [Anchor's No Shield Delay](https://modrinth.com/mod/anchors-no-shield-delay) | 2.0.0 | MIT |  |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Glow Trims](https://modrinth.com/mod/glow-trims) | 1.1 | MIT | [source](https://github.com/T0RNATO/glow-trims) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
-| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Drop's Flashlight](https://modrinth.com/mod/drops-flashlight) | fabric-26.4-v1.0.3 | GPL-3.0-only | [source](https://github.com/DropOfAWater/drops-flashlight) |
 | [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
 | [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
@@ -85,10 +92,7 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Better End Sky](https://modrinth.com/mod/better-end-sky) | 0.3.2+26.4 | MIT | [source](https://github.com/PinkGoosik/better-end-sky) |
 | [Hotbar Momentum](https://modrinth.com/mod/hotbar-momentum) | 1.0.1 | MIT |  |
-| [Anchor's No Shield Delay](https://modrinth.com/mod/anchors-no-shield-delay) | 2.0.0 | MIT |  |
-| [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
 | [Armor Durability Indicator](https://modrinth.com/mod/armor-durability-indicator) | 26.4-26.4.1 | MIT |  |
-| [Input Optimizer](https://modrinth.com/mod/inputoptimizer) | 1.3.0-mc26.4.1 | LGPL-3.0-only | [source](https://github.com/Kemmlow/inputoptimizer/) |
 | [EnhancedVisuals](https://modrinth.com/mod/enhancedvisuals) | 1.8.37 | LGPL-2.1-only | [source](https://github.com/CreativeMD/EnhancedVisuals) |
 | [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Falling Leaves](https://modrinth.com/mod/fallingleaves) | 2.0.10+26.4 | MIT | [source](https://github.com/Fourmisain/fallingleaves) |
@@ -113,10 +117,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Panda's Falling Trees](https://modrinth.com/mod/pandas-falling-trees) | 1.0.1+26.4.1-fabric | GPL-3.0-only | [source](https://github.com/ThePandaOliver/Pandas-Falling-Trees) |
 | [PandaLib](https://modrinth.com/mod/pandalib) | 1.0.1+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/ThePandaOliver/PandaLib) |
 | [Minecraft but Crouching dupes items](https://modrinth.com/mod/minecraft-but-crouching-dupes-items) | 1.3 | MIT |  |
-| [Tick Sync](https://modrinth.com/mod/tick-sync) | 2.2.1 | MIT |  |
-| [FastChest Update](https://modrinth.com/mod/fastchest-update) | 1.12+26.4.1 | MIT |  |
-| [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
-| [RailOptimization](https://modrinth.com/mod/railoptimization) | 2.5 | GPL-3.0-only | [source](https://github.com/EasterGhost/RailOptimization) |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
 | [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel-roll) | 3.8.5+26.4.1-fabric | GPL-3.0-only | [source](https://codeberg.org/enjarai/do-a-barrel-roll) |
 | [CICADA](https://modrinth.com/mod/cicada) | 0.15.4+26.4.1 | MIT | [source](https://codeberg.org/enjarai/cicada-lib) |
