@@ -15398,5 +15398,301 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-acd587c38fa54f1e6b18/controlling-morechathistory-structure-layout-optimizer-forcecloseworldloadingscr.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-acd587c38fa54f1e6b18/controlling-morechathistory-structure-layout-optimizer-forcecloseworldloadingscr.2.uncmod"
   ]
+ },
+ {
+  "id": "a7b1b07b48f0ed75089d",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "VtlA3h1m",
+   "iAxK81AW",
+   "AzTyvqTN",
+   "k4hDkApQ",
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "DCkXnx6u",
+   "3n2ZcTRx",
+   "C2VhfOLa",
+   "TlU2wfsm",
+   "Zg7T2K7z",
+   "k7gLLim8"
+  ],
+  "at": 1798815336174,
+  "seconds": 1053,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69502957,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46305265,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24947327,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26148211,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23239684,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ydZic5r4",
+    "slug": "smooth-swapping",
+    "name": "Smooth Swapping",
+    "summary": "Moves items smoothly in inventories",
+    "icon": "https://cdn.modrinth.com/data/ydZic5r4/2d949628d59149ec28c08f50f61d2984dd81ecbb_96.webp",
+    "downloads": 9533576,
+    "version": "2.0.0+fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Schauweg/Smooth-Swapping",
+    "fabric": "smooth_swapping",
+    "authors": [
+     "Schauweg",
+     "Riflusso"
+    ],
+    "about": "Animates item swapping inside Inventories",
+    "page": "",
+    "issues": "https://github.com/Schauweg/Smooth-Swapping/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "x02cBj9Y",
+    "slug": "status-effect-bars",
+    "name": "Status Effect Bars",
+    "summary": "Adds customizable bars to the status effects overlay to show the remaining duration of effects.",
+    "icon": "https://cdn.modrinth.com/data/x02cBj9Y/7ee93fac37512f4f04aa82f15deada7b2ca9269f.png",
+    "downloads": 8792648,
+    "version": "1.0.13",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/A5b84/status-effect-bars",
+    "fabric": "status-effect-bars",
+    "authors": [
+     "A5b84"
+    ],
+    "about": "Adds small customizable bars to the status effects overlay and in the inventory to show the remaining duration of effects.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/status-effect-bars",
+    "issues": "https://github.com/A5b84/status-effect-bars/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "wySVd6d8",
+    "slug": "tooltip-scroll",
+    "name": "Tooltip Scroll",
+    "summary": "The premier Fabric mod that allows you to move/scroll tooltips.",
+    "icon": "https://cdn.modrinth.com/data/wySVd6d8/e410db2a8ad103ba6d7d16602f7747424fcbb530.png",
+    "downloads": 3904711,
+    "version": "1.6.0+26.4",
+    "license": "MIT",
+    "source": "https://github.com/Provismet/Tooltip-Scroll-Fabric",
+    "fabric": "tooltipscroll",
+    "authors": [
+     "Provismet"
+    ],
+    "about": "Allows the tooltip GUI to be moved with the scrollwheel or configurable keys.",
+    "page": "https://github.com/Provismet/Tooltip-Scroll-Fabric",
+    "issues": "https://github.com/Provismet/Tooltip-Scroll-Fabric/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "dpkYdLu5",
+    "slug": "tiertagger",
+    "name": "Tier Tagger",
+    "summary": "Display player's PvP Tiers in their nametag! (MCTiers and SubTiers)",
+    "icon": "https://cdn.modrinth.com/data/dpkYdLu5/615620ee7555fdb5d825427a3b63bb6201d073e2_96.webp",
+    "downloads": 3798226,
+    "version": "2.8.0+mc26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/TierTagger",
+    "fabric": "tiertagger",
+    "authors": [
+     "uku",
+     "netiyiy (original creator)"
+    ],
+    "about": "Display player's PvP Tiers in their nametag!",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "65UyswbY",
+    "slug": "commandkeys",
+    "name": "Command Keys",
+    "summary": "A powerful command macro mod.",
+    "icon": "https://cdn.modrinth.com/data/65UyswbY/d3b3bb722591aef4312e67efe4e93d91341e97a7_96.webp",
+    "downloads": 3587449,
+    "version": "3.106.0+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/TerminalMC/CommandKeys/",
+    "fabric": "commandkeys",
+    "authors": [
+     "NotRyken"
+    ],
+    "about": "Send pre-written chat messages and commands using hotkeys.",
+    "page": "https://modrinth.com/project/65UyswbY",
+    "issues": "https://github.com/TerminalMC/CommandKeys/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "j6yrZogB",
+    "slug": "smooth-gui",
+    "name": "Smooth Gui",
+    "summary": "Makes menu screens open with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/j6yrZogB/513135473a86464be6f7e3f1218942f142698545_96.webp",
+    "downloads": 3362079,
+    "version": "2.1.2+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/SmoothGui",
+    "fabric": "smoothgui",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to gui opening and hotbar.",
+    "page": "https://modrinth.com/mod/smooth-gui",
+    "issues": "https://github.com/Ezzenix/SmoothGui/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "Y8uFrUil",
+    "slug": "ukulib",
+    "name": "ukulib",
+    "icon": "https://cdn.modrinth.com/data/Y8uFrUil/3306adc6d3ba21b11bb14f06f00c21cd5f47e506.webp",
+    "version": "2.3.0+26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/ukulib",
+    "fabric": "ukulib",
+    "authors": [
+     "uku"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 22072865,
+  "sha256": "007a469d44c44f6e2e87d60874a6ddc3400bba2a8129e88c9c00509d97b6c47c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a7b1b07b48f0ed75089d/mouse-tweaks-clumps-freecam-chatanimation-dynamiccrosshair-smooth-swapping-statu.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a7b1b07b48f0ed75089d/mouse-tweaks-clumps-freecam-chatanimation-dynamiccrosshair-smooth-swapping-statu.2.uncmod"
+  ]
  }
 ]
