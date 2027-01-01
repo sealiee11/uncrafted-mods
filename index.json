@@ -7375,5 +7375,121 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-84e3f04d006df15087f3/glowing-trims-mod-smooth-swapping-patpat-auto-clicker-easy-npc-chat-heads.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-84e3f04d006df15087f3/glowing-trims-mod-smooth-swapping-patpat-auto-clicker-easy-npc-chat-heads.2.uncmod"
   ]
+ },
+ {
+  "id": "fa7bcdf81096b47041c6",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "12nx2Vif",
+   "VIUfSXNV",
+   "VtlA3h1m",
+   "PBs6hru1",
+   "bxJB76HB"
+  ],
+  "at": 1798792877383,
+  "seconds": 1336,
+  "mods": [
+   {
+    "project": "f5J5N4a3",
+    "slug": "always-shield",
+    "name": "Always Shield",
+    "summary": "Removes the obnoxious block delay of the shield, so it works the moment you press Right-Click. No more delay and confusion!",
+    "icon": "https://cdn.modrinth.com/data/f5J5N4a3/a8031c3f681cd155cb20ae56b2fddc17b8e95782_96.webp",
+    "downloads": 93774,
+    "version": "1.2.2+mc2x.x-Fabric",
+    "license": "MIT",
+    "source": "https://github.com/Lumynity-Studios/Always-Shield",
+    "fabric": "alwaysshield",
+    "authors": [
+     "JustMili"
+    ],
+    "about": "Removes the obnoxious block delay of the shield, so it works the moment you press Right-Click. No more delay and confusion!",
+    "page": "https://modrinth.com/mod/always-shield",
+    "issues": "https://github.com/JustMili0/Always-Shield/issues",
+    "needs": []
+   },
+   {
+    "project": "EYCL0XqV",
+    "slug": "hotbar-momentum",
+    "name": "Hotbar Momentum",
+    "summary": "Smooth transitions between hotbar slots.",
+    "icon": "https://cdn.modrinth.com/data/EYCL0XqV/1b5145487ec342445bbeecbfe2a72d785bdb22fc_96.webp",
+    "downloads": 237,
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "hotbar_momentum",
+    "authors": [
+     "Onestly (MiT4e)"
+    ],
+    "about": "Smooth, responsive selection transitions for the vanilla hotbar.",
+    "page": "https://t.me/mit4e",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46287424,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "fALzjamp",
+    "slug": "chunky",
+    "name": "Chunky",
+    "summary": "Pre-generates chunks, quickly and efficiently",
+    "icon": "https://cdn.modrinth.com/data/fALzjamp/e1954413665e57b7bae1feef44eda530270c7d47_96.webp",
+    "downloads": 22161390,
+    "version": "1.5.123",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/pop4959/Chunky",
+    "fabric": "chunky",
+    "authors": [
+     "pop4959"
+    ],
+    "about": "Pre-generates chunks, quickly, efficiently, and safely",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator",
+    "issues": "https://github.com/pop4959/Chunky/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 21301304,
+  "sha256": "eb58058b5cdb8c6c2cb9739f21cef390921100dcccfe2bb11eda0d7d91ca2168",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fa7bcdf81096b47041c6/always-shield-hotbar-momentum-clumps-chunky.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fa7bcdf81096b47041c6/always-shield-hotbar-momentum-clumps-chunky.2.uncmod"
+  ]
  }
 ]
