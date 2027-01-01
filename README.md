@@ -5,12 +5,16 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
+| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
+| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
+| [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
+| [Chunky](https://modrinth.com/mod/chunky) | 1.5.123 | GPL-3.0-only | [source](https://github.com/pop4959/Chunky) |
+| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [Merl](https://modrinth.com/mod/downloadableducks-merl) | 1.0.0-26.4 | MIT | [source](https://github.com/downloadableduck/merl) |
-| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
 | [Auto Totem](https://modrinth.com/mod/autototemmod) | 2.1.1 | MIT | [source](https://github.com/MrLan112/Auto-Totem) |
 | [Crystal Macro Mod](https://modrinth.com/mod/crystal-macro) | 2.0.0-port+26.4 | MIT |  |
@@ -21,7 +25,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [FastChest Update](https://modrinth.com/mod/fastchest-update) | 1.12+26.4.1 | MIT |  |
 | [RailOptimization](https://modrinth.com/mod/railoptimization) | 2.5 | GPL-3.0-only | [source](https://github.com/EasterGhost/RailOptimization) |
 | [Input Optimizer](https://modrinth.com/mod/inputoptimizer) | 1.3.0-mc26.4.1 | LGPL-3.0-only | [source](https://github.com/Kemmlow/inputoptimizer/) |
-| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Anchor's No Shield Delay](https://modrinth.com/mod/anchors-no-shield-delay) | 2.0.0 | MIT |  |
 | [Glow Trims](https://modrinth.com/mod/glow-trims) | 1.1 | MIT | [source](https://github.com/T0RNATO/glow-trims) |
 | [Drop's Flashlight](https://modrinth.com/mod/drops-flashlight) | fabric-26.4-v1.0.3 | GPL-3.0-only | [source](https://github.com/DropOfAWater/drops-flashlight) |
@@ -45,7 +48,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
 | [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.7.1+26.4.fabric | MIT | [source](https://github.com/squeeglii/BridgingMod) |
-| [Chunky](https://modrinth.com/mod/chunky) | 1.5.123 | GPL-3.0-only | [source](https://github.com/pop4959/Chunky) |
 | [More Chat History](https://modrinth.com/mod/morechathistory) | 2.0.0 | CC0-1.0 | [source](https://github.com/JackFredMods/MoreChatHistory) |
 | [Controlify (Controller support)](https://modrinth.com/mod/controlify) | 4.1.0+mc26.4 | LGPL-3.0-or-later | [source](https://github.com/isXander/Controlify) |
 | [BetterGrassify](https://modrinth.com/mod/bettergrassify) | 1.8.8+fabric.26.3 | Apache-2.0 | [source](https://github.com/UltimatChamp/BetterGrassify) |
@@ -54,8 +56,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Renice Shot](https://modrinth.com/mod/renice-shot) | 1.4.1+mc26.4.1 | MIT | [source](https://github.com/wechirok/renice-shot) |
 | [Ride & Dash: Airbikes](https://modrinth.com/mod/ride-dash-airbikes) | 0.4.0+mod | MIT | [source](https://github.com/Geegaz-Datapacks/RideDash) |
 | [Automobility: Unofficial Port](https://modrinth.com/mod/automobility-unofficial-port) | 1.3.13+26.4-fabric | MIT | [source](https://git.offchunk.com/Offchunk/automobility-unofficial-port) |
-| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
-| [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
 | [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
