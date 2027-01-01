@@ -9723,5 +9723,45 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6212eb7cad41d03caebb/heart-indicator.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6212eb7cad41d03caebb/heart-indicator.2.uncmod"
   ]
+ },
+ {
+  "id": "6426d63e0268288a5add",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "v8YkKEKN"
+  ],
+  "at": 1798798514049,
+  "seconds": 912,
+  "mods": [
+   {
+    "project": "r8hnR3m9",
+    "slug": "x_ray",
+    "name": "X Ray (no cheats)",
+    "summary": "Find ores in mines faster and easier.",
+    "icon": "https://cdn.modrinth.com/data/r8hnR3m9/2d8ba063feeef5c9ea0378f4216645f0bb77bdfb_96.webp",
+    "downloads": 1006590,
+    "version": "1.1.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "x_ray",
+    "authors": [
+     "BizCub"
+    ],
+    "about": "Find ores faster and easier",
+    "page": "https://modrinth.com/project/r8hnR3m9",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 20983555,
+  "sha256": "887697118d2ca758d71ade2e102737d1a456c8aa0d0c5720d818122d28866e1c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6426d63e0268288a5add/xray.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6426d63e0268288a5add/xray.2.uncmod"
+  ]
  }
 ]
