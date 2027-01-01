@@ -2649,6 +2649,108 @@
   ]
  },
  {
+  "id": "685a0f2666b450b580b6",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "cFubOcXN",
+   "GbXkVp87",
+   "RhaN6vQM",
+   "yTUjz0V5",
+   "UMSZqRff",
+   "only:dw7LChq9"
+  ],
+  "at": 1798781247346,
+  "seconds": 443,
+  "mods": [
+   {
+    "project": "dw7LChq9",
+    "slug": "patpat",
+    "name": "PatPat [Mod & Plugin]",
+    "summary": "Allows you to pat ANY loved and unloved living mobs in Minecraft!",
+    "icon": "https://cdn.modrinth.com/data/dw7LChq9/125417ed34406a044dd53fdf9a7fdfe210a6fcf0_96.webp",
+    "downloads": 3776697,
+    "version": "1.3.3+26.4+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/LopyMine/PatPat",
+    "fabric": "patpat",
+    "authors": [
+     "LopyMine, nikita51"
+    ],
+    "about": "Allows you to pat ANY loved and unloved living mobs in Minecraft!",
+    "page": "https://modrinth.com/mod/patpat",
+    "issues": "https://github.com/LopyMine/patpat/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "uTGjf7vA",
+    "slug": "easy-npc-config-ui",
+    "name": "Easy NPC: Config UI",
+    "icon": "https://cdn.modrinth.com/data/uTGjf7vA/f86a6e2d735af107f38d60a6623d74e5b15c9af8_96.webp",
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc_config_ui",
+    "authors": [
+     "Markus Bordihn"
+    ]
+   },
+   {
+    "project": "Epm6R3P2",
+    "slug": "easy-npc-core",
+    "name": "Easy NPC: Core",
+    "icon": "https://cdn.modrinth.com/data/Epm6R3P2/c1216d7e782dd9333e44159504f52778d0fa7efd_96.webp",
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc",
+    "authors": [
+     "Markus Bordihn"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "62b1311e13484146fed6",
+  "size": 24753059,
+  "sha256": "77ebbc63320ddfcd1573f9c65243c45f4a24302746afecfd3b9a919fa338c221",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-685a0f2666b450b580b6/patpat.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-685a0f2666b450b580b6/patpat.2.uncmod"
+  ]
+ },
+ {
   "id": "45a5377147f5ded941ba",
   "base": "949c34240cb11e44",
   "versions": [
