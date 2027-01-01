@@ -4,6 +4,20 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
+| [More Chat History](https://modrinth.com/mod/morechathistory) | 2.0.0 | CC0-1.0 | [source](https://github.com/JackFredMods/MoreChatHistory) |
+| [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | 1.1.7+26.4.1-fabric | MIT | [source](https://github.com/TelepathicGrunt/StructureLayoutOptimizer) |
+| [kennytvs-epic-force-close-loading-screen-mod-for-fabric](https://modrinth.com/mod/forcecloseworldloadingscreen) | 2.3.8 | MIT | [source](https://github.com/kennytv/kennytvs-epic-force-close-loading-screen-mod-for-fabric/) |
+| [Configured Defaults](https://modrinth.com/mod/configured-defaults) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/configureddefaults) |
+| [Redirected](https://modrinth.com/mod/redirected) | 2.0.2+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/txnimc/Redirected) |
+| [Packed Packs](https://modrinth.com/mod/packed-packs) | 2.5.1+26.4 | MIT | [source](https://github.com/fishstiz/packed_packs) |
+| [quick pack](https://modrinth.com/mod/quick-pack) | fabric-1.5.2+26.3 | MIT | [source](https://github.com/DrexHD/quick-pack) |
+| [Sound Controller](https://modrinth.com/mod/sound-controller) | 1.4.1-mc26.4 | LGPL-3.0-only | [source](https://github.com/BVengo/sound-controller) |
+| [Async Pack Scan](https://modrinth.com/mod/async-pack-scan) | 26.4.0 | MIT | [source](https://git.frohnmeyer-wds.de/JfMods/async-pack-scan) |
+| [Searchables](https://modrinth.com/mod/searchables) | 1.0.1 | MIT | [source](https://github.com/jaredlll08/searchables) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Resourceful Config](https://modrinth.com/mod/resourceful-config) | 7.0.0 | MIT | [source](https://github.com/Team-Resourceful/Resourceful-Config) |
+| [LibJF](https://modrinth.com/mod/libjf) | 26.4.3 | LGPL-3.0-or-later | [source](https://git.frohnmeyer-wds.de/JfMods/LibJF) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
@@ -16,7 +30,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Modify Player Data](https://modrinth.com/mod/modify-player-data) | 0.4.3-26.4 | LGPL-3.0-only | [source](https://github.com/eclipseisoffline/modifyplayerdata) |
 | [Stun Slam Bot](https://modrinth.com/mod/stunslambot) | 3.2+mod | MIT |  |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Architectury API](https://modrinth.com/mod/architectury-api) | 23.3.6+fabric | LGPL-3.0-only | [source](https://github.com/architectury/architectury) |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [MaLiLib](https://modrinth.com/mod/malilib) | 0.31.2 | LGPL-3.0-only | [source](https://github.com/maruohon/malilib/) |
@@ -56,7 +69,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [EnhancedVisuals](https://modrinth.com/mod/enhancedvisuals) | 1.8.37 | LGPL-2.1-only | [source](https://github.com/CreativeMD/EnhancedVisuals) |
 | [CreativeCore](https://modrinth.com/mod/creativecore) | 2.14.28 | LGPL-3.0-only | [source](https://github.com/CreativeMD/CreativeCore) |
 | [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
-| [More Chat History](https://modrinth.com/mod/morechathistory) | 2.0.0 | CC0-1.0 | [source](https://github.com/JackFredMods/MoreChatHistory) |
 | [Falling Leaves](https://modrinth.com/mod/fallingleaves) | 2.0.10+26.4 | MIT | [source](https://github.com/Fourmisain/fallingleaves) |
 | [Nuit](https://modrinth.com/mod/nuit) | mc26.4-1.0.0+fabric | MIT | [source](https://github.com/FlashyReese/nuit) |
 | [Nuit Interop](https://modrinth.com/mod/nuit-interop) | mc26.4.1-1.0.2+fabric | MIT | [source](https://github.com/FlashyReese/fabricskyboxes-interop) |
@@ -89,9 +101,7 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [RailOptimization](https://modrinth.com/mod/railoptimization) | 2.5 | GPL-3.0-only | [source](https://github.com/EasterGhost/RailOptimization) |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
 | [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.7.1+26.4.fabric | MIT | [source](https://github.com/squeeglii/BridgingMod) |
-| [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
 | [Skyboxify](https://modrinth.com/mod/skyboxify) | 3.6.3 | GPL-3.0-only | [source](https://github.com/Nostalgica-Reverie/Skyboxify/) |
-| [Searchables](https://modrinth.com/mod/searchables) | 1.0.1 | MIT | [source](https://github.com/jaredlll08/searchables) |
 | [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel-roll) | 3.8.5+26.4.1-fabric | GPL-3.0-only | [source](https://codeberg.org/enjarai/do-a-barrel-roll) |
 | [CICADA](https://modrinth.com/mod/cicada) | 0.15.4+26.4.1 | MIT | [source](https://codeberg.org/enjarai/cicada-lib) |
 | [HitRange](https://modrinth.com/mod/hitrange) | 1.10.0+mc26.4-fabric | MIT | [source](https://github.com/uku3lig/hitrange) |

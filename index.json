@@ -15003,5 +15003,288 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7ae915382d2cc5b84ed1/mouse-tweaks-chat-heads-carry-on-rei-tweakeroo-glowing-trims-mod-krypton-clumps-.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7ae915382d2cc5b84ed1/mouse-tweaks-chat-heads-carry-on-rei-tweakeroo-glowing-trims-mod-krypton-clumps-.2.uncmod"
   ]
+ },
+ {
+  "id": "acd587c38fa54f1e6b18",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "JlOaVcRt",
+   "ttRU5elY",
+   "PBs6hru1",
+   "qpDhYv1Y",
+   "LMoUD09i",
+   "wgWQV1e7",
+   "whlVilfC",
+   "mbn5DTZf",
+   "cr9ZOE7N",
+   "ZZ3BTQw6",
+   "yxxSBFPA",
+   "QVNG8KGq",
+   "HtPNyeeK",
+   "rqb3oRVK"
+  ],
+  "at": 1798814615584,
+  "seconds": 1378,
+  "mods": [
+   {
+    "project": "xv94TkTM",
+    "slug": "controlling",
+    "name": "Controlling",
+    "summary": "Adds a search bar to the Key-Bindings menu",
+    "icon": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp",
+    "downloads": 45915267,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Controlling",
+    "fabric": "controlling",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Adds the ability to search for keybinds using their name in the KeyBinding menu, this allows players to easily find a key binding in the menu.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/controlling",
+    "issues": "https://github.com/jaredlll08/controlling/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "8qkXwOnk",
+    "slug": "morechathistory",
+    "name": "More Chat History",
+    "summary": "Increases the maximum length of chat history.",
+    "icon": "https://cdn.modrinth.com/data/8qkXwOnk/icon.png",
+    "downloads": 32174496,
+    "version": "2.0.0",
+    "license": "CC0-1.0",
+    "source": "https://github.com/JackFredMods/MoreChatHistory",
+    "fabric": "morechathistory",
+    "authors": [
+     "JackFred"
+    ],
+    "about": "Increases the length of the chat history.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ayPU0OHc",
+    "slug": "structure-layout-optimizer",
+    "name": "Structure Layout Optimizer",
+    "summary": "Attempts to optimize the generation of Jigsaw Structures and NBT pieces",
+    "icon": "https://cdn.modrinth.com/data/ayPU0OHc/0e99f63cf0ba0080df6c35ca50731a849a9decbb_96.webp",
+    "downloads": 10204808,
+    "version": "1.1.7+26.4.1-fabric",
+    "license": "MIT",
+    "source": "https://github.com/TelepathicGrunt/StructureLayoutOptimizer",
+    "fabric": "structure_layout_optimizer",
+    "authors": [
+     "TelepathicGrunt"
+    ],
+    "about": "An attempt at optimizing jigsaw generation",
+    "page": "https://www.curseforge.com/projects/1087831",
+    "issues": "https://github.com/TelepathicGrunt/StructureLayoutOptimizer/issues",
+    "needs": []
+   },
+   {
+    "project": "blWBX5n1",
+    "slug": "forcecloseworldloadingscreen",
+    "name": "kennytvs-epic-force-close-loading-screen-mod-for-fabric",
+    "summary": "Instantly closes the loading terrain screen on world changing and drastically reduces the resource pack loading screen duration",
+    "icon": "https://cdn.modrinth.com/data/blWBX5n1/d492b6615d766b09e2e5a274f224e1649dbeea21_96.webp",
+    "downloads": 8754692,
+    "version": "2.3.8",
+    "license": "MIT",
+    "source": "https://github.com/kennytv/kennytvs-epic-force-close-loading-screen-mod-for-fabric/",
+    "fabric": "forcecloseworldloadingscreen",
+    "authors": [
+     "kennytv"
+    ],
+    "about": "Force closes the level receiving and resource pack loading screen instead of having to wait for the chunks you're in to be sent",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "SISoSFPP",
+    "slug": "configured-defaults",
+    "name": "Configured Defaults",
+    "summary": "Allows for providing defaults for files absent in .minecraft like configs. A quintessential modpack utility.",
+    "icon": "https://cdn.modrinth.com/data/SISoSFPP/978124ac801a3082e91ccad13dd6e8fd2d5f599f_96.webp",
+    "downloads": 7357011,
+    "version": "26.4.1",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/configureddefaults",
+    "fabric": "configureddefaults",
+    "authors": [
+     "Fuzs"
+    ],
+    "about": "Allows for providing defaults for files absent in .minecraft like configs. A quintessential modpack utility.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/configured-defaults",
+    "issues": "https://github.com/Fuzss/configured-defaults/issues",
+    "needs": []
+   },
+   {
+    "project": "hhnR8xqU",
+    "slug": "redirected",
+    "name": "Redirected",
+    "summary": "Memory optimization mod that prevents duplication of Enum values.",
+    "icon": "https://cdn.modrinth.com/data/hhnR8xqU/73c92b1cb384a94079d619651eeff5d0153b4eef_96.webp",
+    "downloads": 6239527,
+    "version": "2.0.2+26.4.1-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/txnimc/Redirected",
+    "fabric": "redirected",
+    "authors": [
+     "ol1v3"
+    ],
+    "about": "Memory optimization mod that prevents duplication of Enum values.",
+    "page": "https://github.com/txnimc/Redirected",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "8Pq6Exn2",
+    "slug": "packed-packs",
+    "name": "Packed Packs",
+    "summary": "Pack resource and data packs into profiles with multiple selection, drag and drop, and extended mouse and keyboard controls.",
+    "icon": "https://cdn.modrinth.com/data/8Pq6Exn2/ddfa6a6bc6bc282160fa92b70df711fab6948d01.png",
+    "downloads": 3639415,
+    "version": "2.5.1+26.4",
+    "license": "MIT",
+    "source": "https://github.com/fishstiz/packed_packs",
+    "fabric": "packed_packs",
+    "authors": [
+     "fishstiz"
+    ],
+    "about": "Pack packs into profiles with multiple selection, drag and drop, and extended mouse and keyboard controls.",
+    "page": "",
+    "issues": "https://github.com/fishstiz/packed_packs/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "pSISfJ4O",
+    "slug": "quick-pack",
+    "name": "quick pack",
+    "summary": "Optimize datapack / resourcepack zip file loading times",
+    "icon": "https://cdn.modrinth.com/data/pSISfJ4O/fa5672b029c13f52a4c767724539a955548b97f2.png",
+    "downloads": 3366769,
+    "version": "fabric-1.5.2+26.3",
+    "license": "MIT",
+    "source": "https://github.com/DrexHD/quick-pack",
+    "fabric": "quick-pack",
+    "authors": [
+     "Drex"
+    ],
+    "about": "Improve datapack / resourcepack zip file loading times",
+    "page": "",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "uY9zbflw",
+    "slug": "sound-controller",
+    "name": "Sound Controller",
+    "summary": "Have complete control over the volume of every sound in the game, with both global and region-based audio controls.",
+    "icon": "https://cdn.modrinth.com/data/uY9zbflw/c20f0a6ac542e9c147e452b57211ea85e717c19b.png",
+    "downloads": 2334793,
+    "version": "1.4.1-mc26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/BVengo/sound-controller",
+    "fabric": "soundcontroller",
+    "authors": [
+     "BVengo"
+    ],
+    "about": "Have complete control over the volume of all sounds played in the game.",
+    "page": "",
+    "issues": "https://github.com/BVengo/sound-controller/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "FuRR0tKd",
+    "slug": "async-pack-scan",
+    "name": "Async Pack Scan",
+    "summary": "Speeds up the resource pack organizer screen",
+    "icon": "https://cdn.modrinth.com/data/FuRR0tKd/8f70a4a1c82eb0fd3af78cda02160fc521159dd1_96.webp",
+    "downloads": 1713793,
+    "version": "26.4.0",
+    "license": "MIT",
+    "source": "https://git.frohnmeyer-wds.de/JfMods/async-pack-scan",
+    "fabric": "async-pack-scan",
+    "authors": [
+     "JFronny"
+    ],
+    "about": "Speeds up the resource pack organizer screen",
+    "page": "https://jfronny.gitlab.io/",
+    "issues": "https://git.jfronny.dev/JfMods/Slyde/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "fuuu3xnx",
+    "slug": "searchables",
+    "name": "Searchables",
+    "icon": "https://cdn.modrinth.com/data/fuuu3xnx/206971d54b37b30a2e728b1c194f7f096963d05a_96.webp",
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/searchables",
+    "fabric": "searchables",
+    "authors": [
+     "Jaredlll08"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "M1953qlQ",
+    "slug": "resourceful-config",
+    "name": "Resourceful Config",
+    "icon": "https://cdn.modrinth.com/data/M1953qlQ/cadcab644905f7e9ee92220d29f5c27113eb167b_96.webp",
+    "version": "7.0.0",
+    "license": "MIT",
+    "source": "https://github.com/Team-Resourceful/Resourceful-Config",
+    "fabric": "resourcefulconfig",
+    "authors": [
+     "ThatGravyBoat"
+    ]
+   },
+   {
+    "project": "WKwQAwke",
+    "slug": "libjf",
+    "name": "LibJF",
+    "icon": "https://cdn.modrinth.com/data/WKwQAwke/icon.png",
+    "version": "26.4.3",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://git.frohnmeyer-wds.de/JfMods/LibJF",
+    "fabric": "libjf",
+    "authors": [
+     "JFronny"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 17,
+  "room": 59,
+  "size": 21746697,
+  "sha256": "18be8fbaee90ada5e82eafaefaf8c362cefb81fcd0c610590403b01086b5c2e2",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-acd587c38fa54f1e6b18/controlling-morechathistory-structure-layout-optimizer-forcecloseworldloadingscr.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-acd587c38fa54f1e6b18/controlling-morechathistory-structure-layout-optimizer-forcecloseworldloadingscr.2.uncmod"
+  ]
  }
 ]
