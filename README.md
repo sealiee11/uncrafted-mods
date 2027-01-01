@@ -4,14 +4,16 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
+| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Crystal Carpet Addition](https://modrinth.com/mod/crystalcarpetaddition) | 1.15.1+mc26.4 | GPL-3.0-only | [source](https://github.com/Crystal0404/CrystalCarpetAddition) |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [FallingTree](https://modrinth.com/mod/fallingtree) | 26.4.1-26.4.1.2 | LGPL-3.0-only | [source](https://github.com/RakambdaOrg/FallingTree) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [PolyReflex (Reflex / Anti-Lag / Hit-Reg)](https://modrinth.com/mod/polyreflex) | 0.2.4 | GPL-3.0-only | [source](https://github.com/Polyfrost/PolyReflex/) |
 | [Optimal Aim](https://modrinth.com/mod/optimal-aim) | 1.1.7 | Apache-2.0 | [source](https://github.com/sootysplash/optimal-aim) |
 | [Argus - Zoom & Freelook](https://modrinth.com/mod/olympus-argus) | 1.0.1 | GPL-3.0-only | [source](https://github.com/OlympusMods/Argus) |
@@ -25,10 +27,8 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Proteus - UI Library](https://modrinth.com/mod/proteus) | 1.2.1+fabric-26.4.1 | GPL-3.0-only | [source](https://github.com/OlympusMods/Proteus) |
 | [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
-| [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Better Mace](https://modrinth.com/mod/mace) | 1.0.0 | Apache-2.0 | [source](https://github.com/Eclipse-Studios/better_maces) |
 | [Expanded Mace Enchantings](https://modrinth.com/mod/expanded-mace-enchantings) | 1.13.1+mod | Apache-2.0 |  |
-| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Controlify (Controller support)](https://modrinth.com/mod/controlify) | 4.1.0+mc26.4 | LGPL-3.0-or-later | [source](https://github.com/isXander/Controlify) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
 | [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
