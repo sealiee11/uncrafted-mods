@@ -1815,6 +1815,94 @@
   ]
  },
  {
+  "id": "ad6d3eea975d392b2678",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "xV4m3YdH",
+   "FFM7lJli",
+   "QlKFQWl8",
+   "8CDZT4bq",
+   "vOtUnmZZ",
+   "bxJB76HB",
+   "only:fALzjamp"
+  ],
+  "at": 1798772102280,
+  "seconds": 334,
+  "mods": [
+   {
+    "project": "fALzjamp",
+    "slug": "chunky",
+    "name": "Chunky",
+    "summary": "Pre-generates chunks, quickly and efficiently",
+    "icon": "https://cdn.modrinth.com/data/fALzjamp/e1954413665e57b7bae1feef44eda530270c7d47_96.webp",
+    "version": "1.5.123",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/pop4959/Chunky",
+    "fabric": "chunky",
+    "authors": [
+     "pop4959"
+    ],
+    "about": "Pre-generates chunks, quickly, efficiently, and safely",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator",
+    "issues": "https://github.com/pop4959/Chunky/issues",
+    "downloads": 22156663,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "lhGA9TYQ",
+    "slug": "architectury-api",
+    "name": "Architectury API",
+    "icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+    "version": "23.3.6+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/architectury/architectury",
+    "fabric": "architectury",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "b2594ba46daad4639076",
+  "size": 28112774,
+  "sha256": "b4f7db4af5d5dcdcb540bfc41529b4a2ee02ae2d76a5338c508de95c909d3126",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ad6d3eea975d392b2678/chunky.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ad6d3eea975d392b2678/chunky.2.uncmod"
+  ]
+ },
+ {
   "id": "d422d674be8f34574dde",
   "base": "949c34240cb11e44",
   "versions": [
