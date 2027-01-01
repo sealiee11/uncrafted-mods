@@ -8,6 +8,20 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
+| [More Chat History](https://modrinth.com/mod/morechathistory) | 2.0.0 | CC0-1.0 | [source](https://github.com/JackFredMods/MoreChatHistory) |
+| [Falling Leaves](https://modrinth.com/mod/fallingleaves) | 2.0.10+26.4 | MIT | [source](https://github.com/Fourmisain/fallingleaves) |
+| [Nuit](https://modrinth.com/mod/nuit) | mc26.4-1.0.0+fabric | MIT | [source](https://github.com/FlashyReese/nuit) |
+| [Nuit Interop](https://modrinth.com/mod/nuit-interop) | mc26.4.1-1.0.2+fabric | MIT | [source](https://github.com/FlashyReese/fabricskyboxes-interop) |
+| [MiniHUD](https://modrinth.com/mod/minihud) | 0.42.2 | LGPL-3.0-only | [source](https://github.com/maruohon/minihud/) |
+| [Animatica Refabricated](https://modrinth.com/mod/animaticarefabricated) | 0.8.0+beta.1+26.4-fabric | LGPL-3.0-only | [source](https://github.com/coredex-source/AnimaticaRefabricated) |
+| [Entity View Distance](https://modrinth.com/mod/entity-view-distance) | 1.10.0+26.4 | LGPL-3.0-only | [source](https://github.com/Patbox/EntityViewDistance) |
+| [CalcMod](https://modrinth.com/mod/calcmod) | 1.6.1+fabric.26.4 | MIT | [source](https://github.com/js802025/calcmod) |
+| [ClickThrough Plus](https://modrinth.com/mod/clickthrough-plus) | 3.6.6+26.3-fabric | MIT | [source](https://github.com/cassiancc/ClickThrough-Plus) |
+| [Auto Clicker](https://modrinth.com/mod/auto-clicker) | 26.4.0.1 | MIT | [source](https://github.com/AdvancedXRay/Auto-Clicker-Fabric) |
+| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
+| [MaLiLib](https://modrinth.com/mod/malilib) | 0.31.2 | LGPL-3.0-only | [source](https://github.com/maruohon/malilib/) |
+| [Asphodel API](https://modrinth.com/mod/asphodel-api) | 1.5.7+26.4.1-fabric | MIT | [source](https://github.com/cassiancc/Asphodel-API) |
 | [Slash Fly](https://modrinth.com/mod/slashfly) | 1.3.3 | GPL-3.0-or-later | [source](https://github.com/Hedgehog-Technologies/SlashFly) |
 | [Entity Collision Optimizer](https://modrinth.com/mod/entity-collision-optimizer) | 1.0.0-mc26.4-alpha.14 | MIT | [source](https://github.com/water2004/EntityCollisionOptimizer) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
@@ -23,11 +37,9 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [MiClient](https://modrinth.com/mod/miclient) | 1.4.0+mc26.4 | Apache-2.0 |  |
 | [Always Shield](https://modrinth.com/mod/always-shield) | 1.2.2+mc2x.x-Fabric | MIT | [source](https://github.com/Lumynity-Studios/Always-Shield) |
 | [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
-| [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
 | [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
 | [Status Effect Bars](https://modrinth.com/mod/status-effect-bars) | 1.0.13 | LGPL-3.0-only | [source](https://github.com/A5b84/status-effect-bars) |
-| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Proteus - UI Library](https://modrinth.com/mod/proteus) | 1.2.1+fabric-26.4.1 | GPL-3.0-only | [source](https://github.com/OlympusMods/Proteus) |
 | [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
 | [Better Mace](https://modrinth.com/mod/mace) | 1.0.0 | Apache-2.0 | [source](https://github.com/Eclipse-Studios/better_maces) |
@@ -63,7 +75,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [X Ray (no cheats)](https://modrinth.com/mod/x_ray) | 1.1.1 | MIT |  |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [PatPat [Mod & Plugin]](https://modrinth.com/mod/patpat) | 1.3.3+26.4+fabric | LGPL-3.0-only | [source](https://github.com/LopyMine/PatPat) |
-| [Auto Clicker](https://modrinth.com/mod/auto-clicker) | 26.4.0.1 | MIT | [source](https://github.com/AdvancedXRay/Auto-Clicker-Fabric) |
 | [Heart Indicator](https://modrinth.com/mod/heart-indicator) | 26.4.1 | MIT |  |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
 | [Centered Crosshair](https://modrinth.com/mod/centered-crosshair) | 1.7.0 | MIT | [source](https://github.com/JustAlittleWolf/centered-crosshair) |
@@ -77,7 +88,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Explosive Enhancement](https://modrinth.com/mod/explosive-enhancement) | 1.4.2-26.4 | MIT | [source](https://github.com/Superkat32/Explosive-Enhancement) |
 | [Orbitalstrike Cannon](https://modrinth.com/mod/orbitalstrike-plugin) | OrbitalStrike-Fabric-1.0.1 | MIT | [source](https://github.com/xFairyzz/orbitalstrike) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
-| [Nuit](https://modrinth.com/mod/nuit) | mc26.4-1.0.0+fabric | MIT | [source](https://github.com/FlashyReese/nuit) |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | 26.4.1-0.0.12-fabric | LGPL-3.0-only | [source](https://github.com/50ap5ud5/BoatItemView) |
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | fabric-26.4-2.3.9 | AGPL-3.0-or-later | [source](https://codeberg.org/Inventory-Profiles-Next-Mod/IPN) |
 | [libIPN](https://modrinth.com/mod/libipn) | fabric-26.4-6.10.0 | AGPL-3.0-or-later | [source](https://github.com/blackd/libIPN) |
@@ -85,7 +95,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Roughly Enough Items (REI)](https://modrinth.com/mod/rei) | 26.4.827+fabric | MIT | [source](https://github.com/shedaniel/RoughlyEnoughItems) |
 | [Tweakeroo](https://modrinth.com/mod/tweakeroo) | 0.31.3 | LGPL-3.0-only | [source](https://github.com/maruohon/tweakeroo/) |
 | [Architectury API](https://modrinth.com/mod/architectury-api) | 23.3.6+fabric | LGPL-3.0-only | [source](https://github.com/architectury/architectury) |
-| [MaLiLib](https://modrinth.com/mod/malilib) | 0.31.2 | LGPL-3.0-only | [source](https://github.com/maruohon/malilib/) |
 | [EnhancedVisuals](https://modrinth.com/mod/enhancedvisuals) | 1.8.37 | LGPL-2.1-only | [source](https://github.com/CreativeMD/EnhancedVisuals) |
 | [CreativeCore](https://modrinth.com/mod/creativecore) | 2.14.28 | LGPL-3.0-only | [source](https://github.com/CreativeMD/CreativeCore) |
 | [Particle Rain](https://modrinth.com/mod/particle-rain) | v4.0.5+26.4-fabric | MIT | [source](https://github.com/PigCart/particle-rain) |

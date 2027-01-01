@@ -12545,6 +12545,320 @@
   ]
  },
  {
+  "id": "cf7fc4a4a6b86fb9bd75",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "qpDhYv1Y",
+   "afeXnU8G",
+   "PBs6hru1",
+   "FFM7lJli",
+   "EIBY5Qn5",
+   "JdCRaFdB",
+   "PtfceDCk",
+   "2j9AnLrn",
+   "ghCOz606",
+   "s54lnnv1",
+   "tLDCFM6O",
+   "9tiMUGtS",
+   "vuMgndET",
+   "GbXkVp87"
+  ],
+  "at": 1798808499275,
+  "seconds": 1387,
+  "mods": [
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56478993,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "8qkXwOnk",
+    "slug": "morechathistory",
+    "name": "More Chat History",
+    "summary": "Increases the maximum length of chat history.",
+    "icon": "https://cdn.modrinth.com/data/8qkXwOnk/icon.png",
+    "downloads": 32172208,
+    "version": "2.0.0",
+    "license": "CC0-1.0",
+    "source": "https://github.com/JackFredMods/MoreChatHistory",
+    "fabric": "morechathistory",
+    "authors": [
+     "JackFred"
+    ],
+    "about": "Increases the length of the chat history.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "WhbRG4iK",
+    "slug": "fallingleaves",
+    "name": "Falling Leaves",
+    "summary": "Adds a neat little particle effect to leaf blocks",
+    "icon": "https://cdn.modrinth.com/data/WhbRG4iK/58f5b66cb54787d9c25228d667f61144371c3867_96.webp",
+    "downloads": 29408249,
+    "version": "2.0.10+26.4",
+    "license": "MIT",
+    "source": "https://github.com/Fourmisain/fallingleaves",
+    "fabric": "fallingleaves",
+    "authors": [
+     "Fourmisain",
+     "BrekiTomasson",
+     "RandomMcSomethin"
+    ],
+    "about": "\"How the gentle wind \nbeckons through the leaves \nas autumn colors fall,\ndancing in a swirl \nof golden memories:\nthe loveliest lies of all.\"",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/falling-leaves-fabric",
+    "issues": "https://github.com/RandomMcSomethin/fallingleaves/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "YBz7DOs8",
+    "slug": "nuit",
+    "name": "Nuit",
+    "summary": "Allows resource packs to define custom skyboxes. Formerly FabricSkyboxes",
+    "icon": "https://cdn.modrinth.com/data/YBz7DOs8/a3f83fe38d8de6243891693840c6b1b064757bfe_96.webp",
+    "downloads": 15454850,
+    "version": "mc26.4-1.0.0+fabric",
+    "license": "MIT",
+    "source": "https://github.com/FlashyReese/nuit",
+    "fabric": "nuit",
+    "authors": [
+     "AMereBagatelle",
+     "FlashyReese"
+    ],
+    "about": "Adds custom skybox support to Minecraft",
+    "page": "https://flashyreese.me/",
+    "issues": "https://github.com/FlashyReese/nuit/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "HpdHOPOp",
+    "slug": "nuit-interop",
+    "name": "Nuit Interop",
+    "summary": "Nuit Interoperability for OptiFine/MCPatcher and legacy FabricSkyBoxes sky formats",
+    "icon": "https://cdn.modrinth.com/data/HpdHOPOp/4997b6770402493f256d0e1f56c6084ea44fce29_96.webp",
+    "downloads": 11053205,
+    "version": "mc26.4.1-1.0.2+fabric",
+    "license": "MIT",
+    "source": "https://github.com/FlashyReese/fabricskyboxes-interop",
+    "fabric": "nuit_interop",
+    "authors": [
+     "FlashyReese"
+    ],
+    "about": "Nuit Interoperability for MCPatcher/OptiFine/FabricSkyBoxes Skies",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": [
+     "nuit"
+    ]
+   },
+   {
+    "project": "UMxybHE8",
+    "slug": "minihud",
+    "name": "MiniHUD",
+    "summary": "A \"mini F3\" HUD mod, also with various overlays like light level, spawn chunks, slime chunks etc.",
+    "icon": "https://cdn.modrinth.com/data/UMxybHE8/4adf057a251f694983af139a06839e33bcd7a419.png",
+    "downloads": 7408906,
+    "version": "0.42.2",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/maruohon/minihud/",
+    "fabric": "minihud",
+    "authors": [
+     "masa"
+    ],
+    "about": "Configurable \"mini-F3\" info lines, and various overlay renderers",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/minihud",
+    "issues": "https://github.com/maruohon/minihud/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "xEyZuswh",
+    "slug": "animaticarefabricated",
+    "name": "Animatica Refabricated",
+    "summary": "A fork of Animatica implementing the OptiFine/MCPatcher animated texture format.",
+    "icon": "https://cdn.modrinth.com/data/xEyZuswh/7f2b47384ecac893a320f6863b18cbe69d7852ee_96.webp",
+    "downloads": 7262913,
+    "version": "0.8.0+beta.1+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/coredex-source/AnimaticaRefabricated",
+    "fabric": "animatica",
+    "authors": [
+     "FoundationGames, coredex-source"
+    ],
+    "about": "Allow for animating more game textures using the MCPatcher/OptiFine animation format",
+    "page": "https://github.com/coredex-source/AnimaticaRefabricated",
+    "issues": "https://github.com/coredex-source/AnimaticaRefabricated/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ihnBJ6on",
+    "slug": "entity-view-distance",
+    "name": "Entity View Distance",
+    "summary": "This mods allows more precise manipulation of entity view distance on client and server",
+    "icon": "https://cdn.modrinth.com/data/ihnBJ6on/c200c6cb193f3d71c9041ea4ee746556689376fc_96.webp",
+    "downloads": 5244699,
+    "version": "1.10.0+26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Patbox/EntityViewDistance",
+    "fabric": "entity-view-distance",
+    "authors": [
+     "Patbox"
+    ],
+    "about": "This mods allows more precise manipulation of entity view distance on client and server",
+    "page": "https://pb4.eu/",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "XoHTb2Ap",
+    "slug": "calcmod",
+    "name": "CalcMod",
+    "summary": "A calculator in your chat with shortcuts designed for Minecraft",
+    "icon": "https://cdn.modrinth.com/data/XoHTb2Ap/fe87f9fb4d48afbe539314b17e1be68ba242e58a.gif",
+    "downloads": 3785868,
+    "version": "1.6.1+fabric.26.4",
+    "license": "MIT",
+    "source": "https://github.com/js802025/calcmod",
+    "fabric": "calcmod",
+    "authors": [
+     "js802025",
+     "shadeydo"
+    ],
+    "about": "A calculator in your chat with shortcuts designed for Minecraft.",
+    "page": "https://github.com/js802025/calcmod",
+    "issues": "https://github.com/js802025/calcmod/issues",
+    "needs": []
+   },
+   {
+    "project": "fJi8nm80",
+    "slug": "clickthrough-plus",
+    "name": "ClickThrough Plus",
+    "summary": "Click through Signs and Item Frames to Chests and other containers - a port of ClickThrough to modern versions.",
+    "icon": "https://cdn.modrinth.com/data/fJi8nm80/5ea9aeeb89e08524310ae9e6b71f793e2ba63e0f_96.webp",
+    "downloads": 2395477,
+    "version": "3.6.6+26.3-fabric",
+    "license": "MIT",
+    "source": "https://github.com/cassiancc/ClickThrough-Plus",
+    "fabric": "clickthrough",
+    "authors": [
+     "cassiancc"
+    ],
+    "about": "Click through Signs and Item Frames to Chests and other containers - a port of ClickThrough to modern versions.",
+    "page": "https://modrinth.com/mod/clickthrough+",
+    "issues": "https://github.com/cassiancc/ClickThrough-Plus/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "r8axuw4u",
+    "slug": "auto-clicker",
+    "name": "Auto Clicker",
+    "summary": "Relatively complete auto clicker for Minecraft that avoid abusing game mechanics and prefers vanilla like interactions",
+    "icon": "https://cdn.modrinth.com/data/r8axuw4u/879070220f9fa6696b919766875d93c785651a3b_96.webp",
+    "downloads": 1854055,
+    "version": "26.4.0.1",
+    "license": "MIT",
+    "source": "https://github.com/AdvancedXRay/Auto-Clicker-Fabric",
+    "fabric": "autoclicker",
+    "authors": [
+     "ErrorMikey",
+     "Advanced XRay team"
+    ],
+    "about": "Automatically left and right clicks for you, how kind!",
+    "page": "https://mikey.pro/",
+    "issues": "https://github.com/advancedxray/auto-clicker/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "GcWjdA9I",
+    "slug": "malilib",
+    "name": "MaLiLib",
+    "icon": "https://cdn.modrinth.com/data/GcWjdA9I/a530ae55df5e0c405f5cf1b3e4fd6163a398bdc3.png",
+    "version": "0.31.2",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/maruohon/malilib/",
+    "fabric": "malilib",
+    "authors": [
+     "masa"
+    ]
+   },
+   {
+    "project": "ZLBHdIxU",
+    "slug": "asphodel-api",
+    "name": "Asphodel API",
+    "icon": "https://cdn.modrinth.com/data/ZLBHdIxU/c39dfc87f37d798d6186afab710b8e7aaa54d554_96.webp",
+    "version": "1.5.7+26.4.1-fabric",
+    "license": "MIT",
+    "source": "https://github.com/cassiancc/Asphodel-API",
+    "fabric": "asphodel_api",
+    "authors": [
+     "cassiancc"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23391329,
+  "sha256": "e70f1c5f93bd79b24995db1d33b69e4cbd85c4e4a6cc4d426eea4ee00267a700",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cf7fc4a4a6b86fb9bd75/chat-heads-morechathistory-fallingleaves-nuit-nuit-interop-minihud-animaticarefa.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cf7fc4a4a6b86fb9bd75/chat-heads-morechathistory-fallingleaves-nuit-nuit-interop-minihud-animaticarefa.2.uncmod"
+  ]
+ },
+ {
   "id": "a5fda5b7bd85944e3e37",
   "base": "949c34240cb11e44",
   "versions": [
