@@ -6670,5 +6670,97 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6b5b688c051dab99cc74/chat-heads-optigui-mouse-tweaks-freecam-chatanimation-enhancedvisuals.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6b5b688c051dab99cc74/chat-heads-optigui-mouse-tweaks-freecam-chatanimation-enhancedvisuals.2.uncmod"
   ]
+ },
+ {
+  "id": "46a4edb602bd8ad8335d",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "niRl5TE1",
+   "PBs6hru1",
+   "5gm6MHc3",
+   "pzdze2tj",
+   "iAxK81AW",
+   "AzTyvqTN",
+   "2KxJrTdE",
+   "sNncWsDz",
+   "only:DnNYdJsx"
+  ],
+  "at": 1798790987176,
+  "seconds": 1332,
+  "mods": [
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26144580,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "OsZiaDHq",
+    "slug": "creativecore",
+    "name": "CreativeCore",
+    "icon": "https://cdn.modrinth.com/data/OsZiaDHq/4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp",
+    "version": "2.14.28",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/CreativeMD/CreativeCore",
+    "fabric": "creativecore",
+    "authors": [
+     "CreativeMD",
+     "AriaFreeze"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "6b5b688c051dab99cc74",
+  "size": 27837840,
+  "sha256": "682da71e44438c2a1884ca3a56d7762c04184cd1617eb5c68593332f47f3e065",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-46a4edb602bd8ad8335d/chatanimation.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-46a4edb602bd8ad8335d/chatanimation.2.uncmod"
+  ]
  }
 ]
