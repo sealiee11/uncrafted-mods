@@ -4,6 +4,9 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Ride & Dash: Airbikes](https://modrinth.com/mod/ride-dash-airbikes) | 0.4.0+mod | MIT | [source](https://github.com/Geegaz-Datapacks/RideDash) |
+| [Automobility: Unofficial Port](https://modrinth.com/mod/automobility-unofficial-port) | 1.3.13+26.4-fabric | MIT | [source](https://git.offchunk.com/Offchunk/automobility-unofficial-port) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
@@ -15,7 +18,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Tier Tagger](https://modrinth.com/mod/tiertagger) | 2.8.0+mc26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/TierTagger) |
 | [Command Keys](https://modrinth.com/mod/commandkeys) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/CommandKeys/) |
 | [Smooth Gui](https://modrinth.com/mod/smooth-gui) | 2.1.2+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/SmoothGui) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
 | [ukulib](https://modrinth.com/mod/ukulib) | 2.3.0+26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/ukulib) |
 | [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |

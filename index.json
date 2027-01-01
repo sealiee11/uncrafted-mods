@@ -15694,5 +15694,82 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a7b1b07b48f0ed75089d/mouse-tweaks-clumps-freecam-chatanimation-dynamiccrosshair-smooth-swapping-statu.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a7b1b07b48f0ed75089d/mouse-tweaks-clumps-freecam-chatanimation-dynamiccrosshair-smooth-swapping-statu.2.uncmod"
   ]
+ },
+ {
+  "id": "84b88fdf9f2c1f829d5d",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "eQlvlGFy",
+   "WAcODyXh",
+   "PBs6hru1"
+  ],
+  "at": 1798816293216,
+  "seconds": 700,
+  "mods": [
+   {
+    "project": "qOrqTVcN",
+    "slug": "ride-dash-airbikes",
+    "name": "Ride & Dash: Airbikes",
+    "summary": "A datapack adding flying vehicles. Ride in style with these customizeable airbikes !",
+    "icon": "https://cdn.modrinth.com/data/qOrqTVcN/5ba7d17fb2c9a705be4e7e780dbebced2a9597c6_96.webp",
+    "downloads": 8272,
+    "version": "0.4.0+mod",
+    "license": "MIT",
+    "source": "https://github.com/Geegaz-Datapacks/RideDash",
+    "fabric": "mr_ride_dashairbikes",
+    "authors": [
+     "Geegaz"
+    ],
+    "about": "A datapack adding flying vehicles. Ride in style with these customizeable airbikes !",
+    "page": "https://modrinth.com/datapack/ride-dash-airbikes",
+    "issues": "https://github.com/Geegaz-Datapacks/RideDash/issues",
+    "needs": []
+   },
+   {
+    "project": "B6d5S1wQ",
+    "slug": "automobility-unofficial-port",
+    "name": "Automobility: Unofficial Port",
+    "summary": "Build, tune and drive customizable cars. Craft vehicle parts, shape your roads and explore with friends. Unofficial port of Automobility for Minecraft 26.x on Fabric and NeoForge.",
+    "icon": "https://cdn.modrinth.com/data/B6d5S1wQ/89af8855a724a5baa66b1cfaf777fe818a620b4d.png",
+    "downloads": 37451,
+    "version": "1.3.13+26.4-fabric",
+    "license": "MIT",
+    "source": "https://git.offchunk.com/Offchunk/automobility-unofficial-port",
+    "fabric": "automobility",
+    "authors": [
+     "FoundationGames",
+     "David",
+     "milkucha"
+    ],
+    "about": "Unofficial Automobility port for Minecraft 26.4 and 26.4.1 on Fabric. Includes Momentum, vehicle lighting and multiplayer driving fixes.",
+    "page": "https://modrinth.com/mod/automobility-unofficial-port",
+    "issues": "https://git.offchunk.com/Offchunk/automobility-unofficial-port/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 1,
+  "room": 59,
+  "size": 28857738,
+  "sha256": "cd606a5609f34d2fe16c08e1dd585e3c8da2f0acec2de195e63cb38c9d585ac7",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-84b88fdf9f2c1f829d5d/ride-dash-airbikes-automobility-unofficial-port.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-84b88fdf9f2c1f829d5d/ride-dash-airbikes-automobility-unofficial-port.2.uncmod"
+  ]
  }
 ]
