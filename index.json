@@ -17595,5 +17595,64 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4c2d0c97978f9ed6d625/autototemmod.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/f3d584a457522c557ab78dd19c3c85407de06e74/autototemmod.uncmod"
+ },
+ {
+  "id": "4bf45a7ef64c061c77fc",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Mp8k1wXt",
+   "PBs6hru1",
+   "53t1hJIy",
+   "only:N0JELY6V"
+  ],
+  "at": 1798821306113,
+  "seconds": 283,
+  "mods": [
+   {
+    "project": "N0JELY6V",
+    "slug": "crystal-macro",
+    "name": "Crystal Macro Mod",
+    "summary": "Automatically places and breakes Crystals for you, with adjustable settings. NOTE: THIS MOD IS NOT MEANT TO BE USED FOR BREAKING ANY SERVER RULES",
+    "icon": "https://cdn.modrinth.com/data/N0JELY6V/4e5f23e1a604aad4ffe46a237bdd93010ae8ca76_96.webp",
+    "downloads": 11654,
+    "version": "2.0.0-port+26.4",
+    "license": "MIT",
+    "source": null,
+    "fabric": "aseity",
+    "authors": [
+     "aseity"
+    ],
+    "about": "A standalone crystal PvP macro mod with a clean GUI by aseity.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "only": "634b26c3762f7d7d00a6",
+  "size": 13677852,
+  "sha256": "db643f4df3b38ab234a2ff8dff34268e2e0d0b2c437406e70941fd0b54422aa7",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4bf45a7ef64c061c77fc/crystal-macro.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/9c133b8b4973d0288acc50938a3e77d4cbd1b232/crystal-macro.uncmod"
  }
 ]
