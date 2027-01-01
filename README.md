@@ -4,8 +4,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
+| [Auto Totem](https://modrinth.com/mod/autototemmod) | 2.1.1 | MIT | [source](https://github.com/MrLan112/Auto-Totem) |
+| [Crystal Macro Mod](https://modrinth.com/mod/crystal-macro) | 2.0.0-port+26.4 | MIT |  |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
 | [Bedrock Bridging](https://modrinth.com/mod/bedrock-bridging) | 1.2+mod | MIT | [source](https://github.com/sniffercraft34/Bedrock-Bridging) |
 | [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
 | [Tick Sync](https://modrinth.com/mod/tick-sync) | 2.2.1 | MIT |  |

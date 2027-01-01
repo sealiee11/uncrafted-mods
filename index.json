@@ -17459,5 +17459,82 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2bc104c8987e558fcb29/bactromod.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/069a4b862c3bd70c6437ed80a8be69c5b0d636c7/bactromod.uncmod"
+ },
+ {
+  "id": "634b26c3762f7d7d00a6",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Mp8k1wXt",
+   "PBs6hru1",
+   "53t1hJIy"
+  ],
+  "at": 1798821306113,
+  "seconds": 283,
+  "mods": [
+   {
+    "project": "Hyjm2AuJ",
+    "slug": "autototemmod",
+    "name": "Auto Totem",
+    "summary": "Automatically moves a Totem of Undying from your inventory to your offhand. Toggled on/off via a hotkey (default: O, For 26.2+ = J). Settings menu (key B or via Mod Menu): statistics HUD and totem usage notification HUD. PvP helper. QoL. Fabric",
+    "icon": "https://cdn.modrinth.com/data/Hyjm2AuJ/fdfac48575fcb0e5a4fedf2edd90fdcecae71359_96.webp",
+    "downloads": 55272,
+    "version": "2.1.1",
+    "license": "MIT",
+    "source": "https://github.com/MrLan112/Auto-Totem",
+    "fabric": "autototem",
+    "authors": [
+     "Mr_Lan123"
+    ],
+    "about": "Puts a Totem of Undying into your offhand for you. Optional health threshold, delay, stats HUD and a custom pop sound. Toggle with J, settings on B or in Mod Menu. Supports Minecraft 26.4-26.4.1.",
+    "page": "https://modrinth.com/mod/autototemmod",
+    "issues": "https://github.com/MrLan112/Auto-Totem/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "N0JELY6V",
+    "slug": "crystal-macro",
+    "name": "Crystal Macro Mod",
+    "summary": "Automatically places and breakes Crystals for you, with adjustable settings. NOTE: THIS MOD IS NOT MEANT TO BE USED FOR BREAKING ANY SERVER RULES",
+    "icon": "https://cdn.modrinth.com/data/N0JELY6V/4e5f23e1a604aad4ffe46a237bdd93010ae8ca76_96.webp",
+    "downloads": 11585,
+    "version": "2.0.0-port+26.4",
+    "license": "MIT",
+    "source": null,
+    "fabric": "aseity",
+    "authors": [
+     "aseity"
+    ],
+    "about": "A standalone crystal PvP macro mod with a clean GUI by aseity.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 13301930,
+  "sha256": "70ce15f41e70ddf9d88958f5158faa4477264849bbe2d2d5bfde7fa3bfc1a3d7",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-634b26c3762f7d7d00a6/autototemmod-crystal-macro.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/d6be5f15b760abdb9144b64899d37ccdf3575706/autototemmod-crystal-macro.uncmod"
  }
 ]
