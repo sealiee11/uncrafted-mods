@@ -7491,5 +7491,66 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fa7bcdf81096b47041c6/always-shield-hotbar-momentum-clumps-chunky.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fa7bcdf81096b47041c6/always-shield-hotbar-momentum-clumps-chunky.2.uncmod"
   ]
+ },
+ {
+  "id": "421fb47a8ad35bc9de40",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "12nx2Vif",
+   "VIUfSXNV",
+   "VtlA3h1m",
+   "PBs6hru1",
+   "bxJB76HB",
+   "only:EYCL0XqV"
+  ],
+  "at": 1798792877383,
+  "seconds": 1336,
+  "mods": [
+   {
+    "project": "EYCL0XqV",
+    "slug": "hotbar-momentum",
+    "name": "Hotbar Momentum",
+    "summary": "Smooth transitions between hotbar slots.",
+    "icon": "https://cdn.modrinth.com/data/EYCL0XqV/1b5145487ec342445bbeecbfe2a72d785bdb22fc_96.webp",
+    "downloads": 240,
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "hotbar_momentum",
+    "authors": [
+     "Onestly (MiT4e)"
+    ],
+    "about": "Smooth, responsive selection transitions for the vanilla hotbar.",
+    "page": "https://t.me/mit4e",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "fa7bcdf81096b47041c6",
+  "size": 21918326,
+  "sha256": "59dbff02800a508dc971bcefe95b592c7d648b565dbc236ebfd4bf1c7806e35b",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-421fb47a8ad35bc9de40/hotbar-momentum.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-421fb47a8ad35bc9de40/hotbar-momentum.2.uncmod"
+  ]
  }
 ]
