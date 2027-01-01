@@ -4778,5 +4778,65 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bd199c19381428e20de8/tick-sync.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/b65aeab21012067a5ecef1c66f53253f5de4e2cb/tick-sync.uncmod"
+ },
+ {
+  "id": "b6bc35ce2aac06c1a3ed",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "2rMo4j05",
+   "AZf2KONs",
+   "DOlSXTpR",
+   "PBs6hru1",
+   "only:CJtW2DnP"
+  ],
+  "at": 1798784805850,
+  "seconds": 649,
+  "mods": [
+   {
+    "project": "CJtW2DnP",
+    "slug": "fastchest-update",
+    "name": "FastChest Update",
+    "summary": "Unofficial port of FastChest with an in-game config screen: chests render as static block models for better FPS, with per-type toggles.",
+    "icon": "https://cdn.modrinth.com/data/CJtW2DnP/ba2743b74019ab59ed1a72b09b1793d1bc20c288_96.webp",
+    "downloads": 20131,
+    "version": "1.12+26.4.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "fastchest",
+    "authors": [
+     "Domi"
+    ],
+    "about": "Makes chests use static block models for improved performance.",
+    "page": "https://domi.re/mc-mods/fastchest",
+    "issues": "https://github.com/FakeDomi/FastChest/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "only": "cc0aa9f18544872428a6",
+  "size": 13606957,
+  "sha256": "b49e6adca65ce9829627c3d15914cc06a5feec437d94213a829970f6cb5b8816",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b6bc35ce2aac06c1a3ed/fastchest-update.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/d840713190f731726c1d31714e12f980cc0d8196/fastchest-update.uncmod"
  }
 ]
