@@ -11745,5 +11745,144 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2e717e27c0cdf1578ed6/expanded-mace-enchantings.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2e717e27c0cdf1578ed6/expanded-mace-enchantings.2.uncmod"
   ]
+ },
+ {
+  "id": "c7fdaff33c0aa6d3ac82",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "VtlA3h1m",
+   "PBs6hru1",
+   "vOtUnmZZ",
+   "iAxK81AW",
+   "PSRv4vFM",
+   "3vL3AIxh"
+  ],
+  "at": 1798804701503,
+  "seconds": 858,
+  "mods": [
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46293542,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "joEfVgkn",
+    "slug": "carry-on",
+    "name": "Carry On",
+    "summary": "Carry On allows you to pick up Tile Entities and Mobs and carry them around!",
+    "icon": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
+    "downloads": 29882770,
+    "version": "2.13.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Tschipp/CarryOn",
+    "fabric": "carryon",
+    "authors": [
+     "Tschipp",
+     "Purplicious_Cow"
+    ],
+    "about": "Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities using only their empty hands.",
+    "page": "https://tschipp.ch/",
+    "issues": "https://github.com/Tschipp/CarryOn/issues",
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24942045,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Fb4jn8m6",
+    "slug": "fallingtree",
+    "name": "FallingTree",
+    "summary": "Break down your trees by only cutting one piece of it",
+    "icon": "https://cdn.modrinth.com/data/Fb4jn8m6/02610e2f41e1a4ea06b36ad5034be2b3d03b8f88_96.webp",
+    "downloads": 13875020,
+    "version": "26.4.1-26.4.1.2",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/RakambdaOrg/FallingTree",
+    "fabric": "fallingtree",
+    "authors": [
+     "Rakambda"
+    ],
+    "about": "Change the way you cut trees.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/falling-tree",
+    "issues": "https://github.com/Rakambda/FallingTree/issues",
+    "needs": []
+   },
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "summary": "Take full control over your vanilla game",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "downloads": 12545526,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ],
+    "about": "Carpet made out of fabric",
+    "page": "https://github.com/gnembon/fabric-carpet",
+    "issues": "https://github.com/gnembon/fabric-carpet/issues",
+    "needs": [],
+    "fixed": true
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 4,
+  "room": 59,
+  "size": 23460495,
+  "sha256": "1ac9e96e640ff20bec4401ccc51486e971ce134acd56038f9f6e78e7162a9bbc",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c7fdaff33c0aa6d3ac82/clumps-carry-on-freecam-fallingtree-carpet.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c7fdaff33c0aa6d3ac82/clumps-carry-on-freecam-fallingtree-carpet.2.uncmod"
+  ]
  }
 ]
