@@ -22573,5 +22573,82 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4f50668ed3b1d3096fc8/rightclickharvest.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4f50668ed3b1d3096fc8/rightclickharvest.2.uncmod"
   ]
+ },
+ {
+  "id": "e46e21f00f2a8542ff98",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT",
+   "YeeViF2l",
+   "PBs6hru1"
+  ],
+  "at": 1798845852954,
+  "seconds": 696,
+  "mods": [
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12337,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "iXNsQ6XC",
+    "slug": "pvptweak",
+    "name": "PVP Tweaks",
+    "summary": "Low fire, item sizes, shield position, crosshair, crystal and totem pop size, particles, fullbright, zoom. Control and replace any game sound. HUDs for CPS, durability, inventory and fight stats. Profiles, addons and more in one menu.",
+    "icon": "https://cdn.modrinth.com/data/iXNsQ6XC/1f8ddd875edf1f402e05378871cf7fd1b0d0d4dd_96.webp",
+    "downloads": 64934,
+    "version": "2.0.0-mc26.4",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/viper-trick/pvp-tweaks",
+    "fabric": "pvptweaks",
+    "authors": [
+     "viper-trick"
+    ],
+    "about": "Low fire, item sizes, shield position, crosshair, crystal and totem pop size, particles, fullbright, zoom. Control and replace any game sound. HUDs for keystrokes, CPS, durability, inventory and fight stats. Profiles, addons and more in one menu.",
+    "page": "https://github.com/viper-trick/pvp-tweaks",
+    "issues": "https://github.com/viper-trick/pvp-tweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 13602097,
+  "sha256": "da487b8e19c5e9e69994b465c3f68aff164017496c494c95f425e1f7280401dc",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e46e21f00f2a8542ff98/titanium-budgetgamer1503-pvptweak.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/3411247ae5a1d0f05d6cc9ac6c3af4075241e7b3/titanium-budgetgamer1503-pvptweak.uncmod"
  }
 ]
