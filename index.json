@@ -18677,5 +18677,77 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bca8e2c6af99ed0d243b/server-side-horror-lumenfuchs-dummy.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bca8e2c6af99ed0d243b/server-side-horror-lumenfuchs-dummy.2.uncmod"
   ]
+ },
+ {
+  "id": "96c227789efa0dfa9162",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "vGOtEaqY",
+   "h6zutTWd",
+   "bAJuoGlZ",
+   "PBs6hru1",
+   "only:RJ4U0qmn"
+  ],
+  "at": 1798825184087,
+  "seconds": 832,
+  "mods": [
+   {
+    "project": "RJ4U0qmn",
+    "slug": "server-side-horror",
+    "name": "Server-Side Horror",
+    "summary": "Fully Configurable Ambient Horror Mod",
+    "icon": "https://cdn.modrinth.com/data/RJ4U0qmn/402548702f5a72e9c026aafce283252f5db62c38_96.webp",
+    "downloads": 338598,
+    "version": "26.4.1-fabric-5.4",
+    "license": "MIT",
+    "source": "https://github.com/Mars-The-Planet/server-side-horror",
+    "fabric": "serversidehorror",
+    "authors": [
+     "Mars"
+    ],
+    "about": "Fully Configurable Ambient Horror Mod",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/server-side-horror",
+    "issues": "https://github.com/Mars-The-Planet/server-side-horror/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "WQaxNzFg",
+    "slug": "deimos",
+    "name": "Deimos",
+    "icon": "https://cdn.modrinth.com/data/WQaxNzFg/f54a7b23ca8b8a846ac0aa1e6e67b6d410dd7ba5_96.webp",
+    "version": "26.4.1-fabric-3",
+    "license": "MIT",
+    "source": "https://github.com/Mars-The-Planet/Deimos",
+    "fabric": "deimos",
+    "authors": [
+     "Mars"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "bca8e2c6af99ed0d243b",
+  "size": 22176595,
+  "sha256": "2c1f0368171dbea9b19d7bf9a210142ece655a8312c87fdfaa34e37ae1b49f8a",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-96c227789efa0dfa9162/server-side-horror.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-96c227789efa0dfa9162/server-side-horror.2.uncmod"
+  ]
  }
 ]
