@@ -1124,5 +1124,290 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1d4e7b1e4335a10f1dbd/mouse-tweaks-rei-chat-heads-carry-on.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1d4e7b1e4335a10f1dbd/mouse-tweaks-rei-chat-heads-carry-on.2.uncmod"
   ]
+ },
+ {
+  "id": "db2bc49ec3cd7d4add38",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "xV4m3YdH",
+   "QlKFQWl8",
+   "FFM7lJli",
+   "8CDZT4bq",
+   "vOtUnmZZ",
+   "2nI9XGAq",
+   "FIckfIc3",
+   "bxJB76HB",
+   "zeSCv7un",
+   "sNncWsDz",
+   "C2VhfOLa",
+   "TlU2wfsm",
+   "k7gLLim8"
+  ],
+  "at": 1798770513451,
+  "seconds": 752,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "needs": []
+   },
+   {
+    "project": "nfn13YXA",
+    "slug": "rei",
+    "name": "Roughly Enough Items (REI)",
+    "summary": "Clean and Customizable. Alternative to Just Enough Items/JEI.",
+    "icon": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp",
+    "version": "26.4.827+fabric",
+    "license": "MIT",
+    "source": "https://github.com/shedaniel/RoughlyEnoughItems",
+    "fabric": "roughlyenoughitems",
+    "authors": [
+     "shedaniel"
+    ],
+    "about": "Clean and Customizable.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items",
+    "issues": "https://github.com/shedaniel/RoughlyEnoughItems/issues",
+    "needs": []
+   },
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "joEfVgkn",
+    "slug": "carry-on",
+    "name": "Carry On",
+    "summary": "Carry On allows you to pick up Tile Entities and Mobs and carry them around!",
+    "icon": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
+    "version": "2.13.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Tschipp/CarryOn",
+    "fabric": "carryon",
+    "authors": [
+     "Tschipp",
+     "Purplicious_Cow"
+    ],
+    "about": "Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities using only their empty hands.",
+    "page": "https://tschipp.ch/",
+    "issues": "https://github.com/Tschipp/CarryOn/issues",
+    "needs": []
+   },
+   {
+    "project": "fQEb0iXm",
+    "slug": "krypton",
+    "name": "Krypton",
+    "summary": "A mod to optimize the Minecraft networking stack",
+    "icon": "https://cdn.modrinth.com/data/fQEb0iXm/3ea60899d060a9286e03b87bfa9e71d0cbe2dde7_96.webp",
+    "version": "0.3.3",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/astei/krypton",
+    "fabric": "krypton",
+    "authors": [
+     "tuxed"
+    ],
+    "about": "A Fabric mod that optimizes the Minecraft networking stack and entity tracker.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "QwxR6Gcd",
+    "slug": "debugify",
+    "name": "Debugify",
+    "summary": "Fixes Minecraft bugs found on the bug tracker",
+    "icon": "https://cdn.modrinth.com/data/QwxR6Gcd/d16ec025a7f2d9908248bb4d1477e3e624a2f17f_96.webp",
+    "version": "26.4.1.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/isXander/Debugify/",
+    "fabric": "debugify",
+    "authors": [
+     "isXander"
+    ],
+    "about": "Fixes Minecraft bugs found on the bug tracker\nCredits:\nj-Tai's TieFix - Code used licensed under LGPLv3\n         FlashyReese's Sodium Extra - Code used licensed under LGPLv3\n         Ampflower's 2x2 Surrounded Saplings Fix - Code used licensed under Zlib\n         NoahvdAa's Thorium - Code used licensed under LGPLv3\n         Moulberry's MoulberryTweaks - Code used licensed under MIT",
+    "page": "https://github.com/isXander/Debugify",
+    "issues": "https://github.com/isXander/Debugify/issues",
+    "needs": []
+   },
+   {
+    "project": "fALzjamp",
+    "slug": "chunky",
+    "name": "Chunky",
+    "summary": "Pre-generates chunks, quickly and efficiently",
+    "icon": "https://cdn.modrinth.com/data/fALzjamp/e1954413665e57b7bae1feef44eda530270c7d47_96.webp",
+    "version": "1.5.123",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/pop4959/Chunky",
+    "fabric": "chunky",
+    "authors": [
+     "pop4959"
+    ],
+    "about": "Pre-generates chunks, quickly, efficiently, and safely",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator",
+    "issues": "https://github.com/pop4959/Chunky/issues",
+    "needs": []
+   },
+   {
+    "project": "OuyCgP8t",
+    "slug": "itemphysic-lite",
+    "name": "ItemPhysic Lite",
+    "summary": "items fall to the ground and do not float",
+    "icon": "https://cdn.modrinth.com/data/OuyCgP8t/0b6af647b8bd2f5b7230b86566311692273f3360_96.webp",
+    "version": "1.6.13",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/CreativeMD/ItemPhysicLite",
+    "fabric": "itemphysiclite",
+    "authors": [
+     "CreativeMD",
+     "AriaFreeze"
+    ],
+    "about": "Enhances the rendering of items.",
+    "page": "https://modrinth.com/mod/itemphysic-lite",
+    "issues": "https://github.com/CreativeMD/ItemPhysicLite/issues",
+    "needs": []
+   },
+   {
+    "project": "dpkYdLu5",
+    "slug": "tiertagger",
+    "name": "Tier Tagger",
+    "summary": "Display player's PvP Tiers in their nametag! (MCTiers and SubTiers)",
+    "icon": "https://cdn.modrinth.com/data/dpkYdLu5/615620ee7555fdb5d825427a3b63bb6201d073e2_96.webp",
+    "version": "2.8.0+mc26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/TierTagger",
+    "fabric": "tiertagger",
+    "authors": [
+     "uku",
+     "netiyiy (original creator)"
+    ],
+    "about": "Display player's PvP Tiers in their nametag!",
+    "page": "",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "j6yrZogB",
+    "slug": "smooth-gui",
+    "name": "Smooth Gui",
+    "summary": "Makes menu screens open with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/j6yrZogB/513135473a86464be6f7e3f1218942f142698545_96.webp",
+    "version": "2.1.2+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/SmoothGui",
+    "fabric": "smoothgui",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to gui opening and hotbar.",
+    "page": "https://modrinth.com/mod/smooth-gui",
+    "issues": "https://github.com/Ezzenix/SmoothGui/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "lhGA9TYQ",
+    "slug": "architectury-api",
+    "name": "Architectury API",
+    "icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+    "version": "23.3.6+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/architectury/architectury",
+    "fabric": "architectury",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "OsZiaDHq",
+    "slug": "creativecore",
+    "name": "CreativeCore",
+    "icon": "https://cdn.modrinth.com/data/OsZiaDHq/4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp",
+    "version": "2.14.28",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/CreativeMD/CreativeCore",
+    "fabric": "creativecore",
+    "authors": [
+     "CreativeMD",
+     "AriaFreeze"
+    ]
+   },
+   {
+    "project": "Y8uFrUil",
+    "slug": "ukulib",
+    "name": "ukulib",
+    "icon": "https://cdn.modrinth.com/data/Y8uFrUil/3306adc6d3ba21b11bb14f06f00c21cd5f47e506.webp",
+    "version": "2.3.0+26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/ukulib",
+    "fabric": "ukulib",
+    "authors": [
+     "uku"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "size": 28348504,
+  "sha256": "7aea2e2dbc299606f6c59b2a9523c668fa05538d38168e0f4c5f98553553a6e2",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-db2bc49ec3cd7d4add38/mouse-tweaks-rei-chat-heads-carry-on-krypton-debugify-chunky-itemphysic-lite-tie.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-db2bc49ec3cd7d4add38/mouse-tweaks-rei-chat-heads-carry-on-krypton-debugify-chunky-itemphysic-lite-tie.2.uncmod"
+  ]
  }
 ]
