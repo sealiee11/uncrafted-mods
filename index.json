@@ -11255,5 +11255,116 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bbbba47815465da012a7/minecraft-but-crouching-dupes-items.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bbbba47815465da012a7/minecraft-but-crouching-dupes-items.2.uncmod"
   ]
+ },
+ {
+  "id": "33ae72491f03e7dcc68c",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8NK9x1R9",
+   "5gm6MHc3",
+   "PBs6hru1",
+   "HDCR98K6",
+   "egoyoboy"
+  ],
+  "at": 1798803695961,
+  "seconds": 792,
+  "mods": [
+   {
+    "project": "OhduvhIc",
+    "slug": "veinminer",
+    "name": "VeinMiner",
+    "summary": "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative",
+    "icon": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
+    "downloads": 120307039,
+    "version": "2.14.1",
+    "license": "AGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ],
+    "about": "Mine the whole vein at the same time with a single block break",
+    "page": "https://modrinth.com/mod/veinminer",
+    "issues": "https://dc.mutils.net/",
+    "needs": []
+   },
+   {
+    "project": "C36CZGrl",
+    "slug": "mace",
+    "name": "Better Mace",
+    "summary": "This datapack/mod makes so the smash attack of the mace feels like a real smash attack.",
+    "icon": "https://cdn.modrinth.com/data/C36CZGrl/ccb43d9360360c188d0cc029f5b421d9fe8b7d77.png",
+    "downloads": 129896,
+    "version": "1.0.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Eclipse-Studios/better_maces",
+    "fabric": "mr_mace",
+    "authors": [
+     "ElGeroIngles",
+     "EclipseStudios"
+    ],
+    "about": "This datapack/mod makes so the smash attack of the mace feels like a real smash attack.",
+    "page": "https://modrinth.com/datapack/mace",
+    "issues": "https://discord.gg/4pYjW9btNc",
+    "needs": []
+   },
+   {
+    "project": "CcN2iIMY",
+    "slug": "expanded-mace-enchantings",
+    "name": "Expanded Mace Enchantings",
+    "summary": "This Datapack and Mod allow to use Looting, Fire Aspect, Sharpness, Knockback and other Enchantments Types on a Mace while also mixing mutually exclusive Mace!",
+    "icon": "https://cdn.modrinth.com/data/CcN2iIMY/b0e41f8bd94db83539931d91c55589befd13ee98_96.webp",
+    "downloads": 13258,
+    "version": "1.13.1+mod",
+    "license": "Apache-2.0",
+    "source": null,
+    "fabric": "mr_expanded_maceenchantings",
+    "authors": [
+     "CDGG",
+     "ALDgamer"
+    ],
+    "about": "This Datapack and Mod allow to use Looting, Fire Aspect, Sharpness, Knockback and other Enchantments Types on a Mace while also mixing mutually exclusive Mace!",
+    "page": "https://modrinth.com/datapack/expanded-mace-enchantings",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 22264976,
+  "sha256": "b083a3eac050a834263f6e4c68749a89b5e635c3810ddcc9e2aed8c940aafbc1",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-33ae72491f03e7dcc68c/veinminer-mace-expanded-mace-enchantings.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-33ae72491f03e7dcc68c/veinminer-mace-expanded-mace-enchantings.2.uncmod"
+  ]
  }
 ]
