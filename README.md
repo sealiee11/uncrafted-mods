@@ -13,11 +13,18 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
+| [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
+| [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
+| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
+| [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
+| [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
+| [Command Keys](https://modrinth.com/mod/commandkeys) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/CommandKeys/) |
+| [Better End Sky](https://modrinth.com/mod/better-end-sky) | 0.3.2+26.4 | MIT | [source](https://github.com/PinkGoosik/better-end-sky) |
+| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
+| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Always Shield](https://modrinth.com/mod/always-shield) | 1.2.2+mc2x.x-Fabric | MIT | [source](https://github.com/Lumynity-Studios/Always-Shield) |
 | [Hotbar Momentum](https://modrinth.com/mod/hotbar-momentum) | 1.0.1 | MIT |  |
-| [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Chunky](https://modrinth.com/mod/chunky) | 1.5.123 | GPL-3.0-only | [source](https://github.com/pop4959/Chunky) |
-| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Anchor's No Shield Delay](https://modrinth.com/mod/anchors-no-shield-delay) | 2.0.0 | MIT |  |
 | [Tier Tagger](https://modrinth.com/mod/tiertagger) | 2.8.0+mc26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/TierTagger) |
 | [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
@@ -28,7 +35,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [CreativeCore](https://modrinth.com/mod/creativecore) | 2.14.28 | LGPL-3.0-only | [source](https://github.com/CreativeMD/CreativeCore) |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
-| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [More Chat History](https://modrinth.com/mod/morechathistory) | 2.0.0 | CC0-1.0 | [source](https://github.com/JackFredMods/MoreChatHistory) |
 | [Falling Leaves](https://modrinth.com/mod/fallingleaves) | 2.0.10+26.4 | MIT | [source](https://github.com/Fourmisain/fallingleaves) |
 | [Nuit](https://modrinth.com/mod/nuit) | mc26.4-1.0.0+fabric | MIT | [source](https://github.com/FlashyReese/nuit) |
@@ -52,14 +58,12 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Argus - Zoom & Freelook](https://modrinth.com/mod/olympus-argus) | 1.0.1 | GPL-3.0-only | [source](https://github.com/OlympusMods/Argus) |
 | [MiClient](https://modrinth.com/mod/miclient) | 1.4.0+mc26.4 | Apache-2.0 |  |
 | [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
-| [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
 | [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
 | [Status Effect Bars](https://modrinth.com/mod/status-effect-bars) | 1.0.13 | LGPL-3.0-only | [source](https://github.com/A5b84/status-effect-bars) |
 | [Proteus - UI Library](https://modrinth.com/mod/proteus) | 1.2.1+fabric-26.4.1 | GPL-3.0-only | [source](https://github.com/OlympusMods/Proteus) |
 | [Better Mace](https://modrinth.com/mod/mace) | 1.0.0 | Apache-2.0 | [source](https://github.com/Eclipse-Studios/better_maces) |
 | [Expanded Mace Enchantings](https://modrinth.com/mod/expanded-mace-enchantings) | 1.13.1+mod | Apache-2.0 |  |
 | [Controlify (Controller support)](https://modrinth.com/mod/controlify) | 4.1.0+mc26.4 | LGPL-3.0-or-later | [source](https://github.com/isXander/Controlify) |
-| [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
 | [VeinMiner Enchantment](https://modrinth.com/mod/veinminer-enchantment) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Better Than Mending](https://modrinth.com/mod/better-than-mending) | 2.3.0 | LGPL-3.0-only | [source](https://github.com/legobmw99/BetterThanMending) |
 | [Panda's Falling Trees](https://modrinth.com/mod/pandas-falling-trees) | 1.0.1+26.4.1-fabric | GPL-3.0-only | [source](https://github.com/ThePandaOliver/Pandas-Falling-Trees) |
@@ -70,7 +74,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [FastChest Update](https://modrinth.com/mod/fastchest-update) | 1.12+26.4.1 | MIT |  |
 | [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
 | [RailOptimization](https://modrinth.com/mod/railoptimization) | 2.5 | GPL-3.0-only | [source](https://github.com/EasterGhost/RailOptimization) |
-| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
 | [Stun Slam Bot](https://modrinth.com/mod/stunslambot) | 3.2+mod | MIT |  |
 | [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.7.1+26.4.fabric | MIT | [source](https://github.com/squeeglii/BridgingMod) |
@@ -90,7 +93,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
 | [Easy NPC: Config UI](https://modrinth.com/mod/easy-npc-config-ui) | 7.25.0 | MIT | [source](https://github.com/MarkusBordihn/BOs-Easy-NPC) |
 | [Easy NPC: Core](https://modrinth.com/mod/easy-npc-core) | 7.25.0 | MIT | [source](https://github.com/MarkusBordihn/BOs-Easy-NPC) |
-| [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
 | [Sit](https://modrinth.com/mod/bl4cks-sit) | v1.5.3 | MIT | [source](https://github.com/bl4ckscor3/Sit) |
 | [Better Clouds](https://modrinth.com/mod/better-clouds) | 1.16.0-beta.8 | MPL-2.0 | [source](https://github.com/Qendolin/better-clouds) |
 | [Explosive Enhancement](https://modrinth.com/mod/explosive-enhancement) | 1.4.2-26.4 | MIT | [source](https://github.com/Superkat32/Explosive-Enhancement) |
