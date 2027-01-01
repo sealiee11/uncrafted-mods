@@ -8148,5 +8148,78 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7541fa9a2ec7a0a59236/carry-on-bridging-mod.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7541fa9a2ec7a0a59236/carry-on-bridging-mod.2.uncmod"
   ]
+ },
+ {
+  "id": "a2c93f2efd2f7a591c82",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "vOtUnmZZ",
+   "PBs6hru1",
+   "o97WFVEj",
+   "f3Fh91cl",
+   "only:lO3s8hjs"
+  ],
+  "at": 1798794788865,
+  "seconds": 1138,
+  "mods": [
+   {
+    "project": "lO3s8hjs",
+    "slug": "bridging-mod",
+    "name": "Bridging Mod",
+    "summary": "Reacharound Placement / Bedrock Bridging for Fabric, Forge & Quilt with a few extra tweaks",
+    "icon": "https://cdn.modrinth.com/data/lO3s8hjs/1796c63ace243a670a9a9e4a40265aaf3773b2c9_96.webp",
+    "downloads": 7422312,
+    "version": "2.7.1+26.4.fabric",
+    "license": "MIT",
+    "source": "https://github.com/squeeglii/BridgingMod",
+    "fabric": "bridgingmod",
+    "authors": [
+     "CG360"
+    ],
+    "about": "Adds bridging assist similar to Bedrock & Quark's building mechanics",
+    "page": "",
+    "issues": "https://github.com/squeeglii/BridgingMod/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "7541fa9a2ec7a0a59236",
+  "size": 28052848,
+  "sha256": "5bebc04dcdfc87de7ee2b1523724852157527e8d5dae7552b81862e2a096839b",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a2c93f2efd2f7a591c82/bridging-mod.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a2c93f2efd2f7a591c82/bridging-mod.2.uncmod"
+  ]
  }
 ]
