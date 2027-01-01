@@ -20833,5 +20833,97 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ed16070c004afec60894/chat-heads-travelersbackpack-chunky-do-a-barrel-roll-veinminer.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ed16070c004afec60894/chat-heads-travelersbackpack-chunky-do-a-barrel-roll-veinminer.2.uncmod"
   ]
+ },
+ {
+  "id": "458751926cc8f90b9481",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "iAxK81AW",
+   "7DcwAwjM",
+   "aoTDfjqM",
+   "PBs6hru1"
+  ],
+  "at": 1798832341963,
+  "seconds": 865,
+  "mods": [
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24960896,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "CHn2cb7p",
+    "slug": "easy-freecam",
+    "name": "Freecam",
+    "summary": "A simple, easy-to-use Freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/CHn2cb7p/ae9fc3b116f448e1bf107f1bc6e6c89728cfa670_96.webp",
+    "downloads": 103431,
+    "version": "3.0.3+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Elpu7/easy-freecam",
+    "fabric": "easy-freecam",
+    "authors": [
+     "Elpu7"
+    ],
+    "about": "A simple, easy-to-use Freecam mod.",
+    "page": "https://modrinth.com/project/easy-freecam",
+    "issues": "https://github.com/Elpu7/easy-freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "NTFkcp6E",
+    "slug": "elib",
+    "name": "Elib",
+    "icon": "https://cdn.modrinth.com/data/NTFkcp6E/3b8e475f414f6747fac6a2553b96348145b2706b.png",
+    "version": "2.0.2+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Elpu7/Elib",
+    "fabric": "elib",
+    "authors": [
+     "Elpu7"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14347502,
+  "sha256": "3bb6d892ca29fc02b258df97008b2122853a993a7b2efe2f9572427ab9a0dd2b",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-458751926cc8f90b9481/freecam-easy-freecam.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c3f84cac76e15c51a4f089941f84ae3327ee7f16/freecam-easy-freecam.uncmod"
  }
 ]
