@@ -4,12 +4,13 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Sift Dimension Backport](https://modrinth.com/mod/sift-backport) | 1.1.0.3 | MIT | [source](https://github.com/Derec-Mods/Sift-Backport) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | 26.4.3 | MPL-2.0 | [source](https://github.com/Fuzss/armorstatues) |
 | [Inventory Sorting](https://modrinth.com/mod/inventory-sorting) | 3.0.3+fabric-26.4 | MIT | [source](https://github.com/meza/Inventory-Sorter) |
 | [Item Scroller](https://modrinth.com/mod/item-scroller) | 0.34.3 | LGPL-3.0-only | [source](https://github.com/maruohon/itemscroller/) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
