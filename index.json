@@ -14677,5 +14677,331 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8184ce2ae224921713f0/chunky-veinminer-enchantment-boat-item-view-shieldstun-clumps-optigui-carpet-smo.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8184ce2ae224921713f0/chunky-veinminer-enchantment-boat-item-view-shieldstun-clumps-optigui-carpet-smo.2.uncmod"
   ]
+ },
+ {
+  "id": "7ae915382d2cc5b84ed1",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "8CDZT4bq",
+   "vOtUnmZZ",
+   "xV4m3YdH",
+   "QlKFQWl8",
+   "FFM7lJli",
+   "6ZYCvYJV",
+   "2j9AnLrn",
+   "5C1GGVsL",
+   "2nI9XGAq",
+   "VtlA3h1m",
+   "k4hDkApQ",
+   "3vL3AIxh",
+   "ncjjTbPS",
+   "UPY3LKqg"
+  ],
+  "at": 1798814426449,
+  "seconds": 1746,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69502957,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56483692,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "joEfVgkn",
+    "slug": "carry-on",
+    "name": "Carry On",
+    "summary": "Carry On allows you to pick up Tile Entities and Mobs and carry them around!",
+    "icon": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
+    "downloads": 29888892,
+    "version": "2.13.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Tschipp/CarryOn",
+    "fabric": "carryon",
+    "authors": [
+     "Tschipp",
+     "Purplicious_Cow"
+    ],
+    "about": "Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities using only their empty hands.",
+    "page": "https://tschipp.ch/",
+    "issues": "https://github.com/Tschipp/CarryOn/issues",
+    "needs": []
+   },
+   {
+    "project": "nfn13YXA",
+    "slug": "rei",
+    "name": "Roughly Enough Items (REI)",
+    "summary": "Clean and Customizable. Alternative to Just Enough Items/JEI.",
+    "icon": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp",
+    "downloads": 28469337,
+    "version": "26.4.827+fabric",
+    "license": "MIT",
+    "source": "https://github.com/shedaniel/RoughlyEnoughItems",
+    "fabric": "roughlyenoughitems",
+    "authors": [
+     "shedaniel"
+    ],
+    "about": "Clean and Customizable.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items",
+    "issues": "https://github.com/shedaniel/RoughlyEnoughItems/issues",
+    "needs": []
+   },
+   {
+    "project": "t5wuYk45",
+    "slug": "tweakeroo",
+    "name": "Tweakeroo",
+    "summary": "Various client-side tweaks, such as hand restock, hotbar swap/cycle, flexible/fast block placement etc.",
+    "icon": "https://cdn.modrinth.com/data/t5wuYk45/35af76cfb1d3074c5e8575d5f7385bb6c083c9d6.png",
+    "downloads": 8567436,
+    "version": "0.31.3",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/maruohon/tweakeroo/",
+    "fabric": "tweakeroo",
+    "authors": [
+     "masa"
+    ],
+    "about": "Adds a bunch of configurable client-side tweaks",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/tweakeroo",
+    "issues": "https://github.com/maruohon/tweakeroo/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "V1c2WNSt",
+    "slug": "glowing-trims-mod",
+    "name": "Glowing Trims Mod",
+    "summary": "Glowing Trims adds permanent glow to armor trims.",
+    "icon": "https://cdn.modrinth.com/data/V1c2WNSt/3e5157b8a5b7a6e35388faf98f41d588126d978c_96.webp",
+    "downloads": 798816,
+    "version": "fabric-1.1.26.4.x",
+    "license": "MIT",
+    "source": null,
+    "fabric": "glowing_trims",
+    "authors": [
+     "terex-mint"
+    ],
+    "about": "Glowing Trims adds permanent glow or a configurable pulse to armor trims.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "fQEb0iXm",
+    "slug": "krypton",
+    "name": "Krypton",
+    "summary": "A mod to optimize the Minecraft networking stack",
+    "icon": "https://cdn.modrinth.com/data/fQEb0iXm/3ea60899d060a9286e03b87bfa9e71d0cbe2dde7_96.webp",
+    "downloads": 48384403,
+    "version": "0.3.3",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/astei/krypton",
+    "fabric": "krypton",
+    "authors": [
+     "tuxed"
+    ],
+    "about": "A Fabric mod that optimizes the Minecraft networking stack and entity tracker.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46303235,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23238967,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "summary": "Take full control over your vanilla game",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "downloads": 12548522,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ],
+    "about": "Carpet made out of fabric",
+    "page": "https://github.com/gnembon/fabric-carpet",
+    "issues": "https://github.com/gnembon/fabric-carpet/issues",
+    "needs": [],
+    "fixed": true
+   },
+   {
+    "project": "e706DYY5",
+    "slug": "modify-player-data",
+    "name": "Modify Player Data",
+    "summary": "This mod allows Minecraft's data commands (/data, /execute store, etc.) to modify player data",
+    "icon": "https://cdn.modrinth.com/data/e706DYY5/391b260ea1e225940287ed9b6390342486c69c36.png",
+    "downloads": 1176806,
+    "version": "0.4.3-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/eclipseisoffline/modifyplayerdata",
+    "fabric": "modifyplayerdata",
+    "authors": [
+     "eclipseisoffline"
+    ],
+    "about": "Modify Player Data allows Minecraft's data commands (/data, /execute store, etc.) to modify player data",
+    "page": "https://modrinth.com/mod/modify-player-data",
+    "issues": "https://github.com/eclipseisoffline/modifyplayerdata/issues",
+    "needs": []
+   },
+   {
+    "project": "NvW8IqUj",
+    "slug": "stunslambot",
+    "name": "Stun Slam Bot",
+    "summary": "Uses Carpet Mod or HeroBot to add a practice Stun-Slam Bot",
+    "icon": "https://cdn.modrinth.com/data/NvW8IqUj/108fe6f512e898e8593554fe7dc0e8fa86121a75_96.webp",
+    "downloads": 4422,
+    "version": "3.2+mod",
+    "license": "MIT",
+    "source": null,
+    "fabric": "mr_stunslambot",
+    "authors": [
+     "rtsnaki",
+     "CommandCrafter77"
+    ],
+    "about": "Uses Carpet Mod or HeroBot to add a practice Stun-Slam Bot",
+    "page": "https://modrinth.com/datapack/stunslambot",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "lhGA9TYQ",
+    "slug": "architectury-api",
+    "name": "Architectury API",
+    "icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+    "version": "23.3.6+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/architectury/architectury",
+    "fabric": "architectury",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "GcWjdA9I",
+    "slug": "malilib",
+    "name": "MaLiLib",
+    "icon": "https://cdn.modrinth.com/data/GcWjdA9I/a530ae55df5e0c405f5cf1b3e4fd6163a398bdc3.png",
+    "version": "0.31.2",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/maruohon/malilib/",
+    "fabric": "malilib",
+    "authors": [
+     "masa"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 5,
+  "room": 59,
+  "size": 30127832,
+  "sha256": "52046e6364e087ac7e259303e318529005ba43be72b272251458a2c42218e4b3",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7ae915382d2cc5b84ed1/mouse-tweaks-chat-heads-carry-on-rei-tweakeroo-glowing-trims-mod-krypton-clumps-.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7ae915382d2cc5b84ed1/mouse-tweaks-chat-heads-carry-on-rei-tweakeroo-glowing-trims-mod-krypton-clumps-.2.uncmod"
+  ]
  }
 ]
