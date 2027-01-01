@@ -21923,5 +21923,135 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9c56cf176e8ba7a6b615/smooth-swapping-armor-statues-inventory-sorting-item-scroller.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9c56cf176e8ba7a6b615/smooth-swapping-armor-statues-inventory-sorting-item-scroller.2.uncmod"
   ]
+ },
+ {
+  "id": "0354a4130ac804400475",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "XZav2dzm",
+   "l7g01Nk8",
+   "m3XFVcWH",
+   "SaXql1M4",
+   "FFM7lJli",
+   "CjcHKpZX",
+   "2j9AnLrn",
+   "only:bbGCtEvb"
+  ],
+  "at": 1798844380386,
+  "seconds": 1341,
+  "mods": [
+   {
+    "project": "bbGCtEvb",
+    "slug": "armor-statues",
+    "name": "Armor Statues",
+    "summary": "Unlock the full potential of armor stands! Works on vanilla servers, too.",
+    "icon": "https://cdn.modrinth.com/data/bbGCtEvb/005eb8a0a3b751e6a595757743a7032353776f44_96.webp",
+    "downloads": 4348148,
+    "version": "26.4.3",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/armorstatues",
+    "fabric": "armorstatues",
+    "authors": [
+     "Fuzs"
+    ],
+    "about": "Unlock the full potential of armor stands! Works on vanilla servers, too.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/armor-statues",
+    "issues": "https://github.com/Fuzss/armor-statues/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "QAGBst4M",
+    "slug": "puzzles-lib",
+    "name": "Puzzles Lib",
+    "icon": "https://cdn.modrinth.com/data/QAGBst4M/c78216c61f65b6ce82593e4e92e9c358402bb524_96.webp",
+    "version": "26.4.6",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/puzzleslib",
+    "fabric": "puzzleslib",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "GcWjdA9I",
+    "slug": "malilib",
+    "name": "MaLiLib",
+    "icon": "https://cdn.modrinth.com/data/GcWjdA9I/a530ae55df5e0c405f5cf1b3e4fd6163a398bdc3.png",
+    "version": "0.31.2",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/maruohon/malilib/",
+    "fabric": "malilib",
+    "authors": [
+     "masa"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "9c56cf176e8ba7a6b615",
+  "size": 25246909,
+  "sha256": "6787be0f110d2dec1b29db8594cfaba062b57eef2451d1a80530cad51a145c34",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0354a4130ac804400475/armor-statues.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0354a4130ac804400475/armor-statues.2.uncmod"
+  ]
  }
 ]
