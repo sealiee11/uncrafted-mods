@@ -18749,5 +18749,75 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-96c227789efa0dfa9162/server-side-horror.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-96c227789efa0dfa9162/server-side-horror.2.uncmod"
   ]
+ },
+ {
+  "id": "fdf272194e60d6a39f83",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "vGOtEaqY",
+   "h6zutTWd",
+   "bAJuoGlZ",
+   "PBs6hru1",
+   "only:pXWM4MKR"
+  ],
+  "at": 1798825184087,
+  "seconds": 832,
+  "mods": [
+   {
+    "project": "pXWM4MKR",
+    "slug": "lumenfuchs-dummy",
+    "name": "Lumenfuchs' Dummy",
+    "summary": "A horror-esque entity who observes the player a little too close.",
+    "icon": "https://cdn.modrinth.com/data/pXWM4MKR/ea7c67d02f940561c1a7a52baeda0ad21ef47e34_96.webp",
+    "downloads": 28463,
+    "version": "2.0.1+mod",
+    "license": "MIT",
+    "source": "https://github.com/LumenfuchsStudios/Dummy",
+    "fabric": "mr_lumenfuchs_dummy",
+    "authors": [],
+    "about": "A horror-esque entity who observes the player a little too close.",
+    "page": "https://modrinth.com/datapack/lumenfuchs-dummy",
+    "issues": "https://github.com/LumenfuchsStudios/Dummy/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "WQaxNzFg",
+    "slug": "deimos",
+    "name": "Deimos",
+    "icon": "https://cdn.modrinth.com/data/WQaxNzFg/f54a7b23ca8b8a846ac0aa1e6e67b6d410dd7ba5_96.webp",
+    "version": "26.4.1-fabric-3",
+    "license": "MIT",
+    "source": "https://github.com/Mars-The-Planet/Deimos",
+    "fabric": "deimos",
+    "authors": [
+     "Mars"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "bca8e2c6af99ed0d243b",
+  "size": 22176584,
+  "sha256": "029f385f5534323c9f6f1c01209e59276e3ecf016c5ae7542b731018a8a4bed4",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fdf272194e60d6a39f83/lumenfuchs-dummy.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fdf272194e60d6a39f83/lumenfuchs-dummy.2.uncmod"
+  ]
  }
 ]
