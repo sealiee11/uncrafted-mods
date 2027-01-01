@@ -4,13 +4,14 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [WraithArmy](https://modrinth.com/mod/wraitharmy) | 1.4.0 | LGPL-3.0-or-later | [source](https://github.com/prakashrojasara602-cloud/Wraith-Army) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [PolyReflex (Reflex / Anti-Lag / Hit-Reg)](https://modrinth.com/mod/polyreflex) | 0.2.4 | GPL-3.0-only | [source](https://github.com/Polyfrost/PolyReflex/) |
 | [Optimal Aim](https://modrinth.com/mod/optimal-aim) | 1.1.7 | Apache-2.0 | [source](https://github.com/sootysplash/optimal-aim) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [Argus - Zoom & Freelook](https://modrinth.com/mod/olympus-argus) | 1.0.1 | GPL-3.0-only | [source](https://github.com/OlympusMods/Argus) |
 | [MiClient](https://modrinth.com/mod/miclient) | 1.4.0+mc26.4 | Apache-2.0 |  |
 | [Always Shield](https://modrinth.com/mod/always-shield) | 1.2.2+mc2x.x-Fabric | MIT | [source](https://github.com/Lumynity-Studios/Always-Shield) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Proteus - UI Library](https://modrinth.com/mod/proteus) | 1.2.1+fabric-26.4.1 | GPL-3.0-only | [source](https://github.com/OlympusMods/Proteus) |
 | [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |

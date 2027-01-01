@@ -5569,5 +5569,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fee627469a7bea0b745f/always-shield.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fee627469a7bea0b745f/always-shield.2.uncmod"
   ]
+ },
+ {
+  "id": "4560dfe65bf40ad983aa",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ia9cgq5E",
+   "PBs6hru1"
+  ],
+  "at": 1798786417060,
+  "seconds": 827,
+  "mods": [
+   {
+    "project": "Z5yR7uKN",
+    "slug": "wraitharmy",
+    "name": "WraithArmy",
+    "summary": "WraithArmy adds lag-free AI PvP bots to the game that operate natively on Minecraft's core engine without relying on server-heavy background commands. These relentless bots fast Auto-Totem and Nethpot reflexes.",
+    "icon": "https://cdn.modrinth.com/data/Z5yR7uKN/66f7020fb6af40fc57400d7a3667cd4063b3e48b_96.webp",
+    "downloads": 12645,
+    "version": "1.4.0",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/prakashrojasara602-cloud/Wraith-Army",
+    "fabric": "wraitharmy",
+    "authors": [
+     "ESTEEM"
+    ],
+    "about": "An advanced combat bot army and military AI framework for Minecraft.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 21474190,
+  "sha256": "244ec2850c226f2371164214d96b18a5d5e65be92ac80a7b3105288191382712",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4560dfe65bf40ad983aa/wraitharmy.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4560dfe65bf40ad983aa/wraitharmy.2.uncmod"
+  ]
  }
 ]
