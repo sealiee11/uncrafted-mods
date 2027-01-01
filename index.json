@@ -7717,5 +7717,92 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5ac47753b57596f568d3/inventory-profiles-next-carry-on.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5ac47753b57596f568d3/inventory-profiles-next-carry-on.2.uncmod"
   ]
+ },
+ {
+  "id": "295ab84bb9cc21787034",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Nyufk2lE",
+   "wOBBq4h9",
+   "5gm6MHc3",
+   "PBs6hru1",
+   "vOtUnmZZ",
+   "only:O7RBXm3n"
+  ],
+  "at": 1798793472177,
+  "seconds": 1241,
+  "mods": [
+   {
+    "project": "O7RBXm3n",
+    "slug": "inventory-profiles-next",
+    "name": "Inventory Profiles Next",
+    "summary": "Take control over your inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more.",
+    "icon": "https://cdn.modrinth.com/data/O7RBXm3n/04cdecd37b4c7409f70d36fcdc85722ebf14aab8_96.webp",
+    "downloads": 44238422,
+    "version": "fabric-26.4-2.3.9",
+    "license": "AGPL-3.0-or-later",
+    "source": "https://codeberg.org/Inventory-Profiles-Next-Mod/IPN",
+    "fabric": "inventoryprofilesnext",
+    "authors": [
+     "Mirinimi"
+    ],
+    "about": "Inventory Profiles Next",
+    "page": "https://inventory-profiles-next.github.io/",
+    "issues": "https://discord.gg/23YCxmveUM",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "onSQdWhM",
+    "slug": "libipn",
+    "name": "libIPN",
+    "icon": "https://cdn.modrinth.com/data/onSQdWhM/feb2d62d9f150539bfd2a69d373866b1e643545c_96.webp",
+    "version": "fabric-26.4-6.10.0",
+    "license": "AGPL-3.0-or-later",
+    "source": "https://github.com/blackd/libIPN",
+    "fabric": "libipn",
+    "authors": [
+     "Mirinimi"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "5ac47753b57596f568d3",
+  "size": 23418726,
+  "sha256": "14745e5569aa63cb6ca9a94ac8499264d168f52a9356f7c3fde8e5390185cb31",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-295ab84bb9cc21787034/inventory-profiles-next.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-295ab84bb9cc21787034/inventory-profiles-next.2.uncmod"
+  ]
  }
 ]
