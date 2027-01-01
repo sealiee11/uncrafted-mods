@@ -4,9 +4,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Glow Trims](https://modrinth.com/mod/glow-trims) | 1.1 | MIT | [source](https://github.com/T0RNATO/glow-trims) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
@@ -71,7 +72,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [VeinMiner Enchantment](https://modrinth.com/mod/veinminer-enchantment) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | 26.4.1-0.0.12-fabric | LGPL-3.0-only | [source](https://github.com/50ap5ud5/BoatItemView) |
 | [Shield Stun](https://modrinth.com/mod/shieldstun) | 0.1.7+26.4.1 | LGPL-3.0-only | [source](https://github.com/Libreh/ShieldStun) |
-| [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
 | [Auto Clicker](https://modrinth.com/mod/auto-clicker) | 26.4.0.1 | MIT | [source](https://github.com/AdvancedXRay/Auto-Clicker-Fabric) |
 | [Always Shield](https://modrinth.com/mod/always-shield) | 1.2.2+mc2x.x-Fabric | MIT | [source](https://github.com/Lumynity-Studios/Always-Shield) |
 | [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |

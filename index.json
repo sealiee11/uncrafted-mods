@@ -17147,5 +17147,61 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-97ad3226f4ed3e475dde/veinminer.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-97ad3226f4ed3e475dde/veinminer.2.uncmod"
   ]
+ },
+ {
+  "id": "2bc104c8987e558fcb29",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ud57MLiP",
+   "PBs6hru1"
+  ],
+  "at": 1798820823007,
+  "seconds": 389,
+  "mods": [
+   {
+    "project": "2Ok6dkOD",
+    "slug": "bactromod",
+    "name": "BactroMod",
+    "summary": "Fullbright, low fire, low shield, item scaling, no fog, no pumpkin blur and more all in one mod!",
+    "icon": "https://cdn.modrinth.com/data/2Ok6dkOD/dcf98a7493e9bf1fced4100b3dc1b8c91b1bb04e.png",
+    "downloads": 2900317,
+    "version": "4.5",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Bactrosaurus/bactromod",
+    "fabric": "bactromod",
+    "authors": [
+     "Bactrosaurus"
+    ],
+    "about": "A lightweight client-side mod with useful visual and gameplay tweaks.",
+    "page": "https://modrinth.com/mod/bactromod",
+    "issues": "https://github.com/Bactrosaurus/bactromod/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 13192745,
+  "sha256": "3743c3202caa7ea66a4a1e9cdddbf78348ef5b522691b13a956d2cc23b470fb4",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2bc104c8987e558fcb29/bactromod.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/069a4b862c3bd70c6437ed80a8be69c5b0d636c7/bactromod.uncmod"
  }
 ]
