@@ -18315,5 +18315,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e17378f33fca7f8f5c63/veinminer-titanium-budgetgamer1503-mouse-tweaks.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e17378f33fca7f8f5c63/veinminer-titanium-budgetgamer1503-mouse-tweaks.2.uncmod"
   ]
+ },
+ {
+  "id": "385a82dbe27513a386c3",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "edAN2a5V",
+   "PBs6hru1"
+  ],
+  "at": 1798824058464,
+  "seconds": 721,
+  "mods": [
+   {
+    "project": "1h0il2JD",
+    "slug": "dupefix",
+    "name": "Dupe Fix",
+    "summary": "A simple drop-in mod to prevent all forms of duping. TNT-Duping, Gravity block duping, and much more will not work with this mod enabled.",
+    "icon": "https://cdn.modrinth.com/data/1h0il2JD/a937bda2a34f2632b77669234a733a62e829f7e9.png",
+    "downloads": 11227,
+    "version": "1.1.4+26.4.1",
+    "license": "CC0-1.0",
+    "source": "https://github.com/TreeOfSelf/PandaAntiDupe/",
+    "fabric": "panda-anti-dupe",
+    "authors": [
+     "TreeOfSelf"
+    ],
+    "about": "Stop various forms of duping",
+    "page": "",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 20999822,
+  "sha256": "c6665565b8df388827a3853810cd53d94af23da9b943e06f44329f5086b21df3",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-385a82dbe27513a386c3/dupefix.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-385a82dbe27513a386c3/dupefix.2.uncmod"
+  ]
  }
 ]
