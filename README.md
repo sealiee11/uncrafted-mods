@@ -4,11 +4,13 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
+| [Crystal Carpet Addition](https://modrinth.com/mod/crystalcarpetaddition) | 1.15.1+mc26.4 | GPL-3.0-only | [source](https://github.com/Crystal0404/CrystalCarpetAddition) |
+| [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [FallingTree](https://modrinth.com/mod/fallingtree) | 26.4.1-26.4.1.2 | LGPL-3.0-only | [source](https://github.com/RakambdaOrg/FallingTree) |
-| [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Better Mace](https://modrinth.com/mod/mace) | 1.0.0 | Apache-2.0 | [source](https://github.com/Eclipse-Studios/better_maces) |
@@ -30,7 +32,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
 | [RailOptimization](https://modrinth.com/mod/railoptimization) | 2.5 | GPL-3.0-only | [source](https://github.com/EasterGhost/RailOptimization) |
 | [Input Optimizer](https://modrinth.com/mod/inputoptimizer) | 1.3.0-mc26.4.1 | LGPL-3.0-only | [source](https://github.com/Kemmlow/inputoptimizer/) |
-| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Chunky](https://modrinth.com/mod/chunky) | 1.5.123 | GPL-3.0-only | [source](https://github.com/pop4959/Chunky) |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |

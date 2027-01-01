@@ -11884,5 +11884,81 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c7fdaff33c0aa6d3ac82/clumps-carry-on-freecam-fallingtree-carpet.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c7fdaff33c0aa6d3ac82/clumps-carry-on-freecam-fallingtree-carpet.2.uncmod"
   ]
+ },
+ {
+  "id": "0d5879dfdf96f22e249a",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT",
+   "ptla8gjQ",
+   "3vL3AIxh"
+  ],
+  "at": 1798804941659,
+  "seconds": 799,
+  "mods": [
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12192,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "G26sLP13",
+    "slug": "crystalcarpetaddition",
+    "name": "Crystal Carpet Addition",
+    "summary": "Crystal0404's Carpet(fabric-carpet) Extension!",
+    "icon": "https://cdn.modrinth.com/data/G26sLP13/f75f5a29370b03b1c5b94a63a52bc598fe5de675_96.webp",
+    "downloads": 230238,
+    "version": "1.15.1+mc26.4",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/Crystal0404/CrystalCarpetAddition",
+    "fabric": "cca",
+    "authors": [
+     "Crystal0404"
+    ],
+    "about": "Crystal0404's Carpet!",
+    "page": "https://modrinth.com/mod/crystalcarpetaddition",
+    "issues": "https://github.com/Crystal0404/CrystalCarpetAddition/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 22706218,
+  "sha256": "f954d8729bb4054841d567cec070b8d7583e1a3df737746ebc088cb436d8bf21",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0d5879dfdf96f22e249a/titanium-budgetgamer1503-crystalcarpetaddition.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0d5879dfdf96f22e249a/titanium-budgetgamer1503-crystalcarpetaddition.2.uncmod"
+  ]
  }
 ]
