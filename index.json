@@ -7171,5 +7171,209 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-809fb47a31fb5d50d479/mouse-tweaks-chat-heads-carry-on-rei-tweakeroo-glowing-trims-mod.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-809fb47a31fb5d50d479/mouse-tweaks-chat-heads-carry-on-rei-tweakeroo-glowing-trims-mod.2.uncmod"
   ]
+ },
+ {
+  "id": "84e3f04d006df15087f3",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "cFubOcXN",
+   "GbXkVp87",
+   "RhaN6vQM",
+   "yTUjz0V5",
+   "UMSZqRff",
+   "8CDZT4bq"
+  ],
+  "at": 1798792383595,
+  "seconds": 1240,
+  "mods": [
+   {
+    "project": "V1c2WNSt",
+    "slug": "glowing-trims-mod",
+    "name": "Glowing Trims Mod",
+    "summary": "Glowing Trims adds permanent glow to armor trims.",
+    "icon": "https://cdn.modrinth.com/data/V1c2WNSt/3e5157b8a5b7a6e35388faf98f41d588126d978c_96.webp",
+    "downloads": 798384,
+    "version": "fabric-1.1.26.4.x",
+    "license": "MIT",
+    "source": null,
+    "fabric": "glowing_trims",
+    "authors": [
+     "terex-mint"
+    ],
+    "about": "Glowing Trims adds permanent glow or a configurable pulse to armor trims.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ydZic5r4",
+    "slug": "smooth-swapping",
+    "name": "Smooth Swapping",
+    "summary": "Moves items smoothly in inventories",
+    "icon": "https://cdn.modrinth.com/data/ydZic5r4/2d949628d59149ec28c08f50f61d2984dd81ecbb_96.webp",
+    "downloads": 9529979,
+    "version": "2.0.0+fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Schauweg/Smooth-Swapping",
+    "fabric": "smooth_swapping",
+    "authors": [
+     "Schauweg",
+     "Riflusso"
+    ],
+    "about": "Animates item swapping inside Inventories",
+    "page": "",
+    "issues": "https://github.com/Schauweg/Smooth-Swapping/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "dw7LChq9",
+    "slug": "patpat",
+    "name": "PatPat [Mod & Plugin]",
+    "summary": "Allows you to pat ANY loved and unloved living mobs in Minecraft!",
+    "icon": "https://cdn.modrinth.com/data/dw7LChq9/125417ed34406a044dd53fdf9a7fdfe210a6fcf0_96.webp",
+    "downloads": 3776697,
+    "version": "1.3.3+26.4+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/LopyMine/PatPat",
+    "fabric": "patpat",
+    "authors": [
+     "LopyMine, nikita51"
+    ],
+    "about": "Allows you to pat ANY loved and unloved living mobs in Minecraft!",
+    "page": "https://modrinth.com/mod/patpat",
+    "issues": "https://github.com/LopyMine/patpat/issues",
+    "needs": []
+   },
+   {
+    "project": "r8axuw4u",
+    "slug": "auto-clicker",
+    "name": "Auto Clicker",
+    "summary": "Relatively complete auto clicker for Minecraft that avoid abusing game mechanics and prefers vanilla like interactions",
+    "icon": "https://cdn.modrinth.com/data/r8axuw4u/879070220f9fa6696b919766875d93c785651a3b_96.webp",
+    "downloads": 1853468,
+    "version": "26.4.0.1",
+    "license": "MIT",
+    "source": "https://github.com/AdvancedXRay/Auto-Clicker-Fabric",
+    "fabric": "autoclicker",
+    "authors": [
+     "ErrorMikey",
+     "Advanced XRay team"
+    ],
+    "about": "Automatically left and right clicks for you, how kind!",
+    "page": "https://mikey.pro/",
+    "issues": "https://github.com/advancedxray/auto-clicker/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "CgGEe1h3",
+    "slug": "easy-npc",
+    "name": "Easy NPC",
+    "summary": "Create easily NPCs with dialogs for your world or for your mods.",
+    "icon": "https://cdn.modrinth.com/data/CgGEe1h3/1b98ef83f41e2ad561bbc516d6db7567b06f3d70_96.webp",
+    "downloads": 1383951,
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc_bundle",
+    "authors": [
+     "Markus Bordihn"
+    ],
+    "about": "Bundle version of Easy NPC mod with configuration UI included",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/easy-npc",
+    "issues": "https://github.com/MarkusBordihn/BOs-Easy-NPC/issues",
+    "needs": []
+   },
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56465309,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "uTGjf7vA",
+    "slug": "easy-npc-config-ui",
+    "name": "Easy NPC: Config UI",
+    "icon": "https://cdn.modrinth.com/data/uTGjf7vA/f86a6e2d735af107f38d60a6623d74e5b15c9af8_96.webp",
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc_config_ui",
+    "authors": [
+     "Markus Bordihn"
+    ]
+   },
+   {
+    "project": "Epm6R3P2",
+    "slug": "easy-npc-core",
+    "name": "Easy NPC: Core",
+    "icon": "https://cdn.modrinth.com/data/Epm6R3P2/c1216d7e782dd9333e44159504f52778d0fa7efd_96.webp",
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc",
+    "authors": [
+     "Markus Bordihn"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 24254894,
+  "sha256": "1a4898a57b3a2ad5487517e52c4d4b2314d728172c9de8fbadc367fd60b62a0c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-84e3f04d006df15087f3/glowing-trims-mod-smooth-swapping-patpat-auto-clicker-easy-npc-chat-heads.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-84e3f04d006df15087f3/glowing-trims-mod-smooth-swapping-patpat-auto-clicker-easy-npc-chat-heads.2.uncmod"
+  ]
  }
 ]
