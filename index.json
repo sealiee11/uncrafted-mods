@@ -5912,6 +5912,228 @@
   ]
  },
  {
+  "id": "147ffa9343dc4db09b64",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "8CDZT4bq",
+   "vOtUnmZZ",
+   "xV4m3YdH",
+   "QlKFQWl8",
+   "FFM7lJli",
+   "wJCR4LOO",
+   "lsOzwrs6",
+   "McbraHij",
+   "9Ra9FijB"
+  ],
+  "at": 1798788737976,
+  "seconds": 2513,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69480270,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56465309,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "joEfVgkn",
+    "slug": "carry-on",
+    "name": "Carry On",
+    "summary": "Carry On allows you to pick up Tile Entities and Mobs and carry them around!",
+    "icon": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
+    "downloads": 29878961,
+    "version": "2.13.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Tschipp/CarryOn",
+    "fabric": "carryon",
+    "authors": [
+     "Tschipp",
+     "Purplicious_Cow"
+    ],
+    "about": "Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities using only their empty hands.",
+    "page": "https://tschipp.ch/",
+    "issues": "https://github.com/Tschipp/CarryOn/issues",
+    "needs": []
+   },
+   {
+    "project": "nfn13YXA",
+    "slug": "rei",
+    "name": "Roughly Enough Items (REI)",
+    "summary": "Clean and Customizable. Alternative to Just Enough Items/JEI.",
+    "icon": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp",
+    "downloads": 28464445,
+    "version": "26.4.827+fabric",
+    "license": "MIT",
+    "source": "https://github.com/shedaniel/RoughlyEnoughItems",
+    "fabric": "roughlyenoughitems",
+    "authors": [
+     "shedaniel"
+    ],
+    "about": "Clean and Customizable.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items",
+    "issues": "https://github.com/shedaniel/RoughlyEnoughItems/issues",
+    "needs": []
+   },
+   {
+    "project": "lOOpEntO",
+    "slug": "attributefix",
+    "name": "AttributeFix",
+    "summary": "Removes arbitrary limits on Minecraft's attribute system. Fixes MANY mods!",
+    "icon": "https://cdn.modrinth.com/data/lOOpEntO/68a2de475417c87817e11f49beaa903e4774ca20_96.webp",
+    "downloads": 24545197,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/AttributeFix",
+    "fabric": "attributefix",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Extends the maximum attribute ranges to allow for higher values.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/attributefix",
+    "issues": "https://github.com/Darkhax-Minecraft/AttributeFix/issues",
+    "needs": []
+   },
+   {
+    "project": "dPyoOdaD",
+    "slug": "attribute-pvp-helper-reforged",
+    "name": "Attribute PVP Helper Reforged",
+    "summary": "Advanced PvP combat helper for Minecraft 26.4 (Fabric)",
+    "icon": "https://cdn.modrinth.com/data/dPyoOdaD/aaa341acf9991944fa75d80d80d133a6c61c1254_96.webp",
+    "downloads": 229,
+    "version": "26.4.1-1.1.0",
+    "license": "MIT",
+    "source": "https://github.com/HMLabs-Gaming/attribute-pvp-helper",
+    "fabric": "attribute-pvp-helper-reforged",
+    "authors": [
+     "Henrymmey"
+    ],
+    "about": "Detects attribute swaps, shows mace range, and improves weapon combat feedback in servers.",
+    "page": "https://gaming.henrymeyer.de/",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "6JarUaYJ",
+    "slug": "spearlootfix",
+    "name": "SpearLootFix",
+    "summary": "Fixes spear's kill attribution so mobs can drop loot when killed with it.",
+    "icon": "https://cdn.modrinth.com/data/6JarUaYJ/697365ca32c58930b8603e99375a48380fc5d332.png",
+    "downloads": 798,
+    "version": "26.4",
+    "license": "MIT",
+    "source": null,
+    "fabric": "spearlootfix",
+    "authors": [
+     "Just_Arthur_"
+    ],
+    "about": "Fixes spear kill attribution so mobs can drop loot when killed with it.",
+    "page": "https://fabricmc.net/",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "lhGA9TYQ",
+    "slug": "architectury-api",
+    "name": "Architectury API",
+    "icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+    "version": "23.3.6+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/architectury/architectury",
+    "fabric": "architectury",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 26995241,
+  "sha256": "9c0b8eb0aa8601197052252e88cb4b3243d12339ff3a60ce57ad87225d291070",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-147ffa9343dc4db09b64/mouse-tweaks-chat-heads-carry-on-rei-attributefix-attribute-pvp-helper-reforged-.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-147ffa9343dc4db09b64/mouse-tweaks-chat-heads-carry-on-rei-attributefix-attribute-pvp-helper-reforged-.2.uncmod"
+  ]
+ },
+ {
   "id": "4ce8916438c69df0a4b5",
   "base": "949c34240cb11e44",
   "versions": [
