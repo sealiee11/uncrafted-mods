@@ -9999,5 +9999,94 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9ffd1fee4e835da1319c/hitrange.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9ffd1fee4e835da1319c/hitrange.2.uncmod"
   ]
+ },
+ {
+  "id": "7c9f0703eb9903859fc6",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "IcyPWWdE",
+   "EkSNXhIQ",
+   "PBs6hru1",
+   "HDCR98K6",
+   "fhHZjRph",
+   "TlU2wfsm",
+   "iAxK81AW",
+   "only:C36CZGrl"
+  ],
+  "at": 1798798759866,
+  "seconds": 1304,
+  "mods": [
+   {
+    "project": "C36CZGrl",
+    "slug": "mace",
+    "name": "Better Mace",
+    "summary": "This datapack/mod makes so the smash attack of the mace feels like a real smash attack.",
+    "icon": "https://cdn.modrinth.com/data/C36CZGrl/ccb43d9360360c188d0cc029f5b421d9fe8b7d77.png",
+    "downloads": 129927,
+    "version": "1.0.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Eclipse-Studios/better_maces",
+    "fabric": "mr_mace",
+    "authors": [
+     "ElGeroIngles",
+     "EclipseStudios"
+    ],
+    "about": "This datapack/mod makes so the smash attack of the mace feels like a real smash attack.",
+    "page": "https://modrinth.com/datapack/mace",
+    "issues": "https://discord.gg/4pYjW9btNc",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "IwCkru1D",
+    "slug": "cicada",
+    "name": "CICADA",
+    "icon": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png",
+    "version": "0.15.4+26.4.1",
+    "license": "MIT",
+    "source": "https://codeberg.org/enjarai/cicada-lib",
+    "fabric": "cicada",
+    "authors": [
+     "enjarai"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Y8uFrUil",
+    "slug": "ukulib",
+    "name": "ukulib",
+    "icon": "https://cdn.modrinth.com/data/Y8uFrUil/3306adc6d3ba21b11bb14f06f00c21cd5f47e506.webp",
+    "version": "2.3.0+26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/ukulib",
+    "fabric": "ukulib",
+    "authors": [
+     "uku"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "7c8e60862d0e0d496e6f",
+  "size": 22566025,
+  "sha256": "398852d23add6eff03059f38227a0fc406ab7397b55114f45e15da64b76b6017",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7c9f0703eb9903859fc6/mace.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7c9f0703eb9903859fc6/mace.2.uncmod"
+  ]
  }
 ]
