@@ -6876,5 +6876,97 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-194e304087d6cba1c8e6/chat-heads-freecam.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-194e304087d6cba1c8e6/chat-heads-freecam.2.uncmod"
   ]
+ },
+ {
+  "id": "33ca26427f77aa2ff534",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "niRl5TE1",
+   "PBs6hru1",
+   "5gm6MHc3",
+   "pzdze2tj",
+   "iAxK81AW",
+   "AzTyvqTN",
+   "2KxJrTdE",
+   "sNncWsDz",
+   "only:KjL0jE2w"
+  ],
+  "at": 1798790987176,
+  "seconds": 1332,
+  "mods": [
+   {
+    "project": "KjL0jE2w",
+    "slug": "enhancedvisuals",
+    "name": "EnhancedVisuals",
+    "summary": "Feel the pain!",
+    "icon": "https://cdn.modrinth.com/data/KjL0jE2w/94613d78601f0b6b0c6e95f8eddd7d58738ac449_96.webp",
+    "downloads": 21060041,
+    "version": "1.8.37",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/CreativeMD/EnhancedVisuals",
+    "fabric": "enhancedvisuals",
+    "authors": [
+     "CreativeMD",
+     "AriaFreeze"
+    ],
+    "about": "Experience realism and extra video effects for your in-game experience.",
+    "page": "https://modrinth.com/mod/enhancedvisuals",
+    "issues": "https://github.com/CreativeMD/EnhancedVisuals/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "OsZiaDHq",
+    "slug": "creativecore",
+    "name": "CreativeCore",
+    "icon": "https://cdn.modrinth.com/data/OsZiaDHq/4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp",
+    "version": "2.14.28",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/CreativeMD/CreativeCore",
+    "fabric": "creativecore",
+    "authors": [
+     "CreativeMD",
+     "AriaFreeze"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "6b5b688c051dab99cc74",
+  "size": 27837838,
+  "sha256": "e73c05398f4667bb276439885a09a37e2defbf04e35b5768a3a3c68a247926b0",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-33ca26427f77aa2ff534/enhancedvisuals.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-33ca26427f77aa2ff534/enhancedvisuals.2.uncmod"
+  ]
  }
 ]
