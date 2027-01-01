@@ -20139,5 +20139,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6ab2bce90a35429b5049/carry-on-chatanimation-freecam.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6ab2bce90a35429b5049/carry-on-chatanimation-freecam.2.uncmod"
   ]
+ },
+ {
+  "id": "0a619975ae013f1d54e9",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Db8i46eT",
+   "PBs6hru1"
+  ],
+  "at": 1798830121250,
+  "seconds": 953,
+  "mods": [
+   {
+    "project": "CCBcPRgD",
+    "slug": "custom-clear-lag",
+    "name": "Custom Clear Lag",
+    "summary": "Removes dropped items and the creatures you choose at regular intervals to keep the server smooth.",
+    "icon": "https://cdn.modrinth.com/data/CCBcPRgD/d2d04c4e4989f0f60b15f16a2dc1dc22375324ad_96.webp",
+    "downloads": 5303,
+    "version": "1.2.0+fabric-26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/Dreyka-Oas/CustomClearLag",
+    "fabric": "custom_clear_lag",
+    "authors": [
+     "Dreyka Oas"
+    ],
+    "about": "Removes dropped items and the creatures you choose at regular intervals to keep the server smooth.",
+    "page": "https://modrinth.com/mod/custom-clear-lag",
+    "issues": "https://github.com/Dreyka-Oas/CustomClearLag/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 21130329,
+  "sha256": "15af219cccbda78a1af03ded7356ab38ea89f041813ed664354bb72b8cf30cef",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0a619975ae013f1d54e9/custom-clear-lag.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0a619975ae013f1d54e9/custom-clear-lag.2.uncmod"
+  ]
  }
 ]
