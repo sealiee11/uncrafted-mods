@@ -12488,5 +12488,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2a1756ccbd9cb0a57b88/entity-collision-optimizer.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2a1756ccbd9cb0a57b88/entity-collision-optimizer.2.uncmod"
   ]
+ },
+ {
+  "id": "8265e9b8b55e4211586e",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "BFfqjm7h",
+   "PBs6hru1"
+  ],
+  "at": 1798808230274,
+  "seconds": 1052,
+  "mods": [
+   {
+    "project": "llItAGxQ",
+    "slug": "slashfly",
+    "name": "Slash Fly",
+    "summary": "A Minecraft mod that adds a simple /fly command set to singleplayer and multiplayer.",
+    "icon": "https://cdn.modrinth.com/data/llItAGxQ/44ad8f4136f485bf43b7c0b37f6d1585afe6cb3f_96.webp",
+    "downloads": 18175,
+    "version": "1.3.3",
+    "license": "GPL-3.0-or-later",
+    "source": "https://github.com/Hedgehog-Technologies/SlashFly",
+    "fabric": "slashfly",
+    "authors": [
+     "Jag3Dagster"
+    ],
+    "about": "Add a simple /fly command set to singleplayer and multiplayer alike.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/slashfly",
+    "issues": "https://github.com/Hedgehog-Technologies/SlashFly/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 21032763,
+  "sha256": "b86a0e9c6310457fd268b3d3cd7c546144a14b16dee4beb9729d04dd3981a850",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8265e9b8b55e4211586e/slashfly.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8265e9b8b55e4211586e/slashfly.2.uncmod"
+  ]
  }
 ]
