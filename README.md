@@ -4,10 +4,17 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Mindful Darkness](https://modrinth.com/mod/mindful-darkness) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/mindfuldarkness) |
-| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
+| [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
+| [Armor Statues](https://modrinth.com/mod/armor-statues) | 26.4.3 | MPL-2.0 | [source](https://github.com/Fuzss/armorstatues) |
+| [Inventory Sorting](https://modrinth.com/mod/inventory-sorting) | 3.0.3+fabric-26.4 | MIT | [source](https://github.com/meza/Inventory-Sorter) |
+| [Item Scroller](https://modrinth.com/mod/item-scroller) | 0.34.3 | LGPL-3.0-only | [source](https://github.com/maruohon/itemscroller/) |
+| [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
+| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
+| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
+| [MaLiLib](https://modrinth.com/mod/malilib) | 0.31.2 | LGPL-3.0-only | [source](https://github.com/maruohon/malilib/) |
+| [Mindful Darkness](https://modrinth.com/mod/mindful-darkness) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/mindfuldarkness) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [Freecam](https://modrinth.com/mod/easy-freecam) | 3.0.3+26.4.1 | Apache-2.0 | [source](https://github.com/Elpu7/easy-freecam) |
 | [Elib](https://modrinth.com/mod/elib) | 2.0.2+26.4.1 | Apache-2.0 | [source](https://github.com/Elpu7/Elib) |
@@ -29,7 +36,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Client Sort](https://modrinth.com/mod/clientsort) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/ClientSort) |
 | [FallingTree](https://modrinth.com/mod/fallingtree) | 26.4.1-26.4.1.2 | LGPL-3.0-only | [source](https://github.com/RakambdaOrg/FallingTree) |
 | [Particle Rain](https://modrinth.com/mod/particle-rain) | v4.0.5+26.4-fabric | MIT | [source](https://github.com/PigCart/particle-rain) |
-| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Command Keys](https://modrinth.com/mod/commandkeys) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/CommandKeys/) |
 | [Time Controller](https://modrinth.com/mod/time-controller) | 1.1.0+26.4.1 | Apache-2.0 | [source](https://github.com/xhyrom/timecontrol) |
 | [Stun Slam Bot](https://modrinth.com/mod/stunslambot) | 3.2+mod | MIT |  |
@@ -90,10 +96,8 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Renice Shot](https://modrinth.com/mod/renice-shot) | 1.4.1+mc26.4.1 | MIT | [source](https://github.com/wechirok/renice-shot) |
 | [Ride & Dash: Airbikes](https://modrinth.com/mod/ride-dash-airbikes) | 0.4.0+mod | MIT | [source](https://github.com/Geegaz-Datapacks/RideDash) |
 | [Automobility: Unofficial Port](https://modrinth.com/mod/automobility-unofficial-port) | 1.3.13+26.4-fabric | MIT | [source](https://git.offchunk.com/Offchunk/automobility-unofficial-port) |
-| [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [Tier Tagger](https://modrinth.com/mod/tiertagger) | 2.8.0+mc26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/TierTagger) |
 | [Smooth Gui](https://modrinth.com/mod/smooth-gui) | 2.1.2+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/SmoothGui) |
-| [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
 | [ukulib](https://modrinth.com/mod/ukulib) | 2.3.0+26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/ukulib) |
 | [kennytvs-epic-force-close-loading-screen-mod-for-fabric](https://modrinth.com/mod/forcecloseworldloadingscreen) | 2.3.8 | MIT | [source](https://github.com/kennytv/kennytvs-epic-force-close-loading-screen-mod-for-fabric/) |
 | [Configured Defaults](https://modrinth.com/mod/configured-defaults) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/configureddefaults) |
@@ -106,7 +110,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Tweakeroo](https://modrinth.com/mod/tweakeroo) | 0.31.3 | LGPL-3.0-only | [source](https://github.com/maruohon/tweakeroo/) |
 | [Krypton](https://modrinth.com/mod/krypton) | 0.3.3 | LGPL-3.0-only | [source](https://github.com/astei/krypton) |
 | [Modify Player Data](https://modrinth.com/mod/modify-player-data) | 0.4.3-26.4 | LGPL-3.0-only | [source](https://github.com/eclipseisoffline/modifyplayerdata) |
-| [MaLiLib](https://modrinth.com/mod/malilib) | 0.31.2 | LGPL-3.0-only | [source](https://github.com/maruohon/malilib/) |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | 26.4.1-0.0.12-fabric | LGPL-3.0-only | [source](https://github.com/50ap5ud5/BoatItemView) |
 | [Shield Stun](https://modrinth.com/mod/shieldstun) | 0.1.7+26.4.1 | LGPL-3.0-only | [source](https://github.com/Libreh/ShieldStun) |
 | [Always Shield](https://modrinth.com/mod/always-shield) | 1.2.2+mc2x.x-Fabric | MIT | [source](https://github.com/Lumynity-Studios/Always-Shield) |
