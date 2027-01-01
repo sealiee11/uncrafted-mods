@@ -19141,5 +19141,64 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ef4470c39b2b9210fe82/commandkeys-time-controller.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ef4470c39b2b9210fe82/commandkeys-time-controller.2.uncmod"
   ]
+ },
+ {
+  "id": "6b0da45cbf5b8f6b51df",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Zg7T2K7z",
+   "n6jwUlJF",
+   "PBs6hru1",
+   "only:65UyswbY"
+  ],
+  "at": 1798826096078,
+  "seconds": 762,
+  "mods": [
+   {
+    "project": "65UyswbY",
+    "slug": "commandkeys",
+    "name": "Command Keys",
+    "summary": "A powerful command macro mod.",
+    "icon": "https://cdn.modrinth.com/data/65UyswbY/d3b3bb722591aef4312e67efe4e93d91341e97a7_96.webp",
+    "downloads": 3588868,
+    "version": "3.106.0+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/TerminalMC/CommandKeys/",
+    "fabric": "commandkeys",
+    "authors": [
+     "NotRyken"
+    ],
+    "about": "Send pre-written chat messages and commands using hotkeys.",
+    "page": "https://modrinth.com/project/65UyswbY",
+    "issues": "https://github.com/TerminalMC/CommandKeys/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "ef4470c39b2b9210fe82",
+  "size": 21753747,
+  "sha256": "a625bd20fd15b3c06aa4d3c03c88937041ba62c1bc843dd6465b96f554677d2d",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6b0da45cbf5b8f6b51df/commandkeys.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6b0da45cbf5b8f6b51df/commandkeys.2.uncmod"
+  ]
  }
 ]
