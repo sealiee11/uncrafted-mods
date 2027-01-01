@@ -15891,6 +15891,312 @@
   ]
  },
  {
+  "id": "aad2784a9cde25abd5ed",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "bxJB76HB",
+   "PBs6hru1",
+   "FIckfIc3",
+   "qpDhYv1Y",
+   "niRl5TE1",
+   "5gm6MHc3",
+   "1u3hz6Zk",
+   "f3Fh91cl",
+   "8qcmuwZa",
+   "QTypcxUK",
+   "FFM7lJli",
+   "oOgq1Bj9",
+   "LwfKbjZG",
+   "ghCOz606",
+   "DxbYga3g"
+  ],
+  "at": 1798816518544,
+  "seconds": 1062,
+  "mods": [
+   {
+    "project": "fALzjamp",
+    "slug": "chunky",
+    "name": "Chunky",
+    "summary": "Pre-generates chunks, quickly and efficiently",
+    "icon": "https://cdn.modrinth.com/data/fALzjamp/e1954413665e57b7bae1feef44eda530270c7d47_96.webp",
+    "downloads": 22170754,
+    "version": "1.5.123",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/pop4959/Chunky",
+    "fabric": "chunky",
+    "authors": [
+     "pop4959"
+    ],
+    "about": "Pre-generates chunks, quickly, efficiently, and safely",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator",
+    "issues": "https://github.com/pop4959/Chunky/issues",
+    "needs": []
+   },
+   {
+    "project": "QwxR6Gcd",
+    "slug": "debugify",
+    "name": "Debugify",
+    "summary": "Fixes Minecraft bugs found on the bug tracker",
+    "icon": "https://cdn.modrinth.com/data/QwxR6Gcd/d16ec025a7f2d9908248bb4d1477e3e624a2f17f_96.webp",
+    "downloads": 42586256,
+    "version": "26.4.1.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/isXander/Debugify/",
+    "fabric": "debugify",
+    "authors": [
+     "isXander"
+    ],
+    "about": "Fixes Minecraft bugs found on the bug tracker\nCredits:\nj-Tai's TieFix - Code used licensed under LGPLv3\n         FlashyReese's Sodium Extra - Code used licensed under LGPLv3\n         Ampflower's 2x2 Surrounded Saplings Fix - Code used licensed under Zlib\n         NoahvdAa's Thorium - Code used licensed under LGPLv3\n         Moulberry's MoulberryTweaks - Code used licensed under MIT",
+    "page": "https://github.com/isXander/Debugify",
+    "issues": "https://github.com/isXander/Debugify/issues",
+    "needs": []
+   },
+   {
+    "project": "8qkXwOnk",
+    "slug": "morechathistory",
+    "name": "More Chat History",
+    "summary": "Increases the maximum length of chat history.",
+    "icon": "https://cdn.modrinth.com/data/8qkXwOnk/icon.png",
+    "downloads": 32175648,
+    "version": "2.0.0",
+    "license": "CC0-1.0",
+    "source": "https://github.com/JackFredMods/MoreChatHistory",
+    "fabric": "morechathistory",
+    "authors": [
+     "JackFred"
+    ],
+    "about": "Increases the length of the chat history.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "JuksLGBQ",
+    "slug": "optigui",
+    "name": "OptiGUI",
+    "summary": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp",
+    "downloads": 29596593,
+    "version": "2.3.0-beta.11+26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/opekope2/OptiGUI",
+    "fabric": "optigui",
+    "authors": [
+     "opekope2"
+    ],
+    "about": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "page": "https://opekope2.dev/OptiGUI",
+    "issues": "https://github.com/opekope2/OptiGUI/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "DOUdJVEm",
+    "slug": "controlify",
+    "name": "Controlify (Controller support)",
+    "summary": "Adds the best controller support to Minecraft Java edition!",
+    "icon": "https://cdn.modrinth.com/data/DOUdJVEm/5a6c126c4c761ba3e8e9d3ef09a68e16ff60ff22_96.webp",
+    "downloads": 27243243,
+    "version": "4.1.0+mc26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/Controlify",
+    "fabric": "controlify",
+    "authors": [
+     "isXander"
+    ],
+    "about": "The most advanced controller mod for Minecraft.",
+    "page": "https://github.com/isXander/Controlify",
+    "issues": "https://github.com/isXander/Controlify/issues",
+    "needs": []
+   },
+   {
+    "project": "m5T5xmUy",
+    "slug": "bettergrassify",
+    "name": "BetterGrassify",
+    "summary": "Gamers can finally touch grass!?\n\nOptiFine's Fancy and Fast better grass implemented on Fabric and NeoForge!",
+    "icon": "https://cdn.modrinth.com/data/m5T5xmUy/a69f6abbc0c2007e7b630f55f797c505c23c11f5_96.webp",
+    "downloads": 20261654,
+    "version": "1.8.8+fabric.26.3",
+    "license": "Apache-2.0",
+    "source": "https://github.com/UltimatChamp/BetterGrassify",
+    "fabric": "bettergrass",
+    "authors": [
+     "UltimatChamp, JayemCeekay"
+    ],
+    "about": "Gamers can finally touch grass!?\nOptiFine's Fancy and Fast better grass for Fabric!",
+    "page": "https://github.com/UltimatChamp/BetterGrassify",
+    "issues": "https://github.com/UltimatChamp/BetterGrassify/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "pJogNFap",
+    "slug": "paginatedadvancements",
+    "name": "Paginated Advancements & Custom Frames",
+    "summary": "Better advancements screen",
+    "icon": "https://cdn.modrinth.com/data/pJogNFap/icon.png",
+    "downloads": 20049311,
+    "version": "2.9.0+26.4",
+    "license": "MIT",
+    "source": "https://github.com/DaFuqs/PaginatedAdvancements",
+    "fabric": "paginatedadvancements",
+    "authors": [
+     "DaFuqs"
+    ],
+    "about": "Advancement Screen, but better",
+    "page": "https://github.com/DaFuqs/",
+    "issues": "https://github.com/DaFuqs/PaginatedAdvancements/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "DWuwk8aA",
+    "slug": "skyboxify",
+    "name": "Skyboxify",
+    "summary": "A skybox mod that allows you to use OptiFine skies in Fabric 1.21+",
+    "icon": "https://cdn.modrinth.com/data/DWuwk8aA/7fe3045177b02be3aaf2706fdbbe469a1e268bd6_96.webp",
+    "downloads": 17604510,
+    "version": "3.6.3",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/Nostalgica-Reverie/Skyboxify/",
+    "fabric": "skyboxify",
+    "authors": [
+     "lowercasebtw",
+     "FlashyReese",
+     "AMereBagatelle"
+    ],
+    "about": "A skybox mod that allows you to use OptiFine skies in Fabric 1.21+",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "jlNms3Jp",
+    "slug": "configmanager",
+    "name": "Config Manager",
+    "summary": "Config Manager is a Minecraft mod that allows modpack developers to ship configuration files without messing with the user's preferences",
+    "icon": "https://cdn.modrinth.com/data/jlNms3Jp/bfeb8f1e34a74c5a8f340deaa0354fe3d443e6a8_96.webp",
+    "downloads": 9066316,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/TheBossMagnus/Config-Manager",
+    "fabric": "config_manager",
+    "authors": [
+     "TheBossMagnus"
+    ],
+    "about": "A mod that allows modpack developers to ship configuration files without messing with user's preferences",
+    "page": "https://modrinth.com/mod/configmanager",
+    "issues": "https://github.com/TheBossMagnus/Config-Manager/issues",
+    "needs": []
+   },
+   {
+    "project": "xEyZuswh",
+    "slug": "animaticarefabricated",
+    "name": "Animatica Refabricated",
+    "summary": "A fork of Animatica implementing the OptiFine/MCPatcher animated texture format.",
+    "icon": "https://cdn.modrinth.com/data/xEyZuswh/7f2b47384ecac893a320f6863b18cbe69d7852ee_96.webp",
+    "downloads": 7265294,
+    "version": "0.8.0+beta.1+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/coredex-source/AnimaticaRefabricated",
+    "fabric": "animatica",
+    "authors": [
+     "FoundationGames, coredex-source"
+    ],
+    "about": "Allow for animating more game textures using the MCPatcher/OptiFine animation format",
+    "page": "https://github.com/coredex-source/AnimaticaRefabricated",
+    "issues": "https://github.com/coredex-source/AnimaticaRefabricated/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ZDCwiIc3",
+    "slug": "renice-shot",
+    "name": "Renice Shot",
+    "summary": "A Fabric client mod for taking high-resolution screenshots.",
+    "icon": "https://cdn.modrinth.com/data/ZDCwiIc3/c6a7ece0167f8f4f4703a9468b125321a47d34bd.png",
+    "downloads": 2181279,
+    "version": "1.4.1+mc26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/wechirok/renice-shot",
+    "fabric": "renice-shot",
+    "authors": [
+     "wechirok"
+    ],
+    "about": "Take high resolution screenshots because why not",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 4,
+  "room": 59,
+  "size": 25279939,
+  "sha256": "3dca2148d1338c840e41cd8e06e473163b276c506073435938faa7fa19bf61a7",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-aad2784a9cde25abd5ed/chunky-debugify-morechathistory-optigui-controlify-bettergrassify-paginatedadvan.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-aad2784a9cde25abd5ed/chunky-debugify-morechathistory-optigui-controlify-bettergrassify-paginatedadvan.2.uncmod"
+  ]
+ },
+ {
   "id": "0710a3ac0ca8ad89c8ad",
   "base": "949c34240cb11e44",
   "versions": [
