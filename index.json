@@ -2751,6 +2751,212 @@
   ]
  },
  {
+  "id": "186b473b02c51a980bc3",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "cFubOcXN",
+   "GbXkVp87",
+   "RhaN6vQM",
+   "yTUjz0V5",
+   "UMSZqRff",
+   "only:CgGEe1h3"
+  ],
+  "at": 1798781247346,
+  "seconds": 443,
+  "mods": [
+   {
+    "project": "CgGEe1h3",
+    "slug": "easy-npc",
+    "name": "Easy NPC",
+    "summary": "Create easily NPCs with dialogs for your world or for your mods.",
+    "icon": "https://cdn.modrinth.com/data/CgGEe1h3/1b98ef83f41e2ad561bbc516d6db7567b06f3d70_96.webp",
+    "downloads": 1383951,
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc_bundle",
+    "authors": [
+     "Markus Bordihn"
+    ],
+    "about": "Bundle version of Easy NPC mod with configuration UI included",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/easy-npc",
+    "issues": "https://github.com/MarkusBordihn/BOs-Easy-NPC/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "uTGjf7vA",
+    "slug": "easy-npc-config-ui",
+    "name": "Easy NPC: Config UI",
+    "icon": "https://cdn.modrinth.com/data/uTGjf7vA/f86a6e2d735af107f38d60a6623d74e5b15c9af8_96.webp",
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc_config_ui",
+    "authors": [
+     "Markus Bordihn"
+    ]
+   },
+   {
+    "project": "Epm6R3P2",
+    "slug": "easy-npc-core",
+    "name": "Easy NPC: Core",
+    "icon": "https://cdn.modrinth.com/data/Epm6R3P2/c1216d7e782dd9333e44159504f52778d0fa7efd_96.webp",
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc",
+    "authors": [
+     "Markus Bordihn"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "62b1311e13484146fed6",
+  "size": 24752897,
+  "sha256": "46a4f4aecb175efd605c6dc30dad629990ea657265898806572055cfb285da3c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-186b473b02c51a980bc3/easy-npc.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-186b473b02c51a980bc3/easy-npc.2.uncmod"
+  ]
+ },
+ {
+  "id": "ab1d775f2adad54f4f55",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "cFubOcXN",
+   "GbXkVp87",
+   "RhaN6vQM",
+   "yTUjz0V5",
+   "UMSZqRff",
+   "only:r8axuw4u"
+  ],
+  "at": 1798781247346,
+  "seconds": 443,
+  "mods": [
+   {
+    "project": "r8axuw4u",
+    "slug": "auto-clicker",
+    "name": "Auto Clicker",
+    "summary": "Relatively complete auto clicker for Minecraft that avoid abusing game mechanics and prefers vanilla like interactions",
+    "icon": "https://cdn.modrinth.com/data/r8axuw4u/879070220f9fa6696b919766875d93c785651a3b_96.webp",
+    "downloads": 1853468,
+    "version": "26.4.0.1",
+    "license": "MIT",
+    "source": "https://github.com/AdvancedXRay/Auto-Clicker-Fabric",
+    "fabric": "autoclicker",
+    "authors": [
+     "ErrorMikey",
+     "Advanced XRay team"
+    ],
+    "about": "Automatically left and right clicks for you, how kind!",
+    "page": "https://mikey.pro/",
+    "issues": "https://github.com/advancedxray/auto-clicker/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "uTGjf7vA",
+    "slug": "easy-npc-config-ui",
+    "name": "Easy NPC: Config UI",
+    "icon": "https://cdn.modrinth.com/data/uTGjf7vA/f86a6e2d735af107f38d60a6623d74e5b15c9af8_96.webp",
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc_config_ui",
+    "authors": [
+     "Markus Bordihn"
+    ]
+   },
+   {
+    "project": "Epm6R3P2",
+    "slug": "easy-npc-core",
+    "name": "Easy NPC: Core",
+    "icon": "https://cdn.modrinth.com/data/Epm6R3P2/c1216d7e782dd9333e44159504f52778d0fa7efd_96.webp",
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc",
+    "authors": [
+     "Markus Bordihn"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "62b1311e13484146fed6",
+  "size": 24752914,
+  "sha256": "af94ef0ec4f6eac1657ac4c4042c2061608f9b018907bcae6bba23a7f03f3526",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ab1d775f2adad54f4f55/auto-clicker.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ab1d775f2adad54f4f55/auto-clicker.2.uncmod"
+  ]
+ },
+ {
   "id": "45a5377147f5ded941ba",
   "base": "949c34240cb11e44",
   "versions": [
