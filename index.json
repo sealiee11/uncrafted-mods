@@ -4658,5 +4658,65 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cc0aa9f18544872428a6/fastserverpings-tick-sync-fastchest-update.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/2443e97e99f7af4f85005c37e165adc9f6d3c1a6/fastserverpings-tick-sync-fastchest-update.uncmod"
+ },
+ {
+  "id": "d31f1267d68ea2c0554d",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "2rMo4j05",
+   "AZf2KONs",
+   "DOlSXTpR",
+   "PBs6hru1",
+   "only:5eVpQJSP"
+  ],
+  "at": 1798784805850,
+  "seconds": 649,
+  "mods": [
+   {
+    "project": "5eVpQJSP",
+    "slug": "fastserverpings",
+    "name": "Fast Server Pings",
+    "summary": "Rewritten server ping pipeline using optimized Netty I/O, along with SWR caching.",
+    "icon": "https://cdn.modrinth.com/data/5eVpQJSP/160b7a2f9e98b7790bdbb2c5181b28024e54694c_96.webp",
+    "downloads": 1460513,
+    "version": "1.1.6+26.4",
+    "license": "MIT",
+    "source": "https://github.com/vansencool/FastServerPings",
+    "fabric": "fastserverpings",
+    "authors": [
+     "vansen"
+    ],
+    "about": "Rewritten server ping pipeline using optimized Netty I/O, reduced overhead, and SWR caching for faster server lists on Fabric.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "only": "cc0aa9f18544872428a6",
+  "size": 13606942,
+  "sha256": "57faae731febfde0f354c81533148dff87d2f554c4841f3c25b1764c9091fd89",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d31f1267d68ea2c0554d/fastserverpings.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c2be709955704364dbb5e4328f106738858a68f6/fastserverpings.uncmod"
  }
 ]
