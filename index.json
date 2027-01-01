@@ -10191,5 +10191,91 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ab5bb86bc6452bb921ad/enchantment-descriptions-do-a-barrel-roll.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ab5bb86bc6452bb921ad/enchantment-descriptions-do-a-barrel-roll.2.uncmod"
   ]
+ },
+ {
+  "id": "e6c4e91cb576fcb6f426",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "lrcEeONR",
+   "lsOzwrs6",
+   "PBs6hru1",
+   "IcyPWWdE",
+   "EkSNXhIQ",
+   "only:UVtY3ZAC"
+  ],
+  "at": 1798799537892,
+  "seconds": 619,
+  "mods": [
+   {
+    "project": "UVtY3ZAC",
+    "slug": "enchantment-descriptions",
+    "name": "Enchantment Descriptions",
+    "summary": "Provides a way to get enchantment descriptions from enchanted books.",
+    "icon": "https://cdn.modrinth.com/data/UVtY3ZAC/1f857baf3d1f78e40343925176c084838c91a891_96.webp",
+    "downloads": 42274127,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/Enchantment-Descriptions",
+    "fabric": "enchdesc",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Adds descriptions of enchantment effects to their descriptions.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions",
+    "issues": "https://github.com/Darkhax-Minecraft/Enchantment-Descriptions/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "IwCkru1D",
+    "slug": "cicada",
+    "name": "CICADA",
+    "icon": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png",
+    "version": "0.15.4+26.4.1",
+    "license": "MIT",
+    "source": "https://codeberg.org/enjarai/cicada-lib",
+    "fabric": "cicada",
+    "authors": [
+     "enjarai"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "ab5bb86bc6452bb921ad",
+  "size": 22280237,
+  "sha256": "2af132b1e680dd664715c27674a00ea031f2041e907ad91dcd7cf4bd0a485227",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e6c4e91cb576fcb6f426/enchantment-descriptions.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e6c4e91cb576fcb6f426/enchantment-descriptions.2.uncmod"
+  ]
  }
 ]
