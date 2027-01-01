@@ -10467,5 +10467,96 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-24827a84e2aa11321a35/chat-heads-clumps-controlling-debugify-dynamiccrosshair-skyboxify.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-24827a84e2aa11321a35/chat-heads-clumps-controlling-debugify-dynamiccrosshair-skyboxify.2.uncmod"
   ]
+ },
+ {
+  "id": "32e4a615c142855b5322",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "VtlA3h1m",
+   "PBs6hru1",
+   "JlOaVcRt",
+   "ttRU5elY",
+   "FIckfIc3",
+   "k4hDkApQ",
+   "oOgq1Bj9",
+   "f3Fh91cl",
+   "only:ZcR9weSm"
+  ],
+  "at": 1798800456570,
+  "seconds": 1361,
+  "mods": [
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23238967,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "fuuu3xnx",
+    "slug": "searchables",
+    "name": "Searchables",
+    "icon": "https://cdn.modrinth.com/data/fuuu3xnx/206971d54b37b30a2e728b1c194f7f096963d05a_96.webp",
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/searchables",
+    "fabric": "searchables",
+    "authors": [
+     "Jaredlll08"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "24827a84e2aa11321a35",
+  "size": 22437203,
+  "sha256": "ba4d81805a19087176a0a83e8b1c9d38df940012f5b9cf073e70d7a64707d819",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-32e4a615c142855b5322/dynamiccrosshair.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-32e4a615c142855b5322/dynamiccrosshair.2.uncmod"
+  ]
  }
 ]
