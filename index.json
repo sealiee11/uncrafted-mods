@@ -7612,5 +7612,110 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3ea39a9c1d89f2c4160a/clumps.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3ea39a9c1d89f2c4160a/clumps.2.uncmod"
   ]
+ },
+ {
+  "id": "5ac47753b57596f568d3",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Nyufk2lE",
+   "wOBBq4h9",
+   "5gm6MHc3",
+   "PBs6hru1",
+   "vOtUnmZZ"
+  ],
+  "at": 1798793472177,
+  "seconds": 1241,
+  "mods": [
+   {
+    "project": "O7RBXm3n",
+    "slug": "inventory-profiles-next",
+    "name": "Inventory Profiles Next",
+    "summary": "Take control over your inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more.",
+    "icon": "https://cdn.modrinth.com/data/O7RBXm3n/04cdecd37b4c7409f70d36fcdc85722ebf14aab8_96.webp",
+    "downloads": 44227123,
+    "version": "fabric-26.4-2.3.9",
+    "license": "AGPL-3.0-or-later",
+    "source": "https://codeberg.org/Inventory-Profiles-Next-Mod/IPN",
+    "fabric": "inventoryprofilesnext",
+    "authors": [
+     "Mirinimi"
+    ],
+    "about": "Inventory Profiles Next",
+    "page": "https://inventory-profiles-next.github.io/",
+    "issues": "https://discord.gg/23YCxmveUM",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "joEfVgkn",
+    "slug": "carry-on",
+    "name": "Carry On",
+    "summary": "Carry On allows you to pick up Tile Entities and Mobs and carry them around!",
+    "icon": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
+    "downloads": 29878961,
+    "version": "2.13.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Tschipp/CarryOn",
+    "fabric": "carryon",
+    "authors": [
+     "Tschipp",
+     "Purplicious_Cow"
+    ],
+    "about": "Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities using only their empty hands.",
+    "page": "https://tschipp.ch/",
+    "issues": "https://github.com/Tschipp/CarryOn/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "onSQdWhM",
+    "slug": "libipn",
+    "name": "libIPN",
+    "icon": "https://cdn.modrinth.com/data/onSQdWhM/feb2d62d9f150539bfd2a69d373866b1e643545c_96.webp",
+    "version": "fabric-26.4-6.10.0",
+    "license": "AGPL-3.0-or-later",
+    "source": "https://github.com/blackd/libIPN",
+    "fabric": "libipn",
+    "authors": [
+     "Mirinimi"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 1,
+  "room": 59,
+  "size": 22686686,
+  "sha256": "3d8ed12143f17b8289c6b6b4b14cdb9e2da75e79d95701809211115387a1d01d",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5ac47753b57596f568d3/inventory-profiles-next-carry-on.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5ac47753b57596f568d3/inventory-profiles-next-carry-on.2.uncmod"
+  ]
  }
 ]
