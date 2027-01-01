@@ -8537,5 +8537,110 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-eb84ab348a89032c5669/smooth-swapping-bl4cks-sit-better-clouds-carry-on-explosive-enhancement-orbitals.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-eb84ab348a89032c5669/smooth-swapping-bl4cks-sit-better-clouds-carry-on-explosive-enhancement-orbitals.2.uncmod"
   ]
+ },
+ {
+  "id": "d717054b83f2323dc880",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "QuhCT2SB",
+   "m3XFVcWH",
+   "b9Hvcnca",
+   "f3Fh91cl",
+   "vOtUnmZZ",
+   "Dpuz2Ntg",
+   "LWpeIDEg",
+   "only:OSQ8mw2r"
+  ],
+  "at": 1798795593987,
+  "seconds": 1320,
+  "mods": [
+   {
+    "project": "OSQ8mw2r",
+    "slug": "explosive-enhancement",
+    "name": "Explosive Enhancement",
+    "summary": "Makes the explosion animation look cooler.",
+    "icon": "https://cdn.modrinth.com/data/OSQ8mw2r/88f44e9ed022061b1eb865996b2f98fe01937de6.png",
+    "downloads": 7460013,
+    "version": "1.4.2-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Superkat32/Explosive-Enhancement",
+    "fabric": "explosiveenhancement",
+    "authors": [
+     "Superkat32"
+    ],
+    "about": "Enhancing the explosion animation since 2023.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "eb84ab348a89032c5669",
+  "size": 23992229,
+  "sha256": "9fdbcbca9a9cec31ecbc462d55bfbf859e25d79c1a3798061f9235b518c23822",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d717054b83f2323dc880/explosive-enhancement.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d717054b83f2323dc880/explosive-enhancement.2.uncmod"
+  ]
  }
 ]
