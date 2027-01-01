@@ -9475,6 +9475,131 @@
   ]
  },
  {
+  "id": "eeb0bec0c06d8cffeb02",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "cFubOcXN",
+   "GbXkVp87",
+   "RhaN6vQM",
+   "yTUjz0V5",
+   "UMSZqRff",
+   "5C1GGVsL",
+   "5QONc4PT",
+   "only:V1c2WNSt+j14zbnyL"
+  ],
+  "at": 1798797286785,
+  "seconds": 1179,
+  "mods": [
+   {
+    "project": "V1c2WNSt",
+    "slug": "glowing-trims-mod",
+    "name": "Glowing Trims Mod",
+    "summary": "Glowing Trims adds permanent glow to armor trims.",
+    "icon": "https://cdn.modrinth.com/data/V1c2WNSt/3e5157b8a5b7a6e35388faf98f41d588126d978c_96.webp",
+    "downloads": 798384,
+    "version": "fabric-1.1.26.4.x",
+    "license": "MIT",
+    "source": null,
+    "fabric": "glowing_trims",
+    "authors": [
+     "terex-mint"
+    ],
+    "about": "Glowing Trims adds permanent glow or a configurable pulse to armor trims.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12171,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "uTGjf7vA",
+    "slug": "easy-npc-config-ui",
+    "name": "Easy NPC: Config UI",
+    "icon": "https://cdn.modrinth.com/data/uTGjf7vA/f86a6e2d735af107f38d60a6623d74e5b15c9af8_96.webp",
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc_config_ui",
+    "authors": [
+     "Markus Bordihn"
+    ]
+   },
+   {
+    "project": "Epm6R3P2",
+    "slug": "easy-npc-core",
+    "name": "Easy NPC: Core",
+    "icon": "https://cdn.modrinth.com/data/Epm6R3P2/c1216d7e782dd9333e44159504f52778d0fa7efd_96.webp",
+    "version": "7.25.0",
+    "license": "MIT",
+    "source": "https://github.com/MarkusBordihn/BOs-Easy-NPC",
+    "fabric": "easy_npc",
+    "authors": [
+     "Markus Bordihn"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "92c089ff3bdb52d9f455",
+  "size": 24788647,
+  "sha256": "60fbd9f6eb7e8fb69435623bebdb17195d7d27a7498e77d87db837de1908cd06",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-eeb0bec0c06d8cffeb02/glowing-trims-mod-titanium-budgetgamer1503.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-eeb0bec0c06d8cffeb02/glowing-trims-mod-titanium-budgetgamer1503.2.uncmod"
+  ]
+ },
+ {
   "id": "96d7a23f84e0c050a3df",
   "base": "949c34240cb11e44",
   "versions": [
