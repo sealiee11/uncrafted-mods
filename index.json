@@ -9473,5 +9473,46 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-92c089ff3bdb52d9f455/smooth-swapping-patpat-auto-clicker-easy-npc-glowing-trims-mod-titanium-budgetga.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-92c089ff3bdb52d9f455/smooth-swapping-patpat-auto-clicker-easy-npc-glowing-trims-mod-titanium-budgetga.2.uncmod"
   ]
+ },
+ {
+  "id": "96d7a23f84e0c050a3df",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "y4tJp4dJ"
+  ],
+  "at": 1798797455453,
+  "seconds": 906,
+  "mods": [
+   {
+    "project": "xUTHly0N",
+    "slug": "centered-crosshair",
+    "name": "Centered Crosshair",
+    "summary": "Centers the crosshair to be perfectly in the middle of the screen",
+    "icon": "https://cdn.modrinth.com/data/xUTHly0N/e53db5e91989e352d3c95dde6a76a4b36654ce83.png",
+    "downloads": 1952825,
+    "version": "1.7.0",
+    "license": "MIT",
+    "source": "https://github.com/JustAlittleWolf/centered-crosshair",
+    "fabric": "centered-crosshair",
+    "authors": [
+     "JustAlittleWolf"
+    ],
+    "about": "Centers the crosshair to be perfectly in the middle of the screen",
+    "page": "",
+    "issues": "https://github.com/JustAlittleWolf/centered-crosshair/issues/",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 13183192,
+  "sha256": "5a91f4d2fc053fa791b0eaf527f2cf7af1aa283fae28adec7dfc97bf37f5875a",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-96d7a23f84e0c050a3df/centered-crosshair.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/0c7ac2e687ac84bf9f3f0eb6af860daa4803c0fe/centered-crosshair.uncmod"
  }
 ]
