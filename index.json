@@ -16398,5 +16398,83 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0710a3ac0ca8ad89c8ad/glowing-trims-mod-bridging-mod.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0710a3ac0ca8ad89c8ad/glowing-trims-mod-bridging-mod.2.uncmod"
   ]
+ },
+ {
+  "id": "8991c67445c9e3031e97",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "iAxK81AW",
+   "lBm2yaAR",
+   "PBs6hru1"
+  ],
+  "at": 1798817812591,
+  "seconds": 414,
+  "mods": [
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24948193,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "NF7H7XBQ",
+    "slug": "drops-flashlight",
+    "name": "Drop's Flashlight",
+    "summary": "A client-side-only Fabric mod that that adds a flashlight to Minecraft.",
+    "icon": "https://cdn.modrinth.com/data/NF7H7XBQ/42d9fb7f812269e2057b9c1baace73d738087ee9.png",
+    "downloads": 1483,
+    "version": "fabric-26.4-v1.0.3",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/DropOfAWater/drops-flashlight",
+    "fabric": "drops-flashlight",
+    "authors": [
+     "A_drop_of_water"
+    ],
+    "about": "This mod adds a simple client-only flashlight.",
+    "page": "https://modrinth.com/mod/drops-flashlight",
+    "issues": "https://github.com/DropOfAWater/drops-flashlight/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 13502215,
+  "sha256": "972445695bd9487c4aace526a895b55c5a6afe612510b3c7bde03c00c70e5de1",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8991c67445c9e3031e97/freecam-drops-flashlight.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/b8fb3548ff1b0a366187ddc3a313c926dcada4a5/freecam-drops-flashlight.uncmod"
  }
 ]
