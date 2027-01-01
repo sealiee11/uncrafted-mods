@@ -17849,5 +17849,80 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-675ca7fe1496914f7681/veinminer-chat-heads-carry-on-freecam-downloadableducks-merl.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-675ca7fe1496914f7681/veinminer-chat-heads-carry-on-freecam-downloadableducks-merl.2.uncmod"
   ]
+ },
+ {
+  "id": "1b09a173903cb35e5c0e",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8NK9x1R9",
+   "5gm6MHc3",
+   "PBs6hru1",
+   "8CDZT4bq",
+   "vOtUnmZZ",
+   "iAxK81AW",
+   "zUMrDrb4",
+   "only:R7334f4T"
+  ],
+  "at": 1798822293374,
+  "seconds": 753,
+  "mods": [
+   {
+    "project": "R7334f4T",
+    "slug": "downloadableducks-merl",
+    "name": "Merl",
+    "summary": "Adds Merl and her workshop into your game. Complete with gun",
+    "icon": "https://cdn.modrinth.com/data/R7334f4T/123ed6d61a211d26a5ad9e39dec875347719c4aa_96.webp",
+    "downloads": 867,
+    "version": "1.0.0-26.4",
+    "license": "MIT",
+    "source": "https://github.com/downloadableduck/merl",
+    "fabric": "merl",
+    "authors": [
+     "downloadableduck"
+    ],
+    "about": "Adds Merl into your game",
+    "page": "https://fabricmc.net/",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "675ca7fe1496914f7681",
+  "size": 23866993,
+  "sha256": "14e599c8f5efbecdba3eac4ff066c3bfc2e2c0adeb84501faaded64cd0346fb0",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1b09a173903cb35e5c0e/downloadableducks-merl.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1b09a173903cb35e5c0e/downloadableducks-merl.2.uncmod"
+  ]
  }
 ]
