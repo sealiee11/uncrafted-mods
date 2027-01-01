@@ -12635,5 +12635,91 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a5fda5b7bd85944e3e37/veinminer-veinminer-client.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a5fda5b7bd85944e3e37/veinminer-veinminer-client.2.uncmod"
   ]
+ },
+ {
+  "id": "aaf7b3aea5a8cfa4e268",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8NK9x1R9",
+   "5gm6MHc3",
+   "PBs6hru1",
+   "p2BbfNB8",
+   "only:dxa0Bm8m"
+  ],
+  "at": 1798808880761,
+  "seconds": 946,
+  "mods": [
+   {
+    "project": "dxa0Bm8m",
+    "slug": "veinminer-client",
+    "name": "VeinMiner Hotkey",
+    "summary": "Veinminer Addon - Use a hotkey to veinmine with a dynamic crosshair & block highlighting",
+    "icon": "https://cdn.modrinth.com/data/dxa0Bm8m/3cfaaf9dcd74090bf78a03650ee43bf864d21ea5_96.webp",
+    "downloads": 90881058,
+    "version": "2.14.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer_client",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ],
+    "about": "Client addon for Veinminer to add a hotkey and veinmining preview",
+    "page": "https://modrinth.com/mod/veinminer",
+    "issues": "https://dc.mutils.net/",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "OhduvhIc",
+    "slug": "veinminer",
+    "name": "VeinMiner",
+    "icon": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
+    "version": "2.14.1",
+    "license": "AGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "a5fda5b7bd85944e3e37",
+  "size": 22911775,
+  "sha256": "1ca96298b7af9f6114d28b70604dfe4c35ca3d473934afcb1fb9c6a60f257457",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-aaf7b3aea5a8cfa4e268/veinminer-client.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-aaf7b3aea5a8cfa4e268/veinminer-client.2.uncmod"
+  ]
  }
 ]
