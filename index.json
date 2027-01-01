@@ -2007,6 +2007,94 @@
   ]
  },
  {
+  "id": "bcd3c6b42ea8c6fa8eca",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "No8SC7HR",
+   "PBs6hru1",
+   "sOicHL1A",
+   "m3XFVcWH",
+   "PSRv4vFM",
+   "tZpxrqNw",
+   "FFM7lJli",
+   "only:DhSSvaxs"
+  ],
+  "at": 1798771692998,
+  "seconds": 238,
+  "mods": [
+   {
+    "project": "DhSSvaxs",
+    "slug": "beautify-refabricated",
+    "name": "Beautify: Refabricated",
+    "summary": "Adds lots of vanilla-styled ways to spice up your builds.",
+    "icon": "https://cdn.modrinth.com/data/DhSSvaxs/c13d3f6a8ea281ecea904e10daa7d4de7147c22c.png",
+    "version": "3.7.6-fabric+26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/Suel-ki/beautify-stonecutter",
+    "fabric": "beautify",
+    "authors": [
+     "Suel_ki"
+    ],
+    "about": "Adds lots of vanilla-styled ways to spice up your builds.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/beautify-refabricated",
+    "issues": "https://github.com/Suel-ki/beautify-stonecutter/issues",
+    "downloads": 11420427,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "c9988a71329045604cac",
+  "size": 25437666,
+  "sha256": "ca2fc2e01f6c599a984e63a292bda24c679864f85fc1005f07b51d380fa04cc5",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bcd3c6b42ea8c6fa8eca/beautify-refabricated.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bcd3c6b42ea8c6fa8eca/beautify-refabricated.2.uncmod"
+  ]
+ },
+ {
   "id": "b2594ba46daad4639076",
   "base": "949c34240cb11e44",
   "versions": [
