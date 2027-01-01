@@ -17536,5 +17536,64 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-634b26c3762f7d7d00a6/autototemmod-crystal-macro.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/d6be5f15b760abdb9144b64899d37ccdf3575706/autototemmod-crystal-macro.uncmod"
+ },
+ {
+  "id": "4c2d0c97978f9ed6d625",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Mp8k1wXt",
+   "PBs6hru1",
+   "53t1hJIy",
+   "only:Hyjm2AuJ"
+  ],
+  "at": 1798821306113,
+  "seconds": 283,
+  "mods": [
+   {
+    "project": "Hyjm2AuJ",
+    "slug": "autototemmod",
+    "name": "Auto Totem",
+    "summary": "Automatically moves a Totem of Undying from your inventory to your offhand. Toggled on/off via a hotkey (default: O, For 26.2+ = J). Settings menu (key B or via Mod Menu): statistics HUD and totem usage notification HUD. PvP helper. QoL. Fabric",
+    "icon": "https://cdn.modrinth.com/data/Hyjm2AuJ/fdfac48575fcb0e5a4fedf2edd90fdcecae71359_96.webp",
+    "downloads": 55437,
+    "version": "2.1.1",
+    "license": "MIT",
+    "source": "https://github.com/MrLan112/Auto-Totem",
+    "fabric": "autototem",
+    "authors": [
+     "Mr_Lan123"
+    ],
+    "about": "Puts a Totem of Undying into your offhand for you. Optional health threshold, delay, stats HUD and a custom pop sound. Toggle with J, settings on B or in Mod Menu. Supports Minecraft 26.4-26.4.1.",
+    "page": "https://modrinth.com/mod/autototemmod",
+    "issues": "https://github.com/MrLan112/Auto-Totem/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "only": "634b26c3762f7d7d00a6",
+  "size": 13678191,
+  "sha256": "593091d4aa9ba3bb3a6823b4db8dcb3b57c39254bdf9eadf8e17017e7565440d",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4c2d0c97978f9ed6d625/autototemmod.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/f3d584a457522c557ab78dd19c3c85407de06e74/autototemmod.uncmod"
  }
 ]
