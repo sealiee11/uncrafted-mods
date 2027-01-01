@@ -10088,5 +10088,108 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7c9f0703eb9903859fc6/mace.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7c9f0703eb9903859fc6/mace.2.uncmod"
   ]
+ },
+ {
+  "id": "ab5bb86bc6452bb921ad",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "lrcEeONR",
+   "lsOzwrs6",
+   "PBs6hru1",
+   "IcyPWWdE",
+   "EkSNXhIQ"
+  ],
+  "at": 1798799537892,
+  "seconds": 619,
+  "mods": [
+   {
+    "project": "UVtY3ZAC",
+    "slug": "enchantment-descriptions",
+    "name": "Enchantment Descriptions",
+    "summary": "Provides a way to get enchantment descriptions from enchanted books.",
+    "icon": "https://cdn.modrinth.com/data/UVtY3ZAC/1f857baf3d1f78e40343925176c084838c91a891_96.webp",
+    "downloads": 42261923,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/Enchantment-Descriptions",
+    "fabric": "enchdesc",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Adds descriptions of enchantment effects to their descriptions.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions",
+    "issues": "https://github.com/Darkhax-Minecraft/Enchantment-Descriptions/issues",
+    "needs": []
+   },
+   {
+    "project": "6FtRfnLg",
+    "slug": "do-a-barrel-roll",
+    "name": "Do a Barrel Roll",
+    "summary": "Microsoft flight simulator for Minecraft elytras.",
+    "icon": "https://cdn.modrinth.com/data/6FtRfnLg/adc87c81f55b75a07d29349452c1c8da0ad925a4_96.webp",
+    "downloads": 12230929,
+    "version": "3.8.5+26.4.1-fabric",
+    "license": "GPL-3.0-only",
+    "source": "https://codeberg.org/enjarai/do-a-barrel-roll",
+    "fabric": "do_a_barrel_roll",
+    "authors": [
+     "enjarai"
+    ],
+    "about": "Microsoft flight simulator for Minecraft elytras.",
+    "page": "https://enjarai.dev/",
+    "issues": "https://github.com/enjarai/do-a-barrel-roll/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "IwCkru1D",
+    "slug": "cicada",
+    "name": "CICADA",
+    "icon": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png",
+    "version": "0.15.4+26.4.1",
+    "license": "MIT",
+    "source": "https://codeberg.org/enjarai/cicada-lib",
+    "fabric": "cicada",
+    "authors": [
+     "enjarai"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 1,
+  "room": 59,
+  "size": 21692912,
+  "sha256": "068b2decdbd79662f14a81ca4f86c80784aaf9fd0b8f2c52448f8a00ce1be265",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ab5bb86bc6452bb921ad/enchantment-descriptions-do-a-barrel-roll.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ab5bb86bc6452bb921ad/enchantment-descriptions-do-a-barrel-roll.2.uncmod"
+  ]
  }
 ]
