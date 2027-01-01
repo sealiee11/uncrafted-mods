@@ -2502,5 +2502,45 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-62b1311e13484146fed6/glowing-trims-mod-smooth-swapping-patpat-auto-clicker-easy-npc.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-62b1311e13484146fed6/glowing-trims-mod-smooth-swapping-patpat-auto-clicker-easy-npc.2.uncmod"
   ]
+ },
+ {
+  "id": "45a5377147f5ded941ba",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT"
+  ],
+  "at": 1798782363857,
+  "seconds": 306,
+  "mods": [
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12154,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [],
+  "world": false,
+  "leftOut": 0,
+  "size": 13348494,
+  "sha256": "3ebf9b50a3930d3ead2dd8fe8e9b1da403ef76be53827e3d2a5f98a33b56b0b7",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-45a5377147f5ded941ba/titanium-budgetgamer1503.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/42a55761f51c5d5c548ad48c3d6cb17a31a305a0/titanium-budgetgamer1503.uncmod"
  }
 ]
