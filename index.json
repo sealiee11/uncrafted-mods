@@ -18590,5 +18590,92 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-385a82dbe27513a386c3/dupefix.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-385a82dbe27513a386c3/dupefix.2.uncmod"
   ]
+ },
+ {
+  "id": "bca8e2c6af99ed0d243b",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "vGOtEaqY",
+   "h6zutTWd",
+   "bAJuoGlZ",
+   "PBs6hru1"
+  ],
+  "at": 1798825184087,
+  "seconds": 832,
+  "mods": [
+   {
+    "project": "RJ4U0qmn",
+    "slug": "server-side-horror",
+    "name": "Server-Side Horror",
+    "summary": "Fully Configurable Ambient Horror Mod",
+    "icon": "https://cdn.modrinth.com/data/RJ4U0qmn/402548702f5a72e9c026aafce283252f5db62c38_96.webp",
+    "downloads": 338338,
+    "version": "26.4.1-fabric-5.4",
+    "license": "MIT",
+    "source": "https://github.com/Mars-The-Planet/server-side-horror",
+    "fabric": "serversidehorror",
+    "authors": [
+     "Mars"
+    ],
+    "about": "Fully Configurable Ambient Horror Mod",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/server-side-horror",
+    "issues": "https://github.com/Mars-The-Planet/server-side-horror/issues",
+    "needs": []
+   },
+   {
+    "project": "pXWM4MKR",
+    "slug": "lumenfuchs-dummy",
+    "name": "Lumenfuchs' Dummy",
+    "summary": "A horror-esque entity who observes the player a little too close.",
+    "icon": "https://cdn.modrinth.com/data/pXWM4MKR/ea7c67d02f940561c1a7a52baeda0ad21ef47e34_96.webp",
+    "downloads": 28431,
+    "version": "2.0.1+mod",
+    "license": "MIT",
+    "source": "https://github.com/LumenfuchsStudios/Dummy",
+    "fabric": "mr_lumenfuchs_dummy",
+    "authors": [],
+    "about": "A horror-esque entity who observes the player a little too close.",
+    "page": "https://modrinth.com/datapack/lumenfuchs-dummy",
+    "issues": "https://github.com/LumenfuchsStudios/Dummy/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "WQaxNzFg",
+    "slug": "deimos",
+    "name": "Deimos",
+    "icon": "https://cdn.modrinth.com/data/WQaxNzFg/f54a7b23ca8b8a846ac0aa1e6e67b6d410dd7ba5_96.webp",
+    "version": "26.4.1-fabric-3",
+    "license": "MIT",
+    "source": "https://github.com/Mars-The-Planet/Deimos",
+    "fabric": "deimos",
+    "authors": [
+     "Mars"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 21553364,
+  "sha256": "ddc294aac6732604d672d4362e980dea5bcbc14fe39fe5fa34051eac610c4c3d",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bca8e2c6af99ed0d243b/server-side-horror-lumenfuchs-dummy.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bca8e2c6af99ed0d243b/server-side-horror-lumenfuchs-dummy.2.uncmod"
+  ]
  }
 ]
