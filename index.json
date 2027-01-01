@@ -5806,5 +5806,109 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ebc078eb4622a14c6fe9/mouse-tweaks-rei-chat-heads-carry-on-controlling.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ebc078eb4622a14c6fe9/mouse-tweaks-rei-chat-heads-carry-on-controlling.2.uncmod"
   ]
+ },
+ {
+  "id": "957692c3c7549d0c19e4",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "xV4m3YdH",
+   "QlKFQWl8",
+   "FFM7lJli",
+   "8CDZT4bq",
+   "vOtUnmZZ",
+   "JlOaVcRt",
+   "ttRU5elY",
+   "only:xv94TkTM"
+  ],
+  "at": 1798787290657,
+  "seconds": 1134,
+  "mods": [
+   {
+    "project": "xv94TkTM",
+    "slug": "controlling",
+    "name": "Controlling",
+    "summary": "Adds a search bar to the Key-Bindings menu",
+    "icon": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp",
+    "downloads": 45904337,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Controlling",
+    "fabric": "controlling",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Adds the ability to search for keybinds using their name in the KeyBinding menu, this allows players to easily find a key binding in the menu.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/controlling",
+    "issues": "https://github.com/jaredlll08/controlling/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "lhGA9TYQ",
+    "slug": "architectury-api",
+    "name": "Architectury API",
+    "icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+    "version": "23.3.6+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/architectury/architectury",
+    "fabric": "architectury",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "fuuu3xnx",
+    "slug": "searchables",
+    "name": "Searchables",
+    "icon": "https://cdn.modrinth.com/data/fuuu3xnx/206971d54b37b30a2e728b1c194f7f096963d05a_96.webp",
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/searchables",
+    "fabric": "searchables",
+    "authors": [
+     "Jaredlll08"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "ebc078eb4622a14c6fe9",
+  "size": 27623225,
+  "sha256": "d962ade16aad29924b35ff3f1718beb7b6adadca7488c7241de7863bd6d708e9",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-957692c3c7549d0c19e4/controlling.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-957692c3c7549d0c19e4/controlling.2.uncmod"
+  ]
  }
 ]
