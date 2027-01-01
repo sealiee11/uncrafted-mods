@@ -7552,5 +7552,65 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-421fb47a8ad35bc9de40/hotbar-momentum.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-421fb47a8ad35bc9de40/hotbar-momentum.2.uncmod"
   ]
+ },
+ {
+  "id": "3ea39a9c1d89f2c4160a",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "12nx2Vif",
+   "VIUfSXNV",
+   "VtlA3h1m",
+   "PBs6hru1",
+   "bxJB76HB",
+   "only:Wnxd13zP"
+  ],
+  "at": 1798792877383,
+  "seconds": 1336,
+  "mods": [
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46301151,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "fa7bcdf81096b47041c6",
+  "size": 21918347,
+  "sha256": "a174b47a1bbb91710288fb6a6e8376d1d7fc15372713cd14b4d9ad5da3ba0b92",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3ea39a9c1d89f2c4160a/clumps.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3ea39a9c1d89f2c4160a/clumps.2.uncmod"
+  ]
  }
 ]
