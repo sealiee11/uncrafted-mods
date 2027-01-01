@@ -4838,5 +4838,192 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b6bc35ce2aac06c1a3ed/fastchest-update.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/d840713190f731726c1d31714e12f980cc0d8196/fastchest-update.uncmod"
+ },
+ {
+  "id": "f2b1a3c6fac252ca24d4",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "BqT7op64",
+   "PNtplZhQ",
+   "PBs6hru1",
+   "FFM7lJli",
+   "iAxK81AW",
+   "HU7vrY5x",
+   "wlOXHqXZ",
+   "SXxZSxrm",
+   "12nx2Vif"
+  ],
+  "at": 1798785457885,
+  "seconds": 785,
+  "mods": [
+   {
+    "project": "XAsoD2HO",
+    "slug": "polyreflex",
+    "name": "PolyReflex (Reflex / Anti-Lag / Hit-Reg)",
+    "summary": "Faithful NVIDIA Reflex / AMD Anti-Lag 2 implementation on 1.21.11+ Vulkan (with Polydium). By Polyfrost, best with OneClient.",
+    "icon": null,
+    "downloads": 63902,
+    "version": "0.2.4",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/Polyfrost/PolyReflex/",
+    "fabric": "polyreflex",
+    "authors": [],
+    "about": "Driver-level NVIDIA Reflex / AMD Anti-Lag 2 input latency reduction implementation for Minecraft Vulkan (26.2+, or 1.21.11/26.1 with Polydium)",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "dvXkdgAc",
+    "slug": "optimal-aim",
+    "name": "Optimal Aim",
+    "summary": "Optimal aim renders a cube on other entities to aid in aiming and best utilizing your reach. Aimed towards pvp.",
+    "icon": "https://cdn.modrinth.com/data/dvXkdgAc/935b3c3c7c0e019c9e63b2707d080cac1ad493c1_96.webp",
+    "downloads": 390015,
+    "version": "1.1.7",
+    "license": "Apache-2.0",
+    "source": "https://github.com/sootysplash/optimal-aim",
+    "fabric": "optimalaim",
+    "authors": [
+     "Sootysplash"
+    ],
+    "about": "This mod renders a cube at the best place to aim for optimal reach utilization.",
+    "page": "https://github.com/sootysplash",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24939720,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "2bQlogz3",
+    "slug": "olympus-argus",
+    "name": "Argus - Zoom & Freelook",
+    "summary": "Zoom and freelook in one mod: scroll to zoom up to 1000x, pull the camera back in third person, and look around without turning.",
+    "icon": "https://cdn.modrinth.com/data/2bQlogz3/fca92fd633b047a1cf845cf303adccb8c9ea56ef_96.webp",
+    "downloads": 375,
+    "version": "1.0.1",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/OlympusMods/Argus",
+    "fabric": "argus",
+    "authors": [
+     "Akis"
+    ],
+    "about": "Zoom and freelook camera with scroll steps, smooth transitions and a detached orbit view.",
+    "page": "https://github.com/OlympusMods/Argus",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "jBRpexAJ",
+    "slug": "miclient",
+    "name": "MiClient",
+    "summary": "This is a pvp/helpful lunar kind of like mod/client! made to make your experince cool.",
+    "icon": "https://cdn.modrinth.com/data/jBRpexAJ/198c1c599539622aaea6fc516966742bf9d18431_96.webp",
+    "downloads": 1264,
+    "version": "1.4.0+mc26.4",
+    "license": "Apache-2.0",
+    "source": null,
+    "fabric": "miclient",
+    "authors": [
+     "Migood"
+    ],
+    "about": "A PvP helper client: totem helper, freelook, combat HUD and quality-of-life features. Assists with information and convenience only - it never swings, clicks, aims or targets for you.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "f5J5N4a3",
+    "slug": "always-shield",
+    "name": "Always Shield",
+    "summary": "Removes the obnoxious block delay of the shield, so it works the moment you press Right-Click. No more delay and confusion!",
+    "icon": "https://cdn.modrinth.com/data/f5J5N4a3/a8031c3f681cd155cb20ae56b2fddc17b8e95782_96.webp",
+    "downloads": 93760,
+    "version": "1.2.2+mc2x.x-Fabric",
+    "license": "MIT",
+    "source": "https://github.com/Lumynity-Studios/Always-Shield",
+    "fabric": "alwaysshield",
+    "authors": [
+     "JustMili"
+    ],
+    "about": "Removes the obnoxious block delay of the shield, so it works the moment you press Right-Click. No more delay and confusion!",
+    "page": "https://modrinth.com/mod/always-shield",
+    "issues": "https://github.com/JustMili0/Always-Shield/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "S9H9TVdr",
+    "slug": "proteus",
+    "name": "Proteus - UI Library",
+    "icon": "https://cdn.modrinth.com/data/S9H9TVdr/8f9997b47c07d8b6e5455d670debb6a5f054004e_96.webp",
+    "version": "1.2.1+fabric-26.4.1",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/OlympusMods/Proteus",
+    "fabric": "proteus",
+    "authors": [
+     "Akis"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 1,
+  "room": 59,
+  "size": 21518281,
+  "sha256": "1842ca4489f7dd3ba04d6349af37ba7adc6e86d9aacfec34dbe5ee74cf97803c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f2b1a3c6fac252ca24d4/polyreflex-optimal-aim-freecam-olympus-argus-miclient-always-shield.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f2b1a3c6fac252ca24d4/polyreflex-optimal-aim-freecam-olympus-argus-miclient-always-shield.2.uncmod"
+  ]
  }
 ]
