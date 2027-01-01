@@ -10721,5 +10721,101 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7dcbe719bd255f4ed10f/bridging-mod.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7dcbe719bd255f4ed10f/bridging-mod.2.uncmod"
   ]
+ },
+ {
+  "id": "bd4ff57eea33c436989f",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "VtlA3h1m",
+   "bxJB76HB"
+  ],
+  "at": 1798801795758,
+  "seconds": 554,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69485891,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46291458,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "fALzjamp",
+    "slug": "chunky",
+    "name": "Chunky",
+    "summary": "Pre-generates chunks, quickly and efficiently",
+    "icon": "https://cdn.modrinth.com/data/fALzjamp/e1954413665e57b7bae1feef44eda530270c7d47_96.webp",
+    "downloads": 22163597,
+    "version": "1.5.123",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/pop4959/Chunky",
+    "fabric": "chunky",
+    "authors": [
+     "pop4959"
+    ],
+    "about": "Pre-generates chunks, quickly, efficiently, and safely",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator",
+    "issues": "https://github.com/pop4959/Chunky/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 21282278,
+  "sha256": "91b63dfcb78c976562edb64cd4b9b1576ebbd58fc5fa9af9cda7b9e33a299e7e",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bd4ff57eea33c436989f/mouse-tweaks-clumps-chunky.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bd4ff57eea33c436989f/mouse-tweaks-clumps-chunky.2.uncmod"
+  ]
  }
 ]
