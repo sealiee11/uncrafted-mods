@@ -2542,5 +2542,94 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-45a5377147f5ded941ba/titanium-budgetgamer1503.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/42a55761f51c5d5c548ad48c3d6cb17a31a305a0/titanium-budgetgamer1503.uncmod"
+ },
+ {
+  "id": "347993983b181095b051",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "IcyPWWdE",
+   "EkSNXhIQ"
+  ],
+  "at": 1798782651892,
+  "seconds": 595,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 0,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "6FtRfnLg",
+    "slug": "do-a-barrel-roll",
+    "name": "Do a Barrel Roll",
+    "summary": "Microsoft flight simulator for Minecraft elytras.",
+    "icon": "https://cdn.modrinth.com/data/6FtRfnLg/adc87c81f55b75a07d29349452c1c8da0ad925a4_96.webp",
+    "downloads": 0,
+    "version": "3.8.5+26.4.1-fabric",
+    "license": "GPL-3.0-only",
+    "source": "https://codeberg.org/enjarai/do-a-barrel-roll",
+    "fabric": "do_a_barrel_roll",
+    "authors": [
+     "enjarai"
+    ],
+    "about": "Microsoft flight simulator for Minecraft elytras.",
+    "page": "https://enjarai.dev/",
+    "issues": "https://github.com/enjarai/do-a-barrel-roll/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "IwCkru1D",
+    "slug": "cicada",
+    "name": "CICADA",
+    "icon": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png",
+    "version": "0.15.4+26.4.1",
+    "license": "MIT",
+    "source": "https://codeberg.org/enjarai/cicada-lib",
+    "fabric": "cicada",
+    "authors": [
+     "enjarai"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "size": 21572041,
+  "sha256": "a8478d320a0aa02884b2f6a556e19e5c8ed105955f0fe8227cc42bf3c76eb6d6",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-347993983b181095b051/mouse-tweaks-do-a-barrel-roll.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-347993983b181095b051/mouse-tweaks-do-a-barrel-roll.2.uncmod"
+  ]
  }
 ]
