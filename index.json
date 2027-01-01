@@ -2093,5 +2093,45 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ea3e7efdf2dfbbac4d1d/mouse-tweaks-rei-chat-heads-carry-on-chunky-optigui.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ea3e7efdf2dfbbac4d1d/mouse-tweaks-rei-chat-heads-carry-on-chunky-optigui.2.uncmod"
   ]
+ },
+ {
+  "id": "e7ce00b484e70e0bdf6f",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "veLHSoQ4"
+  ],
+  "at": 1798780123059,
+  "seconds": 314,
+  "mods": [
+   {
+    "project": "3WP3HZRG",
+    "slug": "simple-snowy-fix-forge-fabric",
+    "name": "Simple Snowy Fix (Forge / Fabric)",
+    "summary": "Fixes incorrect snow generation on tree leaves MC-119599",
+    "icon": "https://cdn.modrinth.com/data/3WP3HZRG/37f2e5d50d702aba7cb6a9900395b40c9ab4a809_96.webp",
+    "downloads": 3295878,
+    "version": "2.2.3",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/KostromDan/Simple-Snowy-Fix",
+    "fabric": "simple_snowy_fix",
+    "authors": [
+     "KostromDan",
+     "Apollo"
+    ],
+    "about": "Fixes incorrect snow generation on tree leaves MC-119599",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/simple-snowy-fix-forge-fabric",
+    "issues": "https://github.com/KostromDan/Simple-Snowy-Fix/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [],
+  "world": true,
+  "leftOut": 0,
+  "size": 20901152,
+  "sha256": "255176ec5d514667b52355974e47a083dc581278f957bc0acbb08bd3f3e6f73c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e7ce00b484e70e0bdf6f/simple-snowy-fix-forge-fabric.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e7ce00b484e70e0bdf6f/simple-snowy-fix-forge-fabric.2.uncmod"
+  ]
  }
 ]
