@@ -1743,6 +1743,94 @@
   ]
  },
  {
+  "id": "921c497eaa022e05c422",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "No8SC7HR",
+   "PBs6hru1",
+   "sOicHL1A",
+   "m3XFVcWH",
+   "PSRv4vFM",
+   "tZpxrqNw",
+   "FFM7lJli",
+   "only:nrikgvxm"
+  ],
+  "at": 1798771692998,
+  "seconds": 238,
+  "mods": [
+   {
+    "project": "nrikgvxm",
+    "slug": "particle-rain",
+    "name": "Particle Rain",
+    "summary": "Replaces weather with prettier particle effects",
+    "icon": "https://cdn.modrinth.com/data/nrikgvxm/e637304d1bec07c39e833d810aa4bdbb9703bf95_96.webp",
+    "version": "v4.0.5+26.4-fabric",
+    "license": "MIT",
+    "source": "https://github.com/PigCart/particle-rain",
+    "fabric": "particlerain",
+    "authors": [
+     "pigcart"
+    ],
+    "about": "Replaces weather with prettier particle effects",
+    "page": "https://modrinth.com/mod/particle-rain",
+    "issues": "https://github.com/PigCart/particle-rain/issues?q=is%3Aissue",
+    "downloads": 24776200,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "c9988a71329045604cac",
+  "size": 25437694,
+  "sha256": "1eefe2916f3bc3a3c7ca955b85e506f05868deaf0c54792a987ac1c9b3f2378e",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-921c497eaa022e05c422/particle-rain.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-921c497eaa022e05c422/particle-rain.2.uncmod"
+  ]
+ },
+ {
   "id": "b2594ba46daad4639076",
   "base": "949c34240cb11e44",
   "versions": [
@@ -3683,6 +3771,114 @@
   "files": [
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e565ac6ce5b3de525a14/carry-on.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e565ac6ce5b3de525a14/carry-on.2.uncmod"
+  ]
+ },
+ {
+  "id": "d6f36a676af6714e96b8",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "qGE9AZuv",
+   "sNfvmGHX",
+   "h6zutTWd",
+   "hXCYxZBM",
+   "PBs6hru1"
+  ],
+  "at": 1798783680973,
+  "seconds": 658,
+  "mods": [
+   {
+    "project": "9cL6HLUK",
+    "slug": "give-me-that-back",
+    "name": "Give me that back",
+    "summary": "Get your chests/hoppers/... back by putting minecart and boat variants into a crafting grid to get all uncombined items! (ex: 1 minecart AND 1 chest)",
+    "icon": "https://cdn.modrinth.com/data/9cL6HLUK/fd0f026c2afe5da79961ce5aa2f2fd3df5f5a217.png",
+    "downloads": 1844,
+    "version": "1.0.3+mc1.21-26.4",
+    "license": "Apache-2.0",
+    "source": "https://github.com/SozoKa/Give-Me-That-Back",
+    "fabric": "mr_give_methatback",
+    "authors": [
+     "SozoKa"
+    ],
+    "about": "Get your chests/hoppers/... back by putting minecart and boat variants into a crafting grid to get all uncombined items! (ex: 1 minecart AND 1 chest)",
+    "page": "https://modrinth.com/datapack/give-me-that-back",
+    "issues": "https://github.com/SozoKa/Give-Me-That-Back/issues",
+    "needs": []
+   },
+   {
+    "project": "qmHOufqN",
+    "slug": "wishful-recipes",
+    "name": "Wishful Recipes",
+    "summary": "Dynamically generates recipes that should be vanilla",
+    "icon": "https://cdn.modrinth.com/data/qmHOufqN/f5cf8943113e1efe0f18800e1618a2ee4081c2c4_96.webp",
+    "downloads": 11908,
+    "version": "26.4.1-fabric-2.0.1",
+    "license": "MIT",
+    "source": "https://github.com/Mars-The-Planet/wishful-recipes",
+    "fabric": "wishfulrecipes",
+    "authors": [
+     "Mars"
+    ],
+    "about": "Dynamically generates recipes that should have already been in game",
+    "page": "https://modrinth.com/mod/wishful-recipes",
+    "issues": "https://github.com/Mars-The-Planet/wishful-recipes/issues",
+    "needs": []
+   },
+   {
+    "project": "ItRzabx0",
+    "slug": "modulation",
+    "name": "Modulation",
+    "summary": "A growing collection of quality-of-life tweaks, bug fixes, and cross-mod integrations for modpack creators!",
+    "icon": "https://cdn.modrinth.com/data/ItRzabx0/7456cb5babd3ec4006955398df2613ad0bd77e32_96.webp",
+    "downloads": 28498,
+    "version": "5.0.1+26.4.1-fabric",
+    "license": "MIT",
+    "source": "https://github.com/evanbones/Modulation",
+    "fabric": "modulation",
+    "authors": [
+     "Evan"
+    ],
+    "about": "A mod about adding small, modular tweaks!",
+    "page": "https://github.com/evanbones/Modulation",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "WQaxNzFg",
+    "slug": "deimos",
+    "name": "Deimos",
+    "icon": "https://cdn.modrinth.com/data/WQaxNzFg/f54a7b23ca8b8a846ac0aa1e6e67b6d410dd7ba5_96.webp",
+    "version": "26.4.1-fabric-3",
+    "license": "MIT",
+    "source": "https://github.com/Mars-The-Planet/Deimos",
+    "fabric": "deimos",
+    "authors": [
+     "Mars"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 4,
+  "size": 21392286,
+  "sha256": "fd6c684e0c44f11212a2c3ff5850740c32565d1e7dc7b7bb041d30b019fb7f39",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d6f36a676af6714e96b8/give-me-that-back-wishful-recipes-modulation.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d6f36a676af6714e96b8/give-me-that-back-wishful-recipes-modulation.2.uncmod"
   ]
  }
 ]
