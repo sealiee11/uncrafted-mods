@@ -20925,5 +20925,78 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-458751926cc8f90b9481/freecam-easy-freecam.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c3f84cac76e15c51a4f089941f84ae3327ee7f16/freecam-easy-freecam.uncmod"
+ },
+ {
+  "id": "3b6bc288bc00b9491a1d",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "iAxK81AW",
+   "7DcwAwjM",
+   "aoTDfjqM",
+   "PBs6hru1",
+   "only:CHn2cb7p"
+  ],
+  "at": 1798832341963,
+  "seconds": 865,
+  "mods": [
+   {
+    "project": "CHn2cb7p",
+    "slug": "easy-freecam",
+    "name": "Freecam",
+    "summary": "A simple, easy-to-use Freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/CHn2cb7p/ae9fc3b116f448e1bf107f1bc6e6c89728cfa670_96.webp",
+    "downloads": 103595,
+    "version": "3.0.3+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Elpu7/easy-freecam",
+    "fabric": "easy-freecam",
+    "authors": [
+     "Elpu7"
+    ],
+    "about": "A simple, easy-to-use Freecam mod.",
+    "page": "https://modrinth.com/project/easy-freecam",
+    "issues": "https://github.com/Elpu7/easy-freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "NTFkcp6E",
+    "slug": "elib",
+    "name": "Elib",
+    "icon": "https://cdn.modrinth.com/data/NTFkcp6E/3b8e475f414f6747fac6a2553b96348145b2706b.png",
+    "version": "2.0.2+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Elpu7/Elib",
+    "fabric": "elib",
+    "authors": [
+     "Elpu7"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "only": "458751926cc8f90b9481",
+  "size": 14743533,
+  "sha256": "9703336b78bfc2591692b9009120108193bd1c61896a44fa8535c5a60df4c6eb",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3b6bc288bc00b9491a1d/easy-freecam.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/14766cac7219f50d0cd3ddd7d44ea28520bacffd/easy-freecam.uncmod"
  }
 ]
