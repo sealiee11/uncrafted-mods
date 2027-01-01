@@ -4488,5 +4488,77 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4917216d02de5458b523/wishful-recipes.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4917216d02de5458b523/wishful-recipes.2.uncmod"
   ]
+ },
+ {
+  "id": "a3302248c0258ad1ca4d",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "qGE9AZuv",
+   "sNfvmGHX",
+   "h6zutTWd",
+   "hXCYxZBM",
+   "PBs6hru1",
+   "only:ItRzabx0"
+  ],
+  "at": 1798783680973,
+  "seconds": 658,
+  "mods": [
+   {
+    "project": "ItRzabx0",
+    "slug": "modulation",
+    "name": "Modulation",
+    "summary": "A growing collection of quality-of-life tweaks, bug fixes, and cross-mod integrations for modpack creators!",
+    "icon": "https://cdn.modrinth.com/data/ItRzabx0/7456cb5babd3ec4006955398df2613ad0bd77e32_96.webp",
+    "downloads": 28504,
+    "version": "5.0.1+26.4.1-fabric",
+    "license": "MIT",
+    "source": "https://github.com/evanbones/Modulation",
+    "fabric": "modulation",
+    "authors": [
+     "Evan"
+    ],
+    "about": "A mod about adding small, modular tweaks!",
+    "page": "https://github.com/evanbones/Modulation",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "WQaxNzFg",
+    "slug": "deimos",
+    "name": "Deimos",
+    "icon": "https://cdn.modrinth.com/data/WQaxNzFg/f54a7b23ca8b8a846ac0aa1e6e67b6d410dd7ba5_96.webp",
+    "version": "26.4.1-fabric-3",
+    "license": "MIT",
+    "source": "https://github.com/Mars-The-Planet/Deimos",
+    "fabric": "deimos",
+    "authors": [
+     "Mars"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "d6f36a676af6714e96b8",
+  "size": 22009083,
+  "sha256": "9b7e8f0da5ce35db807cc9b0825b642d0485d4ded00ad1bad57d3254b8a3eb79",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a3302248c0258ad1ca4d/modulation.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a3302248c0258ad1ca4d/modulation.2.uncmod"
+  ]
  }
 ]
