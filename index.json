@@ -1966,6 +1966,79 @@
   ]
  },
  {
+  "id": "d8fe22d0019aa762d0b2",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "only:ydZic5r4"
+  ],
+  "at": 1798776519125,
+  "seconds": 210,
+  "mods": [
+   {
+    "project": "ydZic5r4",
+    "slug": "smooth-swapping",
+    "name": "Smooth Swapping",
+    "summary": "Moves items smoothly in inventories",
+    "icon": "https://cdn.modrinth.com/data/ydZic5r4/2d949628d59149ec28c08f50f61d2984dd81ecbb_96.webp",
+    "downloads": 9528854,
+    "version": "2.0.0+fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Schauweg/Smooth-Swapping",
+    "fabric": "smooth_swapping",
+    "authors": [
+     "Schauweg",
+     "Riflusso"
+    ],
+    "about": "Animates item swapping inside Inventories",
+    "page": "",
+    "issues": "https://github.com/Schauweg/Smooth-Swapping/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c49a5f5dcb74510d2ddf3be0711f76198fe319cb/smooth-swapping.uncmod",
+  "only": "1deda6a5cb6e52e75959",
+  "size": 13707592,
+  "sha256": "1c7d075a0f11497baae2576a2c2f3d05900737dfbaad3d0b149b433436338465",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d8fe22d0019aa762d0b2/smooth-swapping.uncmod"
+  ]
+ },
+ {
   "id": "ea3e7efdf2dfbbac4d1d",
   "base": "949c34240cb11e44",
   "versions": [
