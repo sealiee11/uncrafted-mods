@@ -12433,5 +12433,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e8c4b038b21aec26a7a8/veinminer-titanium-budgetgamer1503.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e8c4b038b21aec26a7a8/veinminer-titanium-budgetgamer1503.2.uncmod"
   ]
+ },
+ {
+  "id": "2a1756ccbd9cb0a57b88",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "VTvxPy4m",
+   "PBs6hru1"
+  ],
+  "at": 1798807566171,
+  "seconds": 733,
+  "mods": [
+   {
+    "project": "Oy8qyKTA",
+    "slug": "entity-collision-optimizer",
+    "name": "Entity Collision Optimizer",
+    "summary": "Vanilla-accurate entity collision acceleration for Minecraft Fabric servers.",
+    "icon": "https://cdn.modrinth.com/data/Oy8qyKTA/6ff2aa98a3bb20ebf884cf0827cb060df67d4389_96.webp",
+    "downloads": 347,
+    "version": "1.0.0-mc26.4-alpha.14",
+    "license": "MIT",
+    "source": "https://github.com/water2004/EntityCollisionOptimizer",
+    "fabric": "entity_collision_optimizer",
+    "authors": [
+     "water2004"
+    ],
+    "about": "Accelerates server-side entity collisions while preserving vanilla behavior.",
+    "page": "",
+    "issues": "https://github.com/water2004/EntityCollisionOptimizer/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 21027564,
+  "sha256": "eec39711edb1c3ff513be25901908b3e65bdb7252de53a5a19fa91ac994f5045",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2a1756ccbd9cb0a57b88/entity-collision-optimizer.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2a1756ccbd9cb0a57b88/entity-collision-optimizer.2.uncmod"
+  ]
  }
 ]
