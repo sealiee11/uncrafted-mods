@@ -17023,5 +17023,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5f510cbcca1349710f82/chat-heads-freecam-titanium-budgetgamer1503.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/042857476a9c8590f60f0604bf91cbb2c7bf6403/chat-heads-freecam-titanium-budgetgamer1503.uncmod"
+ },
+ {
+  "id": "5e1ebccf88c823f265cf",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "nYI38Tgo",
+   "PBs6hru1"
+  ],
+  "at": 1798820120830,
+  "seconds": 284,
+  "mods": [
+   {
+    "project": "3MBhOT2G",
+    "slug": "glow-trims",
+    "name": "Glow Trims",
+    "summary": "Fabric mod adding emissive (glowing) armour trims.",
+    "icon": "https://cdn.modrinth.com/data/3MBhOT2G/a56bfc6cb918a43575d6db234b249e0a202ed8dc_96.webp",
+    "downloads": 170406,
+    "version": "1.1",
+    "license": "MIT",
+    "source": "https://github.com/T0RNATO/glow-trims",
+    "fabric": "glow_trims",
+    "authors": [
+     "TorNato"
+    ],
+    "about": "",
+    "page": "",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 20928317,
+  "sha256": "0fb19c5f54b9525a70c1bb934f851413416ec84f7ecb0ee86e8ca09001e1b272",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5e1ebccf88c823f265cf/glow-trims.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5e1ebccf88c823f265cf/glow-trims.2.uncmod"
+  ]
  }
 ]
