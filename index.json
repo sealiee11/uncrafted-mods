@@ -8057,5 +8057,96 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5ab9ae25b323e0912a97/chunky-carpet.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5ab9ae25b323e0912a97/chunky-carpet.2.uncmod"
   ]
+ },
+ {
+  "id": "7541fa9a2ec7a0a59236",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "vOtUnmZZ",
+   "PBs6hru1",
+   "o97WFVEj",
+   "f3Fh91cl"
+  ],
+  "at": 1798794788865,
+  "seconds": 1138,
+  "mods": [
+   {
+    "project": "joEfVgkn",
+    "slug": "carry-on",
+    "name": "Carry On",
+    "summary": "Carry On allows you to pick up Tile Entities and Mobs and carry them around!",
+    "icon": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
+    "downloads": 29878961,
+    "version": "2.13.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Tschipp/CarryOn",
+    "fabric": "carryon",
+    "authors": [
+     "Tschipp",
+     "Purplicious_Cow"
+    ],
+    "about": "Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities using only their empty hands.",
+    "page": "https://tschipp.ch/",
+    "issues": "https://github.com/Tschipp/CarryOn/issues",
+    "needs": []
+   },
+   {
+    "project": "lO3s8hjs",
+    "slug": "bridging-mod",
+    "name": "Bridging Mod",
+    "summary": "Reacharound Placement / Bedrock Bridging for Fabric, Forge & Quilt with a few extra tweaks",
+    "icon": "https://cdn.modrinth.com/data/lO3s8hjs/1796c63ace243a670a9a9e4a40265aaf3773b2c9_96.webp",
+    "downloads": 7420438,
+    "version": "2.7.1+26.4.fabric",
+    "license": "MIT",
+    "source": "https://github.com/squeeglii/BridgingMod",
+    "fabric": "bridgingmod",
+    "authors": [
+     "CG360"
+    ],
+    "about": "Adds bridging assist similar to Bedrock & Quark's building mechanics",
+    "page": "",
+    "issues": "https://github.com/squeeglii/BridgingMod/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 27394812,
+  "sha256": "44b9e9ceb695e9b462c1542d25b2cff5aef65b3b9dc72f9171f032427c5b61b3",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7541fa9a2ec7a0a59236/carry-on-bridging-mod.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7541fa9a2ec7a0a59236/carry-on-bridging-mod.2.uncmod"
+  ]
  }
 ]

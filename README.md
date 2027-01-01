@@ -4,15 +4,17 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
+| [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.7.1+26.4.fabric | MIT | [source](https://github.com/squeeglii/BridgingMod) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.9.12+26.4-fabric | LGPL-3.0-or-later | [source](https://github.com/isXander/YetAnotherConfigLib) |
 | [Chunky](https://modrinth.com/mod/chunky) | 1.5.123 | GPL-3.0-only | [source](https://github.com/pop4959/Chunky) |
 | [VeinMiner Enchantment](https://modrinth.com/mod/veinminer-enchantment) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | 26.4.1-0.0.12-fabric | LGPL-3.0-only | [source](https://github.com/50ap5ud5/BoatItemView) |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | fabric-26.4-2.3.9 | AGPL-3.0-or-later | [source](https://codeberg.org/Inventory-Profiles-Next-Mod/IPN) |
-| [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [libIPN](https://modrinth.com/mod/libipn) | fabric-26.4-6.10.0 | AGPL-3.0-or-later | [source](https://github.com/blackd/libIPN) |
 | [Always Shield](https://modrinth.com/mod/always-shield) | 1.2.2+mc2x.x-Fabric | MIT | [source](https://github.com/Lumynity-Studios/Always-Shield) |
 | [Hotbar Momentum](https://modrinth.com/mod/hotbar-momentum) | 1.0.1 | MIT |  |
