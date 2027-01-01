@@ -15889,5 +15889,96 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1174e8019104925cf47b/automobility-unofficial-port.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1174e8019104925cf47b/automobility-unofficial-port.2.uncmod"
   ]
+ },
+ {
+  "id": "0710a3ac0ca8ad89c8ad",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "o97WFVEj",
+   "PBs6hru1",
+   "f3Fh91cl"
+  ],
+  "at": 1798817075685,
+  "seconds": 546,
+  "mods": [
+   {
+    "project": "V1c2WNSt",
+    "slug": "glowing-trims-mod",
+    "name": "Glowing Trims Mod",
+    "summary": "Glowing Trims adds permanent glow to armor trims.",
+    "icon": "https://cdn.modrinth.com/data/V1c2WNSt/3e5157b8a5b7a6e35388faf98f41d588126d978c_96.webp",
+    "downloads": 798954,
+    "version": "fabric-1.1.26.4.x",
+    "license": "MIT",
+    "source": null,
+    "fabric": "glowing_trims",
+    "authors": [
+     "terex-mint"
+    ],
+    "about": "Glowing Trims adds permanent glow or a configurable pulse to armor trims.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "lO3s8hjs",
+    "slug": "bridging-mod",
+    "name": "Bridging Mod",
+    "summary": "Reacharound Placement / Bedrock Bridging for Fabric, Forge & Quilt with a few extra tweaks",
+    "icon": "https://cdn.modrinth.com/data/lO3s8hjs/1796c63ace243a670a9a9e4a40265aaf3773b2c9_96.webp",
+    "downloads": 7423083,
+    "version": "2.7.1+26.4.fabric",
+    "license": "MIT",
+    "source": "https://github.com/squeeglii/BridgingMod",
+    "fabric": "bridgingmod",
+    "authors": [
+     "CG360"
+    ],
+    "about": "Adds bridging assist similar to Bedrock & Quark's building mechanics",
+    "page": "",
+    "issues": "https://github.com/squeeglii/BridgingMod/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 19146241,
+  "sha256": "8f635c7631a4d7357cb0811769e6ccba72a8bafb1e8990cd62fd301e0785e26e",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0710a3ac0ca8ad89c8ad/glowing-trims-mod-bridging-mod.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0710a3ac0ca8ad89c8ad/glowing-trims-mod-bridging-mod.2.uncmod"
+  ]
  }
 ]
