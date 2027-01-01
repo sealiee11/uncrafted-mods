@@ -9181,5 +9181,94 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c298da7ad71528e0e03c/attributefix.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c298da7ad71528e0e03c/attributefix.2.uncmod"
   ]
+ },
+ {
+  "id": "d73be9c1540482ac7fc9",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "VtlA3h1m",
+   "PBs6hru1",
+   "FIckfIc3",
+   "5QONc4PT",
+   "niRl5TE1",
+   "5gm6MHc3",
+   "wJCR4LOO",
+   "lsOzwrs6",
+   "only:QwxR6Gcd"
+  ],
+  "at": 1798796381450,
+  "seconds": 662,
+  "mods": [
+   {
+    "project": "QwxR6Gcd",
+    "slug": "debugify",
+    "name": "Debugify",
+    "summary": "Fixes Minecraft bugs found on the bug tracker",
+    "icon": "https://cdn.modrinth.com/data/QwxR6Gcd/d16ec025a7f2d9908248bb4d1477e3e624a2f17f_96.webp",
+    "downloads": 42569219,
+    "version": "26.4.1.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/isXander/Debugify/",
+    "fabric": "debugify",
+    "authors": [
+     "isXander"
+    ],
+    "about": "Fixes Minecraft bugs found on the bug tracker\nCredits:\nj-Tai's TieFix - Code used licensed under LGPLv3\n         FlashyReese's Sodium Extra - Code used licensed under LGPLv3\n         Ampflower's 2x2 Surrounded Saplings Fix - Code used licensed under Zlib\n         NoahvdAa's Thorium - Code used licensed under LGPLv3\n         Moulberry's MoulberryTweaks - Code used licensed under MIT",
+    "page": "https://github.com/isXander/Debugify",
+    "issues": "https://github.com/isXander/Debugify/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "7f8349421121de2a82f6",
+  "size": 22415983,
+  "sha256": "d47d6306f0ebaad1f6c1bd1af5e8cbcccb7ad32b55fa81cfd8f600ead8499755",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d73be9c1540482ac7fc9/debugify.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d73be9c1540482ac7fc9/debugify.2.uncmod"
+  ]
  }
 ]
