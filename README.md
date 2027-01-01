@@ -4,15 +4,16 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Centered Crosshair](https://modrinth.com/mod/centered-crosshair) | 1.7.0 | MIT | [source](https://github.com/JustAlittleWolf/centered-crosshair) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [PatPat [Mod & Plugin]](https://modrinth.com/mod/patpat) | 1.3.3+26.4+fabric | LGPL-3.0-only | [source](https://github.com/LopyMine/PatPat) |
 | [Auto Clicker](https://modrinth.com/mod/auto-clicker) | 26.4.0.1 | MIT | [source](https://github.com/AdvancedXRay/Auto-Clicker-Fabric) |
+| [Heart Indicator](https://modrinth.com/mod/heart-indicator) | 26.4.1 | MIT |  |
+| [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Centered Crosshair](https://modrinth.com/mod/centered-crosshair) | 1.7.0 | MIT | [source](https://github.com/JustAlittleWolf/centered-crosshair) |
 | [Easy NPC](https://modrinth.com/mod/easy-npc) | 7.25.0 | MIT | [source](https://github.com/MarkusBordihn/BOs-Easy-NPC) |
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
-| [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Easy NPC: Config UI](https://modrinth.com/mod/easy-npc-config-ui) | 7.25.0 | MIT | [source](https://github.com/MarkusBordihn/BOs-Easy-NPC) |
 | [Easy NPC: Core](https://modrinth.com/mod/easy-npc-core) | 7.25.0 | MIT | [source](https://github.com/MarkusBordihn/BOs-Easy-NPC) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
