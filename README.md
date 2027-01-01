@@ -4,11 +4,14 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
+| [Tick Sync](https://modrinth.com/mod/tick-sync) | 2.2.1 | MIT |  |
+| [FastChest Update](https://modrinth.com/mod/fastchest-update) | 1.12+26.4.1 | MIT |  |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Give me that back](https://modrinth.com/mod/give-me-that-back) | 1.0.3+mc1.21-26.4 | Apache-2.0 | [source](https://github.com/SozoKa/Give-Me-That-Back) |
 | [Wishful Recipes](https://modrinth.com/mod/wishful-recipes) | 26.4.1-fabric-2.0.1 | MIT | [source](https://github.com/Mars-The-Planet/wishful-recipes) |
 | [Modulation](https://modrinth.com/mod/modulation) | 5.0.1+26.4.1-fabric | MIT | [source](https://github.com/evanbones/Modulation) |
 | [Deimos](https://modrinth.com/mod/deimos) | 26.4.1-fabric-3 | MIT | [source](https://github.com/Mars-The-Planet/Deimos) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
