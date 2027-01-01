@@ -15771,5 +15771,63 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-84b88fdf9f2c1f829d5d/ride-dash-airbikes-automobility-unofficial-port.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-84b88fdf9f2c1f829d5d/ride-dash-airbikes-automobility-unofficial-port.2.uncmod"
   ]
+ },
+ {
+  "id": "06161aadc90853a54a55",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "eQlvlGFy",
+   "WAcODyXh",
+   "PBs6hru1",
+   "only:qOrqTVcN"
+  ],
+  "at": 1798816293216,
+  "seconds": 700,
+  "mods": [
+   {
+    "project": "qOrqTVcN",
+    "slug": "ride-dash-airbikes",
+    "name": "Ride & Dash: Airbikes",
+    "summary": "A datapack adding flying vehicles. Ride in style with these customizeable airbikes !",
+    "icon": "https://cdn.modrinth.com/data/qOrqTVcN/5ba7d17fb2c9a705be4e7e780dbebced2a9597c6_96.webp",
+    "downloads": 8290,
+    "version": "0.4.0+mod",
+    "license": "MIT",
+    "source": "https://github.com/Geegaz-Datapacks/RideDash",
+    "fabric": "mr_ride_dashairbikes",
+    "authors": [
+     "Geegaz"
+    ],
+    "about": "A datapack adding flying vehicles. Ride in style with these customizeable airbikes !",
+    "page": "https://modrinth.com/datapack/ride-dash-airbikes",
+    "issues": "https://github.com/Geegaz-Datapacks/RideDash/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "84b88fdf9f2c1f829d5d",
+  "size": 29636335,
+  "sha256": "1484f957ee3f50bd2b34d09c9fded5a50d0ea103b0b3975944e0cb427d52cd38",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-06161aadc90853a54a55/ride-dash-airbikes.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-06161aadc90853a54a55/ride-dash-airbikes.2.uncmod"
+  ]
  }
 ]
