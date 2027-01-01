@@ -22184,5 +22184,136 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3d66124d4fb829c3e9cd/inventory-sorting.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3d66124d4fb829c3e9cd/inventory-sorting.2.uncmod"
   ]
+ },
+ {
+  "id": "47ae5427a6edfc32d5fc",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "XZav2dzm",
+   "l7g01Nk8",
+   "m3XFVcWH",
+   "SaXql1M4",
+   "FFM7lJli",
+   "CjcHKpZX",
+   "2j9AnLrn",
+   "only:JygyCSA4"
+  ],
+  "at": 1798844380386,
+  "seconds": 1341,
+  "mods": [
+   {
+    "project": "JygyCSA4",
+    "slug": "item-scroller",
+    "name": "Item Scroller",
+    "summary": "A client mod that adds many shortcuts to move items easier and craft faster in inventory screens",
+    "icon": "https://cdn.modrinth.com/data/JygyCSA4/07db2203f74b2adc775822c2edf577b343df04f8_96.webp",
+    "downloads": 3333176,
+    "version": "0.34.3",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/maruohon/itemscroller/",
+    "fabric": "itemscroller",
+    "authors": [
+     "masa"
+    ],
+    "about": "Move items in inventory GUIs by scrolling the mouse wheel or dragging over slots",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/item-scroller",
+    "issues": "https://github.com/maruohon/itemscroller/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "QAGBst4M",
+    "slug": "puzzles-lib",
+    "name": "Puzzles Lib",
+    "icon": "https://cdn.modrinth.com/data/QAGBst4M/c78216c61f65b6ce82593e4e92e9c358402bb524_96.webp",
+    "version": "26.4.6",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/puzzleslib",
+    "fabric": "puzzleslib",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "GcWjdA9I",
+    "slug": "malilib",
+    "name": "MaLiLib",
+    "icon": "https://cdn.modrinth.com/data/GcWjdA9I/a530ae55df5e0c405f5cf1b3e4fd6163a398bdc3.png",
+    "version": "0.31.2",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/maruohon/malilib/",
+    "fabric": "malilib",
+    "authors": [
+     "masa"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "9c56cf176e8ba7a6b615",
+  "size": 25246959,
+  "sha256": "8b81f993be7fb1e020dd561e881f657e0b8b8ae0710f4a13933eacfef1937518",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-47ae5427a6edfc32d5fc/item-scroller.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-47ae5427a6edfc32d5fc/item-scroller.2.uncmod"
+  ]
  }
 ]
