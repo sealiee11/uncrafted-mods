@@ -4,10 +4,11 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Minecraft but Crouching dupes items](https://modrinth.com/mod/minecraft-but-crouching-dupes-items) | 1.3 | MIT |  |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Chunky](https://modrinth.com/mod/chunky) | 1.5.123 | GPL-3.0-only | [source](https://github.com/pop4959/Chunky) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
 | [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
 | [Stun Slam Bot](https://modrinth.com/mod/stunslambot) | 3.2+mod | MIT |  |

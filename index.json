@@ -11019,5 +11019,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bd4ff57eea33c436989f/mouse-tweaks-clumps-chunky.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bd4ff57eea33c436989f/mouse-tweaks-clumps-chunky.2.uncmod"
   ]
+ },
+ {
+  "id": "bbbba47815465da012a7",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "qXqenkRA",
+   "PBs6hru1"
+  ],
+  "at": 1798802796287,
+  "seconds": 608,
+  "mods": [
+   {
+    "project": "CaWYqNlf",
+    "slug": "minecraft-but-crouching-dupes-items",
+    "name": "Minecraft but Crouching dupes items",
+    "summary": "Crouching dupe items in your main hand",
+    "icon": "https://cdn.modrinth.com/data/CaWYqNlf/3a9c1299fe866c43a7a354cfdc908bae74273902_96.webp",
+    "downloads": 2414,
+    "version": "1.3",
+    "license": "MIT",
+    "source": null,
+    "fabric": "crdupe",
+    "authors": [
+     "SaodM"
+    ],
+    "about": "Crouch to dupe items in your main hand",
+    "page": "",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 21004289,
+  "sha256": "34becd17ac454458ba7223cf5c39bfa0a26addaf354da2bb1088b64777c5bc74",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bbbba47815465da012a7/minecraft-but-crouching-dupes-items.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bbbba47815465da012a7/minecraft-but-crouching-dupes-items.2.uncmod"
+  ]
  }
 ]
