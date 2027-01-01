@@ -19942,5 +19942,103 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-be150071158dffd7810b/titanium-budgetgamer1503-clientsort-auto-clicker-travelersbackpack-fallingtree-p.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-be150071158dffd7810b/titanium-budgetgamer1503-clientsort-auto-clicker-travelersbackpack-fallingtree-p.2.uncmod"
   ]
+ },
+ {
+  "id": "f58ce1ac60e0854b6486",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "9NmDcxay",
+   "GbXkVp87",
+   "PBs6hru1",
+   "3vL3AIxh"
+  ],
+  "at": 1798827785982,
+  "seconds": 742,
+  "mods": [
+   {
+    "project": "1vPuYC4Y",
+    "slug": "auto-aim",
+    "name": "Auto Aim",
+    "summary": "A small adjustment of the arrow to the target.",
+    "icon": "https://cdn.modrinth.com/data/1vPuYC4Y/1145e02e67116536a5116aef45eb5d7d076b8740_96.webp",
+    "downloads": 188380,
+    "version": "1.4.3",
+    "license": "MIT",
+    "source": null,
+    "fabric": "auto_aim",
+    "authors": [
+     "BizCub"
+    ],
+    "about": "A small adjustment of the arrow to the target\n\nHow to use\n\nBy default, all arrows will target entities. To prevent arrows from being aimed at you, you need to use this command.\n\n/function auto_aiming:cheat\n\nIn order to return you need to use this command.\n\n/function auto_aiming:no_cheat",
+    "page": "https://modrinth.com/project/1vPuYC4Y",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "r8axuw4u",
+    "slug": "auto-clicker",
+    "name": "Auto Clicker",
+    "summary": "Relatively complete auto clicker for Minecraft that avoid abusing game mechanics and prefers vanilla like interactions",
+    "icon": "https://cdn.modrinth.com/data/r8axuw4u/879070220f9fa6696b919766875d93c785651a3b_96.webp",
+    "downloads": 1855701,
+    "version": "26.4.0.1",
+    "license": "MIT",
+    "source": "https://github.com/AdvancedXRay/Auto-Clicker-Fabric",
+    "fabric": "autoclicker",
+    "authors": [
+     "ErrorMikey",
+     "Advanced XRay team"
+    ],
+    "about": "Automatically left and right clicks for you, how kind!",
+    "page": "https://mikey.pro/",
+    "issues": "https://github.com/advancedxray/auto-clicker/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "summary": "Take full control over your vanilla game",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "downloads": 12554566,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ],
+    "about": "Carpet made out of fabric",
+    "page": "https://github.com/gnembon/fabric-carpet",
+    "issues": "https://github.com/gnembon/fabric-carpet/issues",
+    "needs": [],
+    "fixed": true
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 4,
+  "room": 59,
+  "size": 22679766,
+  "sha256": "d21b0be90fd52ca6c30276caa1246e97d2be4214cecf59cbafd520259a1a10dd",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f58ce1ac60e0854b6486/auto-aim-auto-clicker-carpet.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f58ce1ac60e0854b6486/auto-aim-auto-clicker-carpet.2.uncmod"
+  ]
  }
 ]
