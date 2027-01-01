@@ -9648,5 +9648,80 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bf705f6b2c3c5821be14/smooth-swapping-patpat-auto-clicker-heart-indicator.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bf705f6b2c3c5821be14/smooth-swapping-patpat-auto-clicker-heart-indicator.2.uncmod"
   ]
+ },
+ {
+  "id": "6212eb7cad41d03caebb",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "cFubOcXN",
+   "GbXkVp87",
+   "R87eCb5M",
+   "only:YD3LM4aF"
+  ],
+  "at": 1798797984285,
+  "seconds": 952,
+  "mods": [
+   {
+    "project": "YD3LM4aF",
+    "slug": "heart-indicator",
+    "name": "Heart Indicator",
+    "summary": "Lightweight mod that shows player health as hearts above their head",
+    "icon": "https://cdn.modrinth.com/data/YD3LM4aF/153e90924812b203fd39e7d1ef2ebd1aac9d2f18_96.webp",
+    "downloads": 493933,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "heartindicator",
+    "authors": [
+     "spunkyinsaan"
+    ],
+    "about": "Displays heart indicators above players showing their health status",
+    "page": "https://modrinth.com/user/spunkyinsaan",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "bf705f6b2c3c5821be14",
+  "size": 22720203,
+  "sha256": "5b5ec28ad93063b00f07d3acb1589077e99e69594e302465c7335c5e407b4b60",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6212eb7cad41d03caebb/heart-indicator.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6212eb7cad41d03caebb/heart-indicator.2.uncmod"
+  ]
  }
 ]
