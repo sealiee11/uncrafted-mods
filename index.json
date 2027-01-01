@@ -10215,6 +10215,116 @@
   ]
  },
  {
+  "id": "c42760bd2971fd946439",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "IcyPWWdE",
+   "EkSNXhIQ",
+   "PBs6hru1",
+   "HDCR98K6",
+   "fhHZjRph",
+   "TlU2wfsm",
+   "iAxK81AW",
+   "only:XeEZ3fK2+b9olMQ2D"
+  ],
+  "at": 1798798759866,
+  "seconds": 1304,
+  "mods": [
+   {
+    "project": "b9olMQ2D",
+    "slug": "hitrange",
+    "name": "HitRange",
+    "summary": "shows player's hit range with a circle",
+    "icon": "https://cdn.modrinth.com/data/b9olMQ2D/35b8d8e12957942a99595af49b18f03d98842fd4_96.webp",
+    "downloads": 552995,
+    "version": "1.10.0+mc26.4-fabric",
+    "license": "MIT",
+    "source": "https://github.com/uku3lig/hitrange",
+    "fabric": "hitrange",
+    "authors": [
+     "uku"
+    ],
+    "about": "show a circle around players' feet",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24940459,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "IwCkru1D",
+    "slug": "cicada",
+    "name": "CICADA",
+    "icon": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png",
+    "version": "0.15.4+26.4.1",
+    "license": "MIT",
+    "source": "https://codeberg.org/enjarai/cicada-lib",
+    "fabric": "cicada",
+    "authors": [
+     "enjarai"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Y8uFrUil",
+    "slug": "ukulib",
+    "name": "ukulib",
+    "icon": "https://cdn.modrinth.com/data/Y8uFrUil/3306adc6d3ba21b11bb14f06f00c21cd5f47e506.webp",
+    "version": "2.3.0+26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/ukulib",
+    "fabric": "ukulib",
+    "authors": [
+     "uku"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "7c8e60862d0e0d496e6f",
+  "size": 22566429,
+  "sha256": "828b4bb7addbc2e3d62e37e2d9c4b7c0d8c72f71fc436ef244c98f6b083ffd12",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c42760bd2971fd946439/hitrange-freecam.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c42760bd2971fd946439/hitrange-freecam.2.uncmod"
+  ]
+ },
+ {
   "id": "ab5bb86bc6452bb921ad",
   "base": "949c34240cb11e44",
   "versions": [
