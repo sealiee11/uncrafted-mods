@@ -4,13 +4,14 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
 | [Particle Rain](https://modrinth.com/mod/particle-rain) | v4.0.5+26.4-fabric | MIT | [source](https://github.com/PigCart/particle-rain) |
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |
 | [FallingTree](https://modrinth.com/mod/fallingtree) | 26.4.1-26.4.1.2 | LGPL-3.0-only | [source](https://github.com/RakambdaOrg/FallingTree) |
 | [Beautify: Refabricated](https://modrinth.com/mod/beautify-refabricated) | 3.7.6-fabric+26.4.1 | MIT | [source](https://github.com/Suel-ki/beautify-stonecutter) |
 | [Roughly Enough Items (REI)](https://modrinth.com/mod/rei) | 26.4.827+fabric | MIT | [source](https://github.com/shedaniel/RoughlyEnoughItems) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Architectury API](https://modrinth.com/mod/architectury-api) | 23.3.6+fabric | LGPL-3.0-only | [source](https://github.com/architectury/architectury) |

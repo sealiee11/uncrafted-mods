@@ -6109,5 +6109,61 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4ce8916438c69df0a4b5/glowing-trims-mod-particle-rain-travelersbackpack-fallingtree-beautify-refabrica.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4ce8916438c69df0a4b5/glowing-trims-mod-particle-rain-travelersbackpack-fallingtree-beautify-refabrica.2.uncmod"
   ]
+ },
+ {
+  "id": "f908a1d81441b1a2c3bc",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "YeeViF2l",
+   "PBs6hru1"
+  ],
+  "at": 1798789506548,
+  "seconds": 960,
+  "mods": [
+   {
+    "project": "iXNsQ6XC",
+    "slug": "pvptweak",
+    "name": "PVP Tweaks",
+    "summary": "Low fire, item sizes, shield position, crosshair, crystal and totem pop size, particles, fullbright, zoom. Control and replace any game sound. HUDs for CPS, durability, inventory and fight stats. Profiles, addons and more in one menu.",
+    "icon": "https://cdn.modrinth.com/data/iXNsQ6XC/1f8ddd875edf1f402e05378871cf7fd1b0d0d4dd_96.webp",
+    "downloads": 64278,
+    "version": "2.0.0-mc26.4",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/viper-trick/pvp-tweaks",
+    "fabric": "pvptweaks",
+    "authors": [
+     "viper-trick"
+    ],
+    "about": "Low fire, item sizes, shield position, crosshair, crystal and totem pop size, particles, fullbright, zoom. Control and replace any game sound. HUDs for keystrokes, CPS, durability, inventory and fight stats. Profiles, addons and more in one menu.",
+    "page": "https://github.com/viper-trick/pvp-tweaks",
+    "issues": "https://github.com/viper-trick/pvp-tweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 13480971,
+  "sha256": "c4f7870f9b513125a445ada6ce469ed87835b9ea102f6c2614c1429a8e297379",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f908a1d81441b1a2c3bc/pvptweak.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/0d56d327f4db15258cd8bc36d19eb76abffd894a/pvptweak.uncmod"
  }
 ]
