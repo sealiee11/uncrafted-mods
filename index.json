@@ -13035,5 +13035,97 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-aaf7b3aea5a8cfa4e268/veinminer-client.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-aaf7b3aea5a8cfa4e268/veinminer-client.2.uncmod"
   ]
+ },
+ {
+  "id": "6d171ead2234b8744ed8",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "2KxJrTdE",
+   "PBs6hru1",
+   "sNncWsDz",
+   "5QONc4PT"
+  ],
+  "at": 1798809515865,
+  "seconds": 1163,
+  "mods": [
+   {
+    "project": "KjL0jE2w",
+    "slug": "enhancedvisuals",
+    "name": "EnhancedVisuals",
+    "summary": "Feel the pain!",
+    "icon": "https://cdn.modrinth.com/data/KjL0jE2w/94613d78601f0b6b0c6e95f8eddd7d58738ac449_96.webp",
+    "downloads": 21060728,
+    "version": "1.8.37",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/CreativeMD/EnhancedVisuals",
+    "fabric": "enhancedvisuals",
+    "authors": [
+     "CreativeMD",
+     "AriaFreeze"
+    ],
+    "about": "Experience realism and extra video effects for your in-game experience.",
+    "page": "https://modrinth.com/mod/enhancedvisuals",
+    "issues": "https://github.com/CreativeMD/EnhancedVisuals/issues",
+    "needs": []
+   },
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12212,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "OsZiaDHq",
+    "slug": "creativecore",
+    "name": "CreativeCore",
+    "icon": "https://cdn.modrinth.com/data/OsZiaDHq/4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp",
+    "version": "2.14.28",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/CreativeMD/CreativeCore",
+    "fabric": "creativecore",
+    "authors": [
+     "CreativeMD",
+     "AriaFreeze"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 26496340,
+  "sha256": "a4cc50d1e4e1821ee3bc6f8db09f4e1da93b0a2552f83fd3f1499608bc79655b",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6d171ead2234b8744ed8/enhancedvisuals-titanium-budgetgamer1503.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6d171ead2234b8744ed8/enhancedvisuals-titanium-budgetgamer1503.2.uncmod"
+  ]
  }
 ]
