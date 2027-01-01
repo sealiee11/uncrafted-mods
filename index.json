@@ -5208,5 +5208,276 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-596f54f58a95db5dfaef/optimal-aim.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-596f54f58a95db5dfaef/optimal-aim.2.uncmod"
   ]
+ },
+ {
+  "id": "ea0ac027892a4c91eb51",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "BqT7op64",
+   "PNtplZhQ",
+   "PBs6hru1",
+   "FFM7lJli",
+   "iAxK81AW",
+   "HU7vrY5x",
+   "wlOXHqXZ",
+   "SXxZSxrm",
+   "12nx2Vif",
+   "only:2bQlogz3"
+  ],
+  "at": 1798785457885,
+  "seconds": 785,
+  "mods": [
+   {
+    "project": "2bQlogz3",
+    "slug": "olympus-argus",
+    "name": "Argus - Zoom & Freelook",
+    "summary": "Zoom and freelook in one mod: scroll to zoom up to 1000x, pull the camera back in third person, and look around without turning.",
+    "icon": "https://cdn.modrinth.com/data/2bQlogz3/fca92fd633b047a1cf845cf303adccb8c9ea56ef_96.webp",
+    "downloads": 386,
+    "version": "1.0.1",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/OlympusMods/Argus",
+    "fabric": "argus",
+    "authors": [
+     "Akis"
+    ],
+    "about": "Zoom and freelook camera with scroll steps, smooth transitions and a detached orbit view.",
+    "page": "https://github.com/OlympusMods/Argus",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "S9H9TVdr",
+    "slug": "proteus",
+    "name": "Proteus - UI Library",
+    "icon": "https://cdn.modrinth.com/data/S9H9TVdr/8f9997b47c07d8b6e5455d670debb6a5f054004e_96.webp",
+    "version": "1.2.1+fabric-26.4.1",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/OlympusMods/Proteus",
+    "fabric": "proteus",
+    "authors": [
+     "Akis"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "f2b1a3c6fac252ca24d4",
+  "size": 22135129,
+  "sha256": "0bfe1ed2381c87909cf218680a41248af35c4df4da086d5a69786547cb5997af",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ea0ac027892a4c91eb51/olympus-argus.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ea0ac027892a4c91eb51/olympus-argus.2.uncmod"
+  ]
+ },
+ {
+  "id": "a086277384d6f6b2c606",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "BqT7op64",
+   "PNtplZhQ",
+   "PBs6hru1",
+   "FFM7lJli",
+   "iAxK81AW",
+   "HU7vrY5x",
+   "wlOXHqXZ",
+   "SXxZSxrm",
+   "12nx2Vif",
+   "only:jBRpexAJ"
+  ],
+  "at": 1798785457885,
+  "seconds": 785,
+  "mods": [
+   {
+    "project": "jBRpexAJ",
+    "slug": "miclient",
+    "name": "MiClient",
+    "summary": "This is a pvp/helpful lunar kind of like mod/client! made to make your experince cool.",
+    "icon": "https://cdn.modrinth.com/data/jBRpexAJ/198c1c599539622aaea6fc516966742bf9d18431_96.webp",
+    "downloads": 1270,
+    "version": "1.4.0+mc26.4",
+    "license": "Apache-2.0",
+    "source": null,
+    "fabric": "miclient",
+    "authors": [
+     "Migood"
+    ],
+    "about": "A PvP helper client: totem helper, freelook, combat HUD and quality-of-life features. Assists with information and convenience only - it never swings, clicks, aims or targets for you.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "S9H9TVdr",
+    "slug": "proteus",
+    "name": "Proteus - UI Library",
+    "icon": "https://cdn.modrinth.com/data/S9H9TVdr/8f9997b47c07d8b6e5455d670debb6a5f054004e_96.webp",
+    "version": "1.2.1+fabric-26.4.1",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/OlympusMods/Proteus",
+    "fabric": "proteus",
+    "authors": [
+     "Akis"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "f2b1a3c6fac252ca24d4",
+  "size": 22135103,
+  "sha256": "47ba3e92164d727e31676f69d30236941de1b1b9b1227d28a65cfebc49a6762e",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a086277384d6f6b2c606/miclient.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a086277384d6f6b2c606/miclient.2.uncmod"
+  ]
+ },
+ {
+  "id": "294f055b8b3502596dfb",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "BqT7op64",
+   "PNtplZhQ",
+   "PBs6hru1",
+   "FFM7lJli",
+   "iAxK81AW",
+   "HU7vrY5x",
+   "wlOXHqXZ",
+   "SXxZSxrm",
+   "12nx2Vif",
+   "only:XAsoD2HO"
+  ],
+  "at": 1798785457885,
+  "seconds": 785,
+  "mods": [
+   {
+    "project": "XAsoD2HO",
+    "slug": "polyreflex",
+    "name": "PolyReflex (Reflex / Anti-Lag / Hit-Reg)",
+    "summary": "Faithful NVIDIA Reflex / AMD Anti-Lag 2 implementation on 1.21.11+ Vulkan (with Polydium). By Polyfrost, best with OneClient.",
+    "icon": null,
+    "downloads": 64055,
+    "version": "0.2.4",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/Polyfrost/PolyReflex/",
+    "fabric": "polyreflex",
+    "authors": [],
+    "about": "Driver-level NVIDIA Reflex / AMD Anti-Lag 2 input latency reduction implementation for Minecraft Vulkan (26.2+, or 1.21.11/26.1 with Polydium)",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "S9H9TVdr",
+    "slug": "proteus",
+    "name": "Proteus - UI Library",
+    "icon": "https://cdn.modrinth.com/data/S9H9TVdr/8f9997b47c07d8b6e5455d670debb6a5f054004e_96.webp",
+    "version": "1.2.1+fabric-26.4.1",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/OlympusMods/Proteus",
+    "fabric": "proteus",
+    "authors": [
+     "Akis"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "f2b1a3c6fac252ca24d4",
+  "size": 22135076,
+  "sha256": "392b8b4650e4a0a51eef33e71098b451aac3e2c92ceef8706913fd25263a2907",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-294f055b8b3502596dfb/polyreflex.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-294f055b8b3502596dfb/polyreflex.2.uncmod"
+  ]
  }
 ]
