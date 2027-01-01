@@ -2418,6 +2418,64 @@
   ]
  },
  {
+  "id": "087b9cc9c4eaf4cfb74c",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "3vL3AIxh",
+   "only:TQTTVgYE"
+  ],
+  "at": 1798774999739,
+  "seconds": 335,
+  "mods": [
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "summary": "Take full control over your vanilla game",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "downloads": 12542700,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ],
+    "about": "Carpet made out of fabric",
+    "page": "https://github.com/gnembon/fabric-carpet",
+    "issues": "https://github.com/gnembon/fabric-carpet/issues",
+    "fixed": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "d422d674be8f34574dde",
+  "size": 23182943,
+  "sha256": "c5e75027107962b7f51fcf9fc6edac254ebaf12c972f509250e56a1a366d2447",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-087b9cc9c4eaf4cfb74c/carpet.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-087b9cc9c4eaf4cfb74c/carpet.2.uncmod"
+  ]
+ },
+ {
   "id": "1deda6a5cb6e52e75959",
   "base": "949c34240cb11e44",
   "versions": [
@@ -3874,6 +3932,77 @@
   "files": [
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-54519dba910f74aae1f2/mouse-tweaks.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-54519dba910f74aae1f2/mouse-tweaks.2.uncmod"
+  ]
+ },
+ {
+  "id": "c5f7da8abc886b4b2ed1",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "IcyPWWdE",
+   "EkSNXhIQ",
+   "only:6FtRfnLg"
+  ],
+  "at": 1798782651892,
+  "seconds": 595,
+  "mods": [
+   {
+    "project": "6FtRfnLg",
+    "slug": "do-a-barrel-roll",
+    "name": "Do a Barrel Roll",
+    "summary": "Microsoft flight simulator for Minecraft elytras.",
+    "icon": "https://cdn.modrinth.com/data/6FtRfnLg/adc87c81f55b75a07d29349452c1c8da0ad925a4_96.webp",
+    "downloads": 12229358,
+    "version": "3.8.5+26.4.1-fabric",
+    "license": "GPL-3.0-only",
+    "source": "https://codeberg.org/enjarai/do-a-barrel-roll",
+    "fabric": "do_a_barrel_roll",
+    "authors": [
+     "enjarai"
+    ],
+    "about": "Microsoft flight simulator for Minecraft elytras.",
+    "page": "https://enjarai.dev/",
+    "issues": "https://github.com/enjarai/do-a-barrel-roll/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "IwCkru1D",
+    "slug": "cicada",
+    "name": "CICADA",
+    "icon": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png",
+    "version": "0.15.4+26.4.1",
+    "license": "MIT",
+    "source": "https://codeberg.org/enjarai/cicada-lib",
+    "fabric": "cicada",
+    "authors": [
+     "enjarai"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "347993983b181095b051",
+  "size": 22179803,
+  "sha256": "edc5922d2ddd343c9bc0851d7de6c4ce10cedff4a4dd375480e81021b8462245",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c5f7da8abc886b4b2ed1/do-a-barrel-roll.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c5f7da8abc886b4b2ed1/do-a-barrel-roll.2.uncmod"
   ]
  },
  {
