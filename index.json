@@ -9092,5 +9092,94 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7f8349421121de2a82f6/clumps-debugify-titanium-budgetgamer1503-optigui-attributefix.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7f8349421121de2a82f6/clumps-debugify-titanium-budgetgamer1503-optigui-attributefix.2.uncmod"
   ]
+ },
+ {
+  "id": "c298da7ad71528e0e03c",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "VtlA3h1m",
+   "PBs6hru1",
+   "FIckfIc3",
+   "5QONc4PT",
+   "niRl5TE1",
+   "5gm6MHc3",
+   "wJCR4LOO",
+   "lsOzwrs6",
+   "only:lOOpEntO"
+  ],
+  "at": 1798796381450,
+  "seconds": 662,
+  "mods": [
+   {
+    "project": "lOOpEntO",
+    "slug": "attributefix",
+    "name": "AttributeFix",
+    "summary": "Removes arbitrary limits on Minecraft's attribute system. Fixes MANY mods!",
+    "icon": "https://cdn.modrinth.com/data/lOOpEntO/68a2de475417c87817e11f49beaa903e4774ca20_96.webp",
+    "downloads": 24550370,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/AttributeFix",
+    "fabric": "attributefix",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Extends the maximum attribute ranges to allow for higher values.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/attributefix",
+    "issues": "https://github.com/Darkhax-Minecraft/AttributeFix/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "7f8349421121de2a82f6",
+  "size": 22415740,
+  "sha256": "1d40ccc09a94abf6e4a9720af7f2031118e4b11970d491e1df7badafa498e530",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c298da7ad71528e0e03c/attributefix.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c298da7ad71528e0e03c/attributefix.2.uncmod"
+  ]
  }
 ]
