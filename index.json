@@ -17654,5 +17654,46 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-4bf45a7ef64c061c77fc/crystal-macro.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/9c133b8b4973d0288acc50938a3e77d4cbd1b232/crystal-macro.uncmod"
+ },
+ {
+  "id": "23ead5bb7d671075cbd9",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Anuy7iXg"
+  ],
+  "at": 1798821308119,
+  "seconds": 393,
+  "mods": [
+   {
+    "project": "QEakbPvF",
+    "slug": "tenbees-cart-optimizer",
+    "name": "Tenbees Cart optimizer",
+    "summary": "A lightweight client-side Fabric mod that improves TNT minecart responsiveness, reduces visual ghosting, and offers configurable interaction delays.",
+    "icon": "https://cdn.modrinth.com/data/QEakbPvF/4772170187ef7c46cd83480e4f9adb50e43b6c03_96.webp",
+    "downloads": 1693,
+    "version": "1.1.0+mc26.4",
+    "license": "MIT",
+    "source": null,
+    "fabric": "tenbeescartoptimizer",
+    "authors": [
+     "Tenbees"
+    ],
+    "about": "Faster rail-to-TNT-cart and bow transitions, hotbar prediction and optional spawn timing.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 13157816,
+  "sha256": "63f2fce88d38df10a59610290aebfa4f608c53164bba7e6a1741e140d60a35b3",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-23ead5bb7d671075cbd9/tenbees-cart-optimizer.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/a49e3bdbbdd12566a9f2e4e8c6dafd6590de00fb/tenbees-cart-optimizer.uncmod"
  }
 ]
