@@ -1831,6 +1831,94 @@
   ]
  },
  {
+  "id": "dd673963b4c6761657ad",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "No8SC7HR",
+   "PBs6hru1",
+   "sOicHL1A",
+   "m3XFVcWH",
+   "PSRv4vFM",
+   "tZpxrqNw",
+   "FFM7lJli",
+   "only:rlloIFEV"
+  ],
+  "at": 1798771692998,
+  "seconds": 238,
+  "mods": [
+   {
+    "project": "rlloIFEV",
+    "slug": "travelersbackpack",
+    "name": "Traveler's Backpack",
+    "summary": "Unique and upgradeable backpacks with customisation, Curios API/Trinkets integration and more!",
+    "icon": "https://cdn.modrinth.com/data/rlloIFEV/271b2133a315ee3d864ea5a429472f0e71591fe3_96.webp",
+    "version": "26.4.1-11.5.3",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Tiviacz1337/Travelers-Backpack",
+    "fabric": "travelersbackpack",
+    "authors": [
+     "Tiviacz1337"
+    ],
+    "about": "Unique and upgradeable backpacks with customization, Trinkets/Accessories integration and more!",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric",
+    "issues": "https://github.com/Tiviacz1337/Travelers-Backpack/issues",
+    "downloads": 23073773,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "only": "c9988a71329045604cac",
+  "size": 25438552,
+  "sha256": "0851f735183967ba74f0059cf9bfb2582f02466dfb24940fc4089603daf21f73",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-dd673963b4c6761657ad/travelersbackpack.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-dd673963b4c6761657ad/travelersbackpack.2.uncmod"
+  ]
+ },
+ {
   "id": "b2594ba46daad4639076",
   "base": "949c34240cb11e44",
   "versions": [
