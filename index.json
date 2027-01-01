@@ -17860,6 +17860,87 @@
   ]
  },
  {
+  "id": "8be46117ae8bce3408dc",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "iAxK81AW",
+   "5QONc4PT",
+   "PBs6hru1",
+   "only:XeEZ3fK2+j14zbnyL"
+  ],
+  "at": 1798817833986,
+  "seconds": 640,
+  "mods": [
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24948193,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12230,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/af91a64378f3f41aa1308dcded2e0c4d8beaebdf/freecam-titanium-budgetgamer1503.uncmod",
+  "only": "5f510cbcca1349710f82",
+  "size": 13965463,
+  "sha256": "03fc4a9118cc0fe44a5feb57fb3114d8174e981fb15ecf17b56f8e40c913e645",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8be46117ae8bce3408dc/freecam-titanium-budgetgamer1503.uncmod"
+  ]
+ },
+ {
   "id": "5e1ebccf88c823f265cf",
   "base": "949c34240cb11e44",
   "versions": [
