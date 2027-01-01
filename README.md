@@ -4,12 +4,13 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Slash Fly](https://modrinth.com/mod/slashfly) | 1.3.3 | GPL-3.0-or-later | [source](https://github.com/Hedgehog-Technologies/SlashFly) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
-| [Entity Collision Optimizer](https://modrinth.com/mod/entity-collision-optimizer) | 1.0.0-mc26.4-alpha.14 | MIT | [source](https://github.com/water2004/EntityCollisionOptimizer) |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
-| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
+| [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Slash Fly](https://modrinth.com/mod/slashfly) | 1.3.3 | GPL-3.0-or-later | [source](https://github.com/Hedgehog-Technologies/SlashFly) |
+| [Entity Collision Optimizer](https://modrinth.com/mod/entity-collision-optimizer) | 1.0.0-mc26.4-alpha.14 | MIT | [source](https://github.com/water2004/EntityCollisionOptimizer) |
+| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Crystal Carpet Addition](https://modrinth.com/mod/crystalcarpetaddition) | 1.15.1+mc26.4 | GPL-3.0-only | [source](https://github.com/Crystal0404/CrystalCarpetAddition) |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
