@@ -4,13 +4,14 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [PatPat [Mod & Plugin]](https://modrinth.com/mod/patpat) | 1.3.3+26.4+fabric | LGPL-3.0-only | [source](https://github.com/LopyMine/PatPat) |
+| [Merl](https://modrinth.com/mod/downloadableducks-merl) | 1.0.0-26.4 | MIT | [source](https://github.com/downloadableduck/merl) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Smooth Gui](https://modrinth.com/mod/smooth-gui) | 2.1.2+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/SmoothGui) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
-| [PatPat [Mod & Plugin]](https://modrinth.com/mod/patpat) | 1.3.3+26.4+fabric | LGPL-3.0-only | [source](https://github.com/LopyMine/PatPat) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [SmoothHud](https://modrinth.com/mod/smooth-hud) | 1.3.2 | LGPL-3.0-or-later | [source](https://github.com/treegfx2/smoothHud) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [OmniMiner with Bedrock Edition](https://modrinth.com/mod/omniminer-with-bedrock-edition) | 2.1.2 | MIT |  |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Auto Aim](https://modrinth.com/mod/auto-aim) | 1.4.3 | MIT |  |
@@ -103,7 +104,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Beautify: Refabricated](https://modrinth.com/mod/beautify-refabricated) | 3.7.6-fabric+26.4.1 | MIT | [source](https://github.com/Suel-ki/beautify-stonecutter) |
 | [Roughly Enough Items (REI)](https://modrinth.com/mod/rei) | 26.4.827+fabric | MIT | [source](https://github.com/shedaniel/RoughlyEnoughItems) |
 | [Architectury API](https://modrinth.com/mod/architectury-api) | 23.3.6+fabric | LGPL-3.0-only | [source](https://github.com/architectury/architectury) |
-| [Merl](https://modrinth.com/mod/downloadableducks-merl) | 1.0.0-26.4 | MIT | [source](https://github.com/downloadableduck/merl) |
 | [Crystal Macro Mod](https://modrinth.com/mod/crystal-macro) | 2.0.0-port+26.4 | MIT |  |
 | [Bedrock Bridging](https://modrinth.com/mod/bedrock-bridging) | 1.2+mod | MIT | [source](https://github.com/sniffercraft34/Bedrock-Bridging) |
 | [Tick Sync](https://modrinth.com/mod/tick-sync) | 2.2.1 | MIT |  |

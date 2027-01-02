@@ -26340,5 +26340,80 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-338d9cc63a5573b4bad5/smooth-gui.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/6d5f51fd0f1843b3f83d7b88278e62e601c81072/smooth-gui.uncmod"
+ },
+ {
+  "id": "ef3c2254084005be67c6",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "cFubOcXN",
+   "PBs6hru1",
+   "zUMrDrb4"
+  ],
+  "at": 1798863547078,
+  "seconds": 645,
+  "mods": [
+   {
+    "project": "dw7LChq9",
+    "slug": "patpat",
+    "name": "PatPat [Mod & Plugin]",
+    "summary": "Allows you to pat ANY loved and unloved living mobs in Minecraft!",
+    "icon": "https://cdn.modrinth.com/data/dw7LChq9/125417ed34406a044dd53fdf9a7fdfe210a6fcf0_96.webp",
+    "downloads": 3791602,
+    "version": "1.3.3+26.4+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/LopyMine/PatPat",
+    "fabric": "patpat",
+    "authors": [
+     "LopyMine, nikita51"
+    ],
+    "about": "Allows you to pat ANY loved and unloved living mobs in Minecraft!",
+    "page": "https://modrinth.com/mod/patpat",
+    "issues": "https://github.com/LopyMine/patpat/issues",
+    "needs": []
+   },
+   {
+    "project": "R7334f4T",
+    "slug": "downloadableducks-merl",
+    "name": "Merl",
+    "summary": "Adds Merl and her workshop into your game. Complete with gun",
+    "icon": "https://cdn.modrinth.com/data/R7334f4T/123ed6d61a211d26a5ad9e39dec875347719c4aa_96.webp",
+    "downloads": 867,
+    "version": "1.0.0-26.4",
+    "license": "MIT",
+    "source": "https://github.com/downloadableduck/merl",
+    "fabric": "merl",
+    "authors": [
+     "downloadableduck"
+    ],
+    "about": "Adds Merl into your game",
+    "page": "https://fabricmc.net/",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 24266252,
+  "sha256": "80558f6961c5d0ffc20b61d73b4117ae60526b0e41f2bc8f6f1c475d5a05a75f",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ef3c2254084005be67c6/patpat-downloadableducks-merl.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ef3c2254084005be67c6/patpat-downloadableducks-merl.2.uncmod"
+  ]
  }
 ]
