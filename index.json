@@ -23170,5 +23170,163 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5b30bbd29397c76aca4f/fallingleaves.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5b30bbd29397c76aca4f/fallingleaves.2.uncmod"
   ]
+ },
+ {
+  "id": "9e0b978f998383fb9395",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "AzTyvqTN",
+   "BqT7op64",
+   "VtlA3h1m",
+   "PBs6hru1",
+   "8CDZT4bq",
+   "ud57MLiP",
+   "12nx2Vif"
+  ],
+  "at": 1798850302476,
+  "seconds": 894,
+  "mods": [
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26166114,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XAsoD2HO",
+    "slug": "polyreflex",
+    "name": "PolyReflex (Reflex / Anti-Lag / Hit-Reg)",
+    "summary": "Faithful NVIDIA Reflex / AMD Anti-Lag 2 implementation on 1.21.11+ Vulkan (with Polydium). By Polyfrost, best with OneClient.",
+    "icon": null,
+    "downloads": 65479,
+    "version": "0.2.4",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/Polyfrost/PolyReflex/",
+    "fabric": "polyreflex",
+    "authors": [],
+    "about": "Driver-level NVIDIA Reflex / AMD Anti-Lag 2 input latency reduction implementation for Minecraft Vulkan (26.2+, or 1.21.11/26.1 with Polydium)",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46344365,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56527328,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "2Ok6dkOD",
+    "slug": "bactromod",
+    "name": "BactroMod",
+    "summary": "Fullbright, low fire, low shield, item scaling, no fog, no pumpkin blur and more all in one mod!",
+    "icon": "https://cdn.modrinth.com/data/2Ok6dkOD/dcf98a7493e9bf1fced4100b3dc1b8c91b1bb04e.png",
+    "downloads": 2903720,
+    "version": "4.5",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Bactrosaurus/bactromod",
+    "fabric": "bactromod",
+    "authors": [
+     "Bactrosaurus"
+    ],
+    "about": "A lightweight client-side mod with useful visual and gameplay tweaks.",
+    "page": "https://modrinth.com/mod/bactromod",
+    "issues": "https://github.com/Bactrosaurus/bactromod/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "f5J5N4a3",
+    "slug": "always-shield",
+    "name": "Always Shield",
+    "summary": "Removes the obnoxious block delay of the shield, so it works the moment you press Right-Click. No more delay and confusion!",
+    "icon": "https://cdn.modrinth.com/data/f5J5N4a3/a8031c3f681cd155cb20ae56b2fddc17b8e95782_96.webp",
+    "downloads": 94195,
+    "version": "1.2.2+mc2x.x-Fabric",
+    "license": "MIT",
+    "source": "https://github.com/Lumynity-Studios/Always-Shield",
+    "fabric": "alwaysshield",
+    "authors": [
+     "JustMili"
+    ],
+    "about": "Removes the obnoxious block delay of the shield, so it works the moment you press Right-Click. No more delay and confusion!",
+    "page": "https://modrinth.com/mod/always-shield",
+    "issues": "https://github.com/JustMili0/Always-Shield/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 1,
+  "room": 59,
+  "size": 22804635,
+  "sha256": "eff2c96ca88245184f29367ac2d29f62b6d15e0b382ef49bb42aa7df6c69e8a5",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9e0b978f998383fb9395/chatanimation-polyreflex-clumps-chat-heads-bactromod-always-shield.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9e0b978f998383fb9395/chatanimation-polyreflex-clumps-chat-heads-bactromod-always-shield.2.uncmod"
+  ]
  }
 ]
