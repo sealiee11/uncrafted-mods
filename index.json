@@ -37498,5 +37498,191 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e2c99d0d835cecb71bc4/tiertagger.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/64cadb79e5d44b7dcfd65ad3b30ffb3aaff0f98e/tiertagger.uncmod"
+ },
+ {
+  "id": "88fe88021001db0837b0",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ZVKXjiHB",
+   "d5ro3xDs",
+   "PBs6hru1",
+   "o97WFVEj",
+   "f3Fh91cl",
+   "20H15kGf",
+   "zeSCv7un",
+   "sNncWsDz",
+   "cFubOcXN"
+  ],
+  "at": 1798913786958,
+  "seconds": 833,
+  "mods": [
+   {
+    "project": "ydZic5r4",
+    "slug": "smooth-swapping",
+    "name": "Smooth Swapping",
+    "summary": "Moves items smoothly in inventories",
+    "icon": "https://cdn.modrinth.com/data/ydZic5r4/2d949628d59149ec28c08f50f61d2984dd81ecbb_96.webp",
+    "downloads": 9557200,
+    "version": "2.0.0+fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Schauweg/Smooth-Swapping",
+    "fabric": "smooth_swapping",
+    "authors": [
+     "Schauweg",
+     "Riflusso"
+    ],
+    "about": "Animates item swapping inside Inventories",
+    "page": "",
+    "issues": "https://github.com/Schauweg/Smooth-Swapping/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "lO3s8hjs",
+    "slug": "bridging-mod",
+    "name": "Bridging Mod",
+    "summary": "Reacharound Placement / Bedrock Bridging for Fabric, Forge & Quilt with a few extra tweaks",
+    "icon": "https://cdn.modrinth.com/data/lO3s8hjs/1796c63ace243a670a9a9e4a40265aaf3773b2c9_96.webp",
+    "downloads": 7434724,
+    "version": "2.7.1+26.4.fabric",
+    "license": "MIT",
+    "source": "https://github.com/squeeglii/BridgingMod",
+    "fabric": "bridgingmod",
+    "authors": [
+     "CG360"
+    ],
+    "about": "Adds bridging assist similar to Bedrock & Quark's building mechanics",
+    "page": "",
+    "issues": "https://github.com/squeeglii/BridgingMod/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "kzwxhsjp",
+    "slug": "accurate-block-placement-reborn",
+    "name": "Accurate Block Placement Reborn",
+    "summary": "Makes block placement smarter by timing it for you.",
+    "icon": "https://cdn.modrinth.com/data/kzwxhsjp/d625b497fc032d684c9c9d1826ee04fbef9f37d9_96.webp",
+    "downloads": 4761990,
+    "version": "1.4.13",
+    "license": "MIT",
+    "source": "https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/",
+    "fabric": "accurateblockplacement",
+    "authors": [
+     "Clayborn",
+     "Flourick",
+     "KadTheHunter"
+    ],
+    "about": "Build at super speed with your bare hands!",
+    "page": "https://modrinth.com/mod/accurate-block-placement-reborn",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "OuyCgP8t",
+    "slug": "itemphysic-lite",
+    "name": "ItemPhysic Lite",
+    "summary": "items fall to the ground and do not float",
+    "icon": "https://cdn.modrinth.com/data/OuyCgP8t/0b6af647b8bd2f5b7230b86566311692273f3360_96.webp",
+    "downloads": 4068582,
+    "version": "1.6.13",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/CreativeMD/ItemPhysicLite",
+    "fabric": "itemphysiclite",
+    "authors": [
+     "CreativeMD",
+     "AriaFreeze"
+    ],
+    "about": "Enhances the rendering of items.",
+    "page": "https://modrinth.com/mod/itemphysic-lite",
+    "issues": "https://github.com/CreativeMD/ItemPhysicLite/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "dw7LChq9",
+    "slug": "patpat",
+    "name": "PatPat [Mod & Plugin]",
+    "summary": "Allows you to pat ANY loved and unloved living mobs in Minecraft!",
+    "icon": "https://cdn.modrinth.com/data/dw7LChq9/125417ed34406a044dd53fdf9a7fdfe210a6fcf0_96.webp",
+    "downloads": 3798819,
+    "version": "1.3.3+26.4+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/LopyMine/PatPat",
+    "fabric": "patpat",
+    "authors": [
+     "LopyMine, nikita51"
+    ],
+    "about": "Allows you to pat ANY loved and unloved living mobs in Minecraft!",
+    "page": "https://modrinth.com/mod/patpat",
+    "issues": "https://github.com/LopyMine/patpat/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.2+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   },
+   {
+    "project": "OsZiaDHq",
+    "slug": "creativecore",
+    "name": "CreativeCore",
+    "icon": "https://cdn.modrinth.com/data/OsZiaDHq/4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp",
+    "version": "2.14.28",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/CreativeMD/CreativeCore",
+    "fabric": "creativecore",
+    "authors": [
+     "CreativeMD",
+     "AriaFreeze"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 30682422,
+  "sha256": "2d313f5689379ba9bd46656de1bfcc56031c6fbcff5cc1c5e3db17ef42ba63e4",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-88fe88021001db0837b0/smooth-swapping-bridging-mod-accurate-block-placement-reborn-itemphysic-lite-pat.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-88fe88021001db0837b0/smooth-swapping-bridging-mod-accurate-block-placement-reborn-itemphysic-lite-pat.2.uncmod"
+  ]
  }
 ]
