@@ -4,6 +4,8 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Throwing Discs](https://modrinth.com/mod/throwing-discs-dp) | V26.x+mod | MIT |  |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [NBT Autocomplete](https://modrinth.com/mod/nbt-autocomplete) | 2.1-fabric-26.4 | LGPL-3.0-only | [source](https://github.com/mt1006/mc-nbtac-mod) |
 | [NBT Copy](https://modrinth.com/mod/nbt-copy) | 1.0.5-fabric-26.1 | LGPL-3.0-only | [source](https://codeberg.org/mt1006/mc-metalfences-mod) |
 | [Item Editor - Component & NBT](https://modrinth.com/mod/item-editor) | 26.4-b29 | GPL-3.0-only | [source](https://github.com/noramibu/Item-Editor) |
@@ -12,7 +14,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [NBT Peek](https://modrinth.com/mod/nbtpeek) | 1.3.0 | MIT | [source](https://github.com/flyingfinger1/NBTPeek) |
 | [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | 1.1.7+26.4.1-fabric | MIT | [source](https://github.com/TelepathicGrunt/StructureLayoutOptimizer) |
 | [UUID Command](https://modrinth.com/mod/uuid-command) | 0.2.0-26.4 | LGPL-3.0-only | [source](https://github.com/eclipseisoffline/uuidcommand) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Resourceful Config](https://modrinth.com/mod/resourceful-config) | 7.0.0 | MIT | [source](https://github.com/Team-Resourceful/Resourceful-Config) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |

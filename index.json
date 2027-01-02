@@ -31966,5 +31966,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9b8e5d0af8a55c1b5651/nbt-autocomplete-nbt-copy-item-editor-nbt-display-nbtexporter-nbtpeek-structure-.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9b8e5d0af8a55c1b5651/nbt-autocomplete-nbt-copy-item-editor-nbt-display-nbtexporter-nbtpeek-structure-.2.uncmod"
   ]
+ },
+ {
+  "id": "3f12f480db4304c21ef2",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "3ltcQdmY",
+   "PBs6hru1"
+  ],
+  "at": 1798888799762,
+  "seconds": 886,
+  "mods": [
+   {
+    "project": "Ua73vyuY",
+    "slug": "throwing-discs-dp",
+    "name": "Throwing Discs",
+    "summary": "This datapack adds throwing discs in Minecraft, without waiting for the next version!",
+    "icon": "https://cdn.modrinth.com/data/Ua73vyuY/fb7cf0e235fcf2758e356cd265e6760a27c7baeb.png",
+    "downloads": 4594,
+    "version": "V26.x+mod",
+    "license": "MIT",
+    "source": null,
+    "fabric": "mr_throwing_discsdp",
+    "authors": [
+     "UltroGhast"
+    ],
+    "about": "This datapack adds throwing discs in Minecraft, without waiting for the next version!",
+    "page": "https://modrinth.com/datapack/throwing-discs-dp",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 22769192,
+  "sha256": "e0de5e9a6debb61be1bced282f924a814917e479f0fc36f4c59bc4b5b2b9efb4",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3f12f480db4304c21ef2/throwing-discs-dp.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3f12f480db4304c21ef2/throwing-discs-dp.2.uncmod"
+  ]
  }
 ]
