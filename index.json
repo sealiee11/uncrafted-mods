@@ -26175,5 +26175,46 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c7a0c0ab0b0d03cdc1b9/smooth-hud.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c7a0c0ab0b0d03cdc1b9/smooth-hud.2.uncmod"
   ]
+ },
+ {
+  "id": "338d9cc63a5573b4bad5",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "k7gLLim8"
+  ],
+  "at": 1798862971650,
+  "seconds": 680,
+  "mods": [
+   {
+    "project": "j6yrZogB",
+    "slug": "smooth-gui",
+    "name": "Smooth Gui",
+    "summary": "Makes menu screens open with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/j6yrZogB/513135473a86464be6f7e3f1218942f142698545_96.webp",
+    "downloads": 3365832,
+    "version": "2.1.2+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/SmoothGui",
+    "fabric": "smoothgui",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to gui opening and hotbar.",
+    "page": "https://modrinth.com/mod/smooth-gui",
+    "issues": "https://github.com/Ezzenix/SmoothGui/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14324961,
+  "sha256": "652716f5faa105f302a57e5dbe5c6a6a5a6c63c23125bec37d4870f57144b3d7",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-338d9cc63a5573b4bad5/smooth-gui.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/6d5f51fd0f1843b3f83d7b88278e62e601c81072/smooth-gui.uncmod"
  }
 ]
