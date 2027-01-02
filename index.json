@@ -28654,5 +28654,63 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-60c8ccf2218b83a88d67/titanium-budgetgamer1503-chamber-extra-biomes.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-60c8ccf2218b83a88d67/titanium-budgetgamer1503-chamber-extra-biomes.2.uncmod"
   ]
+ },
+ {
+  "id": "f9e951936f00afe128d6",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT",
+   "Fz9Qyvgm",
+   "PBs6hru1",
+   "only:iq63GZyt"
+  ],
+  "at": 1798876424569,
+  "seconds": 838,
+  "mods": [
+   {
+    "project": "iq63GZyt",
+    "slug": "chamber-extra-biomes",
+    "name": "Chamber Extra Biomes",
+    "summary": "Enable Trial Chambers to spawn in biomes added by mods",
+    "icon": "https://cdn.modrinth.com/data/iq63GZyt/5121ec49d6dd396f33e83e61be7287e41e751320.png",
+    "downloads": 8808,
+    "version": "1.0.0",
+    "license": "MIT",
+    "source": null,
+    "fabric": "chamber_extra_biomes",
+    "authors": [
+     "Minor2CCh"
+    ],
+    "about": "Enable Trial Chambers to spawn in biomes added by mods",
+    "page": "https://modrinth.com/datapack/chamber-extra-biomes",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "60c8ccf2218b83a88d67",
+  "size": 21629164,
+  "sha256": "893a06ba3ee59a8e45b849a28385a01c7ce31132a85cc9fcf59412022caf4983",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f9e951936f00afe128d6/chamber-extra-biomes.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f9e951936f00afe128d6/chamber-extra-biomes.2.uncmod"
+  ]
  }
 ]
