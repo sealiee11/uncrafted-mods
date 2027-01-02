@@ -27752,5 +27752,61 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1e043d08d6f4a41429bc/pvptweak-carpet.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1e043d08d6f4a41429bc/pvptweak-carpet.2.uncmod"
   ]
+ },
+ {
+  "id": "169bb83c83c8e35fb23e",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "k4hDkApQ",
+   "PBs6hru1"
+  ],
+  "at": 1798869444060,
+  "seconds": 805,
+  "mods": [
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23258205,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14719048,
+  "sha256": "8f343740e73c433c6f4f2346f385112d09564648ebba7dff414f14ae7f23759f",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-169bb83c83c8e35fb23e/dynamiccrosshair.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/423a487b5fc604db2ebde2cfd6a23016ccbe749d/dynamiccrosshair.uncmod"
  }
 ]
