@@ -27360,6 +27360,323 @@
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/b8ad07a2e8467b920281747a06d27a4778648206/detail-armor-bar-reconstructed.uncmod"
  },
  {
+  "id": "8b033a52ca98a1103e7d",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "iAxK81AW",
+   "GbXkVp87",
+   "PBs6hru1",
+   "Mp8k1wXt",
+   "8NK9x1R9",
+   "5gm6MHc3",
+   "EucGOw97",
+   "8PcSaPJW",
+   "gv4W2H4m",
+   "24wC0JKn",
+   "5C1GGVsL",
+   "4v4BjNd6",
+   "fR46ikuY",
+   "FFM7lJli",
+   "vcyvFcV2"
+  ],
+  "at": 1798868250869,
+  "seconds": 1577,
+  "mods": [
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24978824,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "r8axuw4u",
+    "slug": "auto-clicker",
+    "name": "Auto Clicker",
+    "summary": "Relatively complete auto clicker for Minecraft that avoid abusing game mechanics and prefers vanilla like interactions",
+    "icon": "https://cdn.modrinth.com/data/r8axuw4u/879070220f9fa6696b919766875d93c785651a3b_96.webp",
+    "downloads": 1857902,
+    "version": "26.4.0.1",
+    "license": "MIT",
+    "source": "https://github.com/AdvancedXRay/Auto-Clicker-Fabric",
+    "fabric": "autoclicker",
+    "authors": [
+     "ErrorMikey",
+     "Advanced XRay team"
+    ],
+    "about": "Automatically left and right clicks for you, how kind!",
+    "page": "https://mikey.pro/",
+    "issues": "https://github.com/advancedxray/auto-clicker/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Hyjm2AuJ",
+    "slug": "autototemmod",
+    "name": "Auto Totem",
+    "summary": "Automatically moves a Totem of Undying from your inventory to your offhand. Toggled on/off via a hotkey (default: O, For 26.2+ = J). Settings menu (key B or via Mod Menu): statistics HUD and totem usage notification HUD. PvP helper. QoL. Fabric",
+    "icon": "https://cdn.modrinth.com/data/Hyjm2AuJ/fdfac48575fcb0e5a4fedf2edd90fdcecae71359_96.webp",
+    "downloads": 55711,
+    "version": "2.1.1",
+    "license": "MIT",
+    "source": "https://github.com/MrLan112/Auto-Totem",
+    "fabric": "autototem",
+    "authors": [
+     "Mr_Lan123"
+    ],
+    "about": "Puts a Totem of Undying into your offhand for you. Optional health threshold, delay, stats HUD and a custom pop sound. Toggle with J, settings on B or in Mod Menu. Supports Minecraft 26.4-26.4.1.",
+    "page": "https://modrinth.com/mod/autototemmod",
+    "issues": "https://github.com/MrLan112/Auto-Totem/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "OhduvhIc",
+    "slug": "veinminer",
+    "name": "VeinMiner",
+    "summary": "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative",
+    "icon": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
+    "downloads": 120669123,
+    "version": "2.14.1",
+    "license": "AGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ],
+    "about": "Mine the whole vein at the same time with a single block break",
+    "page": "https://modrinth.com/mod/veinminer",
+    "issues": "https://dc.mutils.net/",
+    "needs": []
+   },
+   {
+    "project": "2VF6JEnL",
+    "slug": "multi-key-bindings",
+    "name": "Multi Key Bindings",
+    "summary": "Allows players to create multiple keybindings for the same action/function.",
+    "icon": "https://cdn.modrinth.com/data/2VF6JEnL/8fcfb3c778b1ebe712fcc5899aa33f690385f6cc.png",
+    "downloads": 923760,
+    "version": "1.4.1+26.4.1",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/kennybc/multi-key-bindings",
+    "fabric": "multi-key-bindings",
+    "authors": [
+     "kennybc"
+    ],
+    "about": "Allows players to create multiple keybindings for the same action/function.",
+    "page": "https://fabricmc.net/",
+    "issues": "",
+    "clientOnly": true,
+    "needs": [],
+    "fixed": true
+   },
+   {
+    "project": "4sP0LXxp",
+    "slug": "veinminer-enchantment",
+    "name": "VeinMiner Enchantment",
+    "summary": "Veinminer Addon - Adds vineminer enchantment to enchanting tables. Only tools with the enchantment can veinmine",
+    "icon": "https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png",
+    "downloads": 19463126,
+    "version": "2.14.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer_enchantment",
+    "authors": [
+     "Miraculixx"
+    ],
+    "about": "Addon for Veinminer to add an exclusive enchantment",
+    "page": "https://modrinth.com/mod/veinminer-enchantment",
+    "issues": "https://dc.mutils.net/",
+    "needs": [
+     "veinminer"
+    ]
+   },
+   {
+    "project": "SgJ1iW80",
+    "slug": "better-end-sky",
+    "name": "Better End Sky",
+    "summary": "Skybox renderer from the Better End as a standalone mod for clients.",
+    "icon": "https://cdn.modrinth.com/data/SgJ1iW80/b63306788cf22c6a59a6fbdf6e47d5966adabcd5_96.webp",
+    "downloads": 3237076,
+    "version": "0.3.2+26.4",
+    "license": "MIT",
+    "source": "https://github.com/PinkGoosik/better-end-sky",
+    "fabric": "better_end_sky",
+    "authors": [
+     "paulevs",
+     "BetterX Team"
+    ],
+    "about": "Skybox renderer from the Better End as a standalone mod for clients.",
+    "page": "https://github.com/PinkGoosik/better-end-sky",
+    "issues": "https://github.com/PinkGoosik/better-end-sky/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "jfvCMH0K",
+    "slug": "elytra-physics",
+    "name": "Elytra Physics",
+    "summary": "A simple mod that adds cape-like physics to the elytra when worn by the player.",
+    "icon": "https://cdn.modrinth.com/data/jfvCMH0K/a804b6d961285cc7d4162f53af1dec7c2932712f_96.webp",
+    "downloads": 2952223,
+    "version": "2.6.4_mc26.4",
+    "license": "MIT",
+    "source": "https://github.com/OhHeyItsJosh/Elytra-Physics/",
+    "fabric": "elytra_physics",
+    "authors": [
+     "ImJoshh"
+    ],
+    "about": "A simple mod that adds cape-like physics to the elytra when worn by the player.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/elytra-physics",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "V1c2WNSt",
+    "slug": "glowing-trims-mod",
+    "name": "Glowing Trims Mod",
+    "summary": "Glowing Trims adds permanent glow to armor trims.",
+    "icon": "https://cdn.modrinth.com/data/V1c2WNSt/3e5157b8a5b7a6e35388faf98f41d588126d978c_96.webp",
+    "downloads": 801138,
+    "version": "fabric-1.1.26.4.x",
+    "license": "MIT",
+    "source": null,
+    "fabric": "glowing_trims",
+    "authors": [
+     "terex-mint"
+    ],
+    "about": "Glowing Trims adds permanent glow or a configurable pulse to armor trims.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "AI7W2N88",
+    "slug": "ancientcity-locator",
+    "name": "AncientCity Locator",
+    "summary": "A mod that makes finding ancient cities easier.",
+    "icon": "https://cdn.modrinth.com/data/AI7W2N88/13b04d46fc9f7452e90d29e54a9c9a685137596b_96.webp",
+    "downloads": 801,
+    "version": "1.0",
+    "license": "MIT",
+    "source": "https://github.com/KAkos1220/AncientCityLocator",
+    "fabric": "ancientcitylocator",
+    "authors": [
+     "KAkos1220"
+    ],
+    "about": "A mod that makes finding ancient cities easier.",
+    "page": "https://modrinth.com/mod/ancientcity-locator",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "PpYYCciX",
+    "slug": "motor-assistance",
+    "name": "Aim Assistance",
+    "summary": "Aim assistance for blocks and mobs. A must-have with controllers or players with disabilities. (no PvP advantage)",
+    "icon": "https://cdn.modrinth.com/data/PpYYCciX/9bba99428b79250d09a0bb0c853078c4451b6ee4_96.webp",
+    "downloads": 69695,
+    "version": "3.3.1-MC26.4.1-fabric",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/lilgallon/AimAssistanceMod",
+    "fabric": "motorassistancemod",
+    "authors": [
+     "lilgallon"
+    ],
+    "about": "The only Minecraft Mod that helps to aim without giving an unfair PvP advantage. Useful for new players that are not used to play on a computer. Everything is configurable. Ideal to introduce Minecraft to your parents!",
+    "page": "https://github.com/lilgallon/AimAssistanceMod",
+    "issues": "https://github.com/lilgallon/AimAssistanceMod/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "AuFCCYMx",
+    "slug": "elytra-armor",
+    "name": "Armored Elytra",
+    "summary": "All in one elytra and chestplate combiner mod for fabric.",
+    "icon": "https://cdn.modrinth.com/data/AuFCCYMx/eb028d2db6143709804cd11d0ebe1f1adf52f1c1.png",
+    "downloads": 599155,
+    "version": "1.17.0",
+    "license": "MIT",
+    "source": "https://github.com/DorkixAzIgazi/armored-elytra",
+    "fabric": "armored-elytra",
+    "authors": [
+     "Dorkix"
+    ],
+    "about": "All in one elytra and chestplate combiner mod!",
+    "page": "https://modrinth.com/project/elytra-armor",
+    "issues": "https://github.com/DorkixAzIgazi/armored-elytra/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 25700681,
+  "sha256": "153a75d49fbd64c28b89d0e1e71bb5ee40054e93c409375f7c75d109dc55fbc6",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8b033a52ca98a1103e7d/freecam-auto-clicker-autototemmod-veinminer-multi-key-bindings-veinminer-enchant.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8b033a52ca98a1103e7d/freecam-auto-clicker-autototemmod-veinminer-multi-key-bindings-veinminer-enchant.2.uncmod"
+  ]
+ },
+ {
   "id": "1e043d08d6f4a41429bc",
   "base": "949c34240cb11e44",
   "versions": [
