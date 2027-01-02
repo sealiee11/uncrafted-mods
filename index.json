@@ -23732,5 +23732,262 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8322126209106bfe1a79/mouse-tweaks-veinminer-chat-heads-controlling-carry-on-chatanimation-travelersba.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-8322126209106bfe1a79/mouse-tweaks-veinminer-chat-heads-controlling-carry-on-chatanimation-travelersba.2.uncmod"
   ]
+ },
+ {
+  "id": "f17a23f683f8b1f7ede3",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "VtlA3h1m",
+   "PBs6hru1",
+   "AzTyvqTN",
+   "FIckfIc3",
+   "wJCR4LOO",
+   "lsOzwrs6",
+   "Cl5WnTIB",
+   "5QONc4PT",
+   "u9FkpwXP",
+   "2rMo4j05",
+   "IlBEhcBq"
+  ],
+  "at": 1798852688652,
+  "seconds": 1484,
+  "mods": [
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56527328,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46341458,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26166114,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "QwxR6Gcd",
+    "slug": "debugify",
+    "name": "Debugify",
+    "summary": "Fixes Minecraft bugs found on the bug tracker",
+    "icon": "https://cdn.modrinth.com/data/QwxR6Gcd/d16ec025a7f2d9908248bb4d1477e3e624a2f17f_96.webp",
+    "downloads": 42620307,
+    "version": "26.4.1.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/isXander/Debugify/",
+    "fabric": "debugify",
+    "authors": [
+     "isXander"
+    ],
+    "about": "Fixes Minecraft bugs found on the bug tracker\nCredits:\nj-Tai's TieFix - Code used licensed under LGPLv3\n         FlashyReese's Sodium Extra - Code used licensed under LGPLv3\n         Ampflower's 2x2 Surrounded Saplings Fix - Code used licensed under Zlib\n         NoahvdAa's Thorium - Code used licensed under LGPLv3\n         Moulberry's MoulberryTweaks - Code used licensed under MIT",
+    "page": "https://github.com/isXander/Debugify",
+    "issues": "https://github.com/isXander/Debugify/issues",
+    "needs": []
+   },
+   {
+    "project": "lOOpEntO",
+    "slug": "attributefix",
+    "name": "AttributeFix",
+    "summary": "Removes arbitrary limits on Minecraft's attribute system. Fixes MANY mods!",
+    "icon": "https://cdn.modrinth.com/data/lOOpEntO/68a2de475417c87817e11f49beaa903e4774ca20_96.webp",
+    "downloads": 24570513,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/AttributeFix",
+    "fabric": "attributefix",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Extends the maximum attribute ranges to allow for higher values.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/attributefix",
+    "issues": "https://github.com/Darkhax-Minecraft/AttributeFix/issues",
+    "needs": []
+   },
+   {
+    "project": "yVkT4PDb",
+    "slug": "armor-statues-extra-datapack",
+    "name": "Armor Statues Extra Datapack",
+    "summary": "Extra addon for Armor Statues Datapack but with new options to use with building, decoration or minigames. Preventing to be destroyed by a weapon, mace, explosion, player, etc...",
+    "icon": "https://cdn.modrinth.com/data/yVkT4PDb/4edff6d1ec625aa6febc7d0bdc7f0a7c57f8a3ac.jpeg",
+    "downloads": 828,
+    "version": "2.0.2.1+mod",
+    "license": "MIT",
+    "source": "https://github.com/Tarquitet/armor-statues-extra-datapack",
+    "fabric": "mr_armor_statuesextradatapack",
+    "authors": [
+     "Tarquitet_2002"
+    ],
+    "about": "Extra addon for Armor Statues Datapack but with new options to use with building, decoration or minigames. Preventing to be destroyed by a weapon, mace, explosion, player, etc...",
+    "page": "https://modrinth.com/datapack/armor-statues-extra-datapack",
+    "issues": "https://github.com/Tarquitet/armor-statues-extra-datapack/issues",
+    "needs": []
+   },
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12351,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "yreFRx7Z",
+    "slug": "smoothmenu",
+    "name": "SmoothMenu Reloaded",
+    "summary": "Removes the main menu FPS limit. 26.1+ port of SmoothMenu by BookerCatch",
+    "icon": "https://cdn.modrinth.com/data/yreFRx7Z/4e3ad8eddf27c655ca3c9382f5af998c5dee194a.webp",
+    "downloads": 5182,
+    "version": "26.4-1.0.0",
+    "license": "MIT",
+    "source": "https://github.com/noramibu/SmoothMenuReloaded",
+    "fabric": "smoothmenu",
+    "authors": [
+     "noramibu",
+     "BookerCatch"
+    ],
+    "about": "Uncaps the main menu framerate limit.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "5eVpQJSP",
+    "slug": "fastserverpings",
+    "name": "Fast Server Pings",
+    "summary": "Rewritten server ping pipeline using optimized Netty I/O, along with SWR caching.",
+    "icon": "https://cdn.modrinth.com/data/5eVpQJSP/160b7a2f9e98b7790bdbb2c5181b28024e54694c_96.webp",
+    "downloads": 1475376,
+    "version": "1.1.6+26.4",
+    "license": "MIT",
+    "source": "https://github.com/vansencool/FastServerPings",
+    "fabric": "fastserverpings",
+    "authors": [
+     "vansen"
+    ],
+    "about": "Rewritten server ping pipeline using optimized Netty I/O, reduced overhead, and SWR caching for faster server lists on Fabric.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "QL3Jvz7u",
+    "slug": "durability-ping",
+    "name": "Durability Ping",
+    "summary": "Get alerted when your tools and armor are about to break!",
+    "icon": "https://cdn.modrinth.com/data/QL3Jvz7u/e0334b2604d6b0827a1d2ee2b828a4ec7c3f8bd0.png",
+    "downloads": 20413,
+    "version": "1.5",
+    "license": "MIT",
+    "source": "https://github.com/karlsson1000/DurabilityPing",
+    "fabric": "durability-ping",
+    "authors": [
+     "karlsson1000"
+    ],
+    "about": "Get alerted when your tools and armor are about to break!",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 1,
+  "room": 59,
+  "size": 23313632,
+  "sha256": "68e58b87c24abbc39995b98d49a114bd599480db2a5a79790361a58ca8844ed0",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f17a23f683f8b1f7ede3/chat-heads-clumps-chatanimation-debugify-attributefix-armor-statues-extra-datapa.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f17a23f683f8b1f7ede3/chat-heads-clumps-chatanimation-debugify-attributefix-armor-statues-extra-datapa.2.uncmod"
+  ]
  }
 ]
