@@ -25628,5 +25628,275 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3638e9b0e6ac4d5c97e7/mouse-tweaks-carpet-optimal-aim-auto-aim-freecam-hitrange-mace-meme-faah-sfx.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3638e9b0e6ac4d5c97e7/mouse-tweaks-carpet-optimal-aim-auto-aim-freecam-hitrange-mace-meme-faah-sfx.2.uncmod"
   ]
+ },
+ {
+  "id": "b9e9118066ab19313a9e",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "9NmDcxay",
+   "q07eAsjL",
+   "PBs6hru1",
+   "Mp8k1wXt",
+   "r8HIQ3FZ",
+   "HmKruO0W",
+   "5gm6MHc3",
+   "FFM7lJli",
+   "ozHmcLLh",
+   "VhBGLnbi",
+   "Udb8NGIQ",
+   "szXt9idA",
+   "ZFfW7iDM"
+  ],
+  "at": 1798862053271,
+  "seconds": 1159,
+  "mods": [
+   {
+    "project": "1vPuYC4Y",
+    "slug": "auto-aim",
+    "name": "Auto Aim",
+    "summary": "A small adjustment of the arrow to the target.",
+    "icon": "https://cdn.modrinth.com/data/1vPuYC4Y/1145e02e67116536a5116aef45eb5d7d076b8740_96.webp",
+    "downloads": 188437,
+    "version": "1.4.3",
+    "license": "MIT",
+    "source": null,
+    "fabric": "auto_aim",
+    "authors": [
+     "BizCub"
+    ],
+    "about": "A small adjustment of the arrow to the target\n\nHow to use\n\nBy default, all arrows will target entities. To prevent arrows from being aimed at you, you need to use this command.\n\n/function auto_aiming:cheat\n\nIn order to return you need to use this command.\n\n/function auto_aiming:no_cheat",
+    "page": "https://modrinth.com/project/1vPuYC4Y",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "lab8OplF",
+    "slug": "auto-reauth",
+    "name": "Auto Reauth",
+    "summary": "Automatically re-authenticates your session when it expires, so you don't need to restart your game.",
+    "icon": "https://cdn.modrinth.com/data/lab8OplF/205b7e164460dddb0ba0521c81bb4896f9e68cf7.png",
+    "downloads": 76114,
+    "version": "0.4.1",
+    "license": "MIT",
+    "source": "https://github.com/Basicprogrammer10/auto-reauth",
+    "fabric": "auto-reauth",
+    "authors": [
+     "Connor Slade"
+    ],
+    "about": "Automatically re-authenticates your session when it expires",
+    "page": "https://github.com/Basicprogrammer10/auto-reauth",
+    "issues": "https://github.com/Basicprogrammer10/auto-reauth/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Hyjm2AuJ",
+    "slug": "autototemmod",
+    "name": "Auto Totem",
+    "summary": "Automatically moves a Totem of Undying from your inventory to your offhand. Toggled on/off via a hotkey (default: O, For 26.2+ = J). Settings menu (key B or via Mod Menu): statistics HUD and totem usage notification HUD. PvP helper. QoL. Fabric",
+    "icon": "https://cdn.modrinth.com/data/Hyjm2AuJ/fdfac48575fcb0e5a4fedf2edd90fdcecae71359_96.webp",
+    "downloads": 55476,
+    "version": "2.1.1",
+    "license": "MIT",
+    "source": "https://github.com/MrLan112/Auto-Totem",
+    "fabric": "autototem",
+    "authors": [
+     "Mr_Lan123"
+    ],
+    "about": "Puts a Totem of Undying into your offhand for you. Optional health threshold, delay, stats HUD and a custom pop sound. Toggle with J, settings on B or in Mod Menu. Supports Minecraft 26.4-26.4.1.",
+    "page": "https://modrinth.com/mod/autototemmod",
+    "issues": "https://github.com/MrLan112/Auto-Totem/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "83Rrc2aK",
+    "slug": "auto_elytra",
+    "name": "Auto Elytra",
+    "summary": "Auto-equips your Elytra when you double-jump.",
+    "icon": "https://cdn.modrinth.com/data/83Rrc2aK/651fbbcf7b9e38692a23c45188f4bdf892922db0_96.webp",
+    "downloads": 45915,
+    "version": "2.0.1U26.X",
+    "license": "MIT",
+    "source": "https://github.com/Anti-Vision/auto_elytra",
+    "fabric": "autoelytra",
+    "authors": [
+     "Anti-Vision"
+    ],
+    "about": "Automatically swaps between an elytra and the best available chestplate.",
+    "page": "https://modrinth.com/mod/auto_elytra",
+    "issues": "https://github.com/Anti-Vision/auto_elytra/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "PWDUPtqK",
+    "slug": "midnight-assist",
+    "name": "Midnight Assist (Auto Aim)",
+    "summary": "Aim assist for Minecraft. Smooth aim assist, Melee lock-on, per weapon customization. and it will not get you banned on a server because it will not work on players",
+    "icon": "https://cdn.modrinth.com/data/PWDUPtqK/fb37bd63866f232aaf3c6ae86af9e7891f26433e_96.webp",
+    "downloads": 36097,
+    "version": "1.4.0",
+    "license": "MIT",
+    "source": "https://github.com/RaekonEK/Midnight-Assist/",
+    "fabric": "midnight-assist",
+    "authors": [
+     "1studios"
+    ],
+    "about": "aim assist for better gamepad experience",
+    "page": "https://fabricmc.net/",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "5CwatzO7",
+    "slug": "auto-totem-replace",
+    "name": "AutoTotem",
+    "summary": "Automatically replaces totems in your offhand from your inventory",
+    "icon": "https://cdn.modrinth.com/data/5CwatzO7/b07302e3dfccadfeb53a1c314c0961dbeefda3cf.png",
+    "downloads": 21492,
+    "version": "1.0.0",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/tranarchy/utility-mods",
+    "fabric": "peek",
+    "authors": [
+     "tranarchy"
+    ],
+    "about": "Automatically replaces totems in your offhand from your inventory",
+    "page": "https://modrinth.com/mod/auto-totem-replace",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ozQMMxlK",
+    "slug": "autoreplants",
+    "name": "AutoReplants",
+    "summary": "A client-side Fabric mod that automatically replants crops when you break them while holding a hoe.",
+    "icon": "https://cdn.modrinth.com/data/ozQMMxlK/a8bd82f03f4b59b910f367a1b864364e0e729a8e.png",
+    "downloads": 4398,
+    "version": "1.3.1",
+    "license": "MIT",
+    "source": "https://github.com/Mxlted/AutoReplants",
+    "fabric": "autoreplants",
+    "authors": [
+     "Mxlted"
+    ],
+    "about": "Automatically replants crops when harvesting with a hoe",
+    "page": "https://modrinth.com/mod/autoreplants",
+    "issues": "https://github.com/Mxlted/AutoReplants/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "GWFnD2zx",
+    "slug": "armor-stand-arms",
+    "name": "Armor Stand Arms",
+    "summary": "Armor stands get arms automatically when placed",
+    "icon": "https://cdn.modrinth.com/data/GWFnD2zx/cbe46ee6366c75e3ad928e78873f07e22edb41ef_96.webp",
+    "downloads": 2246362,
+    "version": "v2.7.3+mod",
+    "license": "MIT",
+    "source": "https://codeberg.org/jodeks-datapacks/armor-stand-arms",
+    "fabric": "armor_stand_arms",
+    "authors": [
+     "Jodek"
+    ],
+    "about": "Armor stands get arms automatically when placed",
+    "page": "https://modrinth.com/datapack/armor-stand-arms",
+    "issues": "https://codeberg.org/jodeks-datapacks/armor-stand-arms/issues",
+    "needs": []
+   },
+   {
+    "project": "Xl2GihRU",
+    "slug": "ore-vein-miner",
+    "name": "Ore Vein Miner",
+    "summary": "Vein Miner automatically mines connected ore blocks when you break one",
+    "icon": "https://cdn.modrinth.com/data/Xl2GihRU/17054186ed0c6c4d10bffd7ad1c422d7211c3004_96.webp",
+    "downloads": 885688,
+    "version": "26.4+mod",
+    "license": "AGPL-3.0-only",
+    "source": null,
+    "fabric": "mr_ore_veinminer",
+    "authors": [
+     "quillphen"
+    ],
+    "about": "Vein Miner automatically mines connected ore blocks when you break one",
+    "page": "https://modrinth.com/datapack/ore-vein-miner",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "zn26DYtG",
+    "slug": "signed-paintings",
+    "name": "Signed Paintings",
+    "summary": "Display web images as vanilla-like paintings using signs, Scale images automatically for a pixelated look!",
+    "icon": "https://cdn.modrinth.com/data/zn26DYtG/3d3029e398a23eb0818ce3d58d35a0e8c98284c2.png",
+    "downloads": 212763,
+    "version": "1.2.19-mc26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Nettakrim/Signed-Paintings",
+    "fabric": "signed_paintings",
+    "authors": [
+     "Nettakrim"
+    ],
+    "about": "Render custom paintings client side through signs",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23496090,
+  "sha256": "c64b14c5ad6758f7dcaf976ef60841f0e274d820beb106c18e89fd73f6da9686",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b9e9118066ab19313a9e/auto-aim-auto-reauth-autototemmod-autoelytra-midnight-assist-auto-totem-replace-.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b9e9118066ab19313a9e/auto-aim-auto-reauth-autototemmod-autoelytra-midnight-assist-auto-totem-replace-.2.uncmod"
+  ]
  }
 ]
