@@ -25125,5 +25125,118 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a800e27fbf3a12fce77c/chat-heads-freecam-titanium-budgetgamer1503-tenbees-cart-optimizer.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/67d7fd364bc3cb3a3a4fc86789133f7a03dcecfa/chat-heads-freecam-titanium-budgetgamer1503-tenbees-cart-optimizer.uncmod"
+ },
+ {
+  "id": "36cd779dc0fba3414723",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "fhHZjRph",
+   "TlU2wfsm",
+   "iAxK81AW",
+   "iaXiBdtI",
+   "PBs6hru1"
+  ],
+  "at": 1798858045466,
+  "seconds": 549,
+  "mods": [
+   {
+    "project": "b9olMQ2D",
+    "slug": "hitrange",
+    "name": "HitRange",
+    "summary": "shows player's hit range with a circle",
+    "icon": "https://cdn.modrinth.com/data/b9olMQ2D/35b8d8e12957942a99595af49b18f03d98842fd4_96.webp",
+    "downloads": 553568,
+    "version": "1.10.0+mc26.4-fabric",
+    "license": "MIT",
+    "source": "https://github.com/uku3lig/hitrange",
+    "fabric": "hitrange",
+    "authors": [
+     "uku"
+    ],
+    "about": "show a circle around players' feet",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24966426,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ihgwcEHX",
+    "slug": "mace-meme-faah-sfx",
+    "name": "Mace \"Faah\" Sound Effect",
+    "summary": "Play the \"Faah\" meme sound effect when you smash an entity or player with the mace!",
+    "icon": "https://cdn.modrinth.com/data/ihgwcEHX/9138ead6fc0ff994d22005fbdcaae1f5709c842f_96.webp",
+    "downloads": 16229,
+    "version": "1.1.1+26.4-fabric",
+    "license": "MIT",
+    "source": null,
+    "fabric": "macefaahsfx",
+    "authors": [
+     "silverbreezed"
+    ],
+    "about": "Play the \"Faah\" meme sound effect when you smash an entity or player with a mace!",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "Y8uFrUil",
+    "slug": "ukulib",
+    "name": "ukulib",
+    "icon": "https://cdn.modrinth.com/data/Y8uFrUil/3306adc6d3ba21b11bb14f06f00c21cd5f47e506.webp",
+    "version": "2.3.0+26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/ukulib",
+    "fabric": "ukulib",
+    "authors": [
+     "uku"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14727766,
+  "sha256": "eb6b7280aac1d521018ba44320fd4ac87052ac55f5319d079ef218b955d5084f",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-36cd779dc0fba3414723/hitrange-freecam-mace-meme-faah-sfx.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/32ff2e616735b964308eac784d7eeb2cfcac3931/hitrange-freecam-mace-meme-faah-sfx.uncmod"
  }
 ]

@@ -4,11 +4,14 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
+| [HitRange](https://modrinth.com/mod/hitrange) | 1.10.0+mc26.4-fabric | MIT | [source](https://github.com/uku3lig/hitrange) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
+| [Mace "Faah" Sound Effect](https://modrinth.com/mod/mace-meme-faah-sfx) | 1.1.1+26.4-fabric | MIT |  |
+| [ukulib](https://modrinth.com/mod/ukulib) | 2.3.0+26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/ukulib) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Legacy Console Edition Swing Animation](https://modrinth.com/mod/legacy-console-edition-swing-animation) | 1.0.8 | MIT |  |
@@ -116,7 +119,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Automobility: Unofficial Port](https://modrinth.com/mod/automobility-unofficial-port) | 1.3.13+26.4-fabric | MIT | [source](https://git.offchunk.com/Offchunk/automobility-unofficial-port) |
 | [Tier Tagger](https://modrinth.com/mod/tiertagger) | 2.8.0+mc26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/TierTagger) |
 | [Smooth Gui](https://modrinth.com/mod/smooth-gui) | 2.1.2+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/SmoothGui) |
-| [ukulib](https://modrinth.com/mod/ukulib) | 2.3.0+26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/ukulib) |
 | [kennytvs-epic-force-close-loading-screen-mod-for-fabric](https://modrinth.com/mod/forcecloseworldloadingscreen) | 2.3.8 | MIT | [source](https://github.com/kennytv/kennytvs-epic-force-close-loading-screen-mod-for-fabric/) |
 | [Configured Defaults](https://modrinth.com/mod/configured-defaults) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/configureddefaults) |
 | [Redirected](https://modrinth.com/mod/redirected) | 2.0.2+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/txnimc/Redirected) |
@@ -153,7 +155,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Panda's Falling Trees](https://modrinth.com/mod/pandas-falling-trees) | 1.0.1+26.4.1-fabric | GPL-3.0-only | [source](https://github.com/ThePandaOliver/Pandas-Falling-Trees) |
 | [PandaLib](https://modrinth.com/mod/pandalib) | 1.0.1+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/ThePandaOliver/PandaLib) |
 | [Minecraft but Crouching dupes items](https://modrinth.com/mod/minecraft-but-crouching-dupes-items) | 1.3 | MIT |  |
-| [HitRange](https://modrinth.com/mod/hitrange) | 1.10.0+mc26.4-fabric | MIT | [source](https://github.com/uku3lig/hitrange) |
 | [X Ray (no cheats)](https://modrinth.com/mod/x_ray) | 1.1.1 | MIT |  |
 | [PatPat [Mod & Plugin]](https://modrinth.com/mod/patpat) | 1.3.3+26.4+fabric | LGPL-3.0-only | [source](https://github.com/LopyMine/PatPat) |
 | [Heart Indicator](https://modrinth.com/mod/heart-indicator) | 26.4.1 | MIT |  |
