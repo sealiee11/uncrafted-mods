@@ -29678,5 +29678,194 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2d2938728b79e1411063/ore-vein-miner.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2d2938728b79e1411063/ore-vein-miner.2.uncmod"
   ]
+ },
+ {
+  "id": "b0f1bffb1ddd34bed49a",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "VtlA3h1m",
+   "PBs6hru1",
+   "lrcEeONR",
+   "lsOzwrs6",
+   "AzTyvqTN",
+   "ZVKXjiHB",
+   "d5ro3xDs",
+   "k7gLLim8"
+  ],
+  "at": 1798879701568,
+  "seconds": 1216,
+  "mods": [
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56551564,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46365772,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "UVtY3ZAC",
+    "slug": "enchantment-descriptions",
+    "name": "Enchantment Descriptions",
+    "summary": "Provides a way to get enchantment descriptions from enchanted books.",
+    "icon": "https://cdn.modrinth.com/data/UVtY3ZAC/1f857baf3d1f78e40343925176c084838c91a891_96.webp",
+    "downloads": 42318082,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/Enchantment-Descriptions",
+    "fabric": "enchdesc",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Adds descriptions of enchantment effects to their descriptions.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions",
+    "issues": "https://github.com/Darkhax-Minecraft/Enchantment-Descriptions/issues",
+    "needs": []
+   },
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26176849,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ydZic5r4",
+    "slug": "smooth-swapping",
+    "name": "Smooth Swapping",
+    "summary": "Moves items smoothly in inventories",
+    "icon": "https://cdn.modrinth.com/data/ydZic5r4/2d949628d59149ec28c08f50f61d2984dd81ecbb_96.webp",
+    "downloads": 9550181,
+    "version": "2.0.0+fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Schauweg/Smooth-Swapping",
+    "fabric": "smooth_swapping",
+    "authors": [
+     "Schauweg",
+     "Riflusso"
+    ],
+    "about": "Animates item swapping inside Inventories",
+    "page": "",
+    "issues": "https://github.com/Schauweg/Smooth-Swapping/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "j6yrZogB",
+    "slug": "smooth-gui",
+    "name": "Smooth Gui",
+    "summary": "Makes menu screens open with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/j6yrZogB/513135473a86464be6f7e3f1218942f142698545_96.webp",
+    "downloads": 3366073,
+    "version": "2.1.2+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/SmoothGui",
+    "fabric": "smoothgui",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to gui opening and hotbar.",
+    "page": "https://modrinth.com/mod/smooth-gui",
+    "issues": "https://github.com/Ezzenix/SmoothGui/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   },
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.2+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 1,
+  "room": 59,
+  "size": 23077358,
+  "sha256": "eaae0e04dcf4819997f05eff2298d43589d45ac7858f0ea1ee5e72acc39e5057",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b0f1bffb1ddd34bed49a/chat-heads-clumps-enchantment-descriptions-chatanimation-smooth-swapping-smooth-.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b0f1bffb1ddd34bed49a/chat-heads-clumps-enchantment-descriptions-chatanimation-smooth-swapping-smooth-.2.uncmod"
+  ]
  }
 ]
