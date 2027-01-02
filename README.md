@@ -4,6 +4,11 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | 1.1.7+26.4.1-fabric | MIT | [source](https://github.com/TelepathicGrunt/StructureLayoutOptimizer) |
+| [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
+| [Async Hotbars](https://modrinth.com/mod/hotbar-lag-fixer) | 1.1.1 | GPL-3.0-only | [source](https://github.com/xpncvr/hotbar-lag-fixer) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Resourceful Config](https://modrinth.com/mod/resourceful-config) | 7.0.0 | MIT | [source](https://github.com/Team-Resourceful/Resourceful-Config) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Krypton](https://modrinth.com/mod/krypton) | 0.3.3 | LGPL-3.0-only | [source](https://github.com/astei/krypton) |
@@ -13,7 +18,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [InvMove](https://modrinth.com/mod/invmove) | 0.9.6+26.3-fabric | LGPL-3.0-only | [source](https://github.com/PieKing1215/InvMove) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [HitRange](https://modrinth.com/mod/hitrange) | 1.10.0+mc26.4-fabric | MIT | [source](https://github.com/uku3lig/hitrange) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.2+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
@@ -43,7 +47,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Input Optimizer](https://modrinth.com/mod/inputoptimizer) | 1.3.0-mc26.4.1 | LGPL-3.0-only | [source](https://github.com/Kemmlow/inputoptimizer/) |
 | [Elytra Pitch](https://modrinth.com/mod/elytrapitch) | 1.4.6+26.4 | MIT | [source](https://github.com/kennethsible/elytrapitch) |
 | [Cinder (Particle Culling)](https://modrinth.com/mod/cinder-justelias) | 1.2.7 | MIT | [source](https://github.com/ItzjustElias/cinder) |
-| [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
 | [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
 | [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
 | [Searchables](https://modrinth.com/mod/searchables) | 1.0.1 | MIT | [source](https://github.com/jaredlll08/searchables) |
@@ -142,12 +145,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Glow Trims](https://modrinth.com/mod/glow-trims) | 1.1 | MIT | [source](https://github.com/T0RNATO/glow-trims) |
 | [Drop's Flashlight](https://modrinth.com/mod/drops-flashlight) | fabric-26.4-v1.0.3 | GPL-3.0-only | [source](https://github.com/DropOfAWater/drops-flashlight) |
 | [Skyboxify](https://modrinth.com/mod/skyboxify) | 3.6.3 | GPL-3.0-only | [source](https://github.com/Nostalgica-Reverie/Skyboxify/) |
-| [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | 1.1.7+26.4.1-fabric | MIT | [source](https://github.com/TelepathicGrunt/StructureLayoutOptimizer) |
 | [Gnetum](https://modrinth.com/mod/gnetum) | 4.8.0+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/decce6/Gnetum) |
 | [Animatica Refabricated](https://modrinth.com/mod/animaticarefabricated) | 0.8.0+beta.1+26.4-fabric | LGPL-3.0-only | [source](https://github.com/coredex-source/AnimaticaRefabricated) |
 | [No Chat Restrictions](https://modrinth.com/mod/no-chat-restrictions) | Fabric-MC26.4-v1.5.0 | WTFPL | [source](https://github.com/Aizistral-Studios/No-Chat-Restrictions) |
 | [ItemPhysic Lite](https://modrinth.com/mod/itemphysic-lite) | 1.6.13 | LGPL-2.1-only | [source](https://github.com/CreativeMD/ItemPhysicLite) |
-| [Resourceful Config](https://modrinth.com/mod/resourceful-config) | 7.0.0 | MIT | [source](https://github.com/Team-Resourceful/Resourceful-Config) |
 | [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.7.1+26.4.fabric | MIT | [source](https://github.com/squeeglii/BridgingMod) |
 | [More Chat History](https://modrinth.com/mod/morechathistory) | 2.0.0 | CC0-1.0 | [source](https://github.com/JackFredMods/MoreChatHistory) |
 | [Paginated Advancements & Custom Frames](https://modrinth.com/mod/paginatedadvancements) | 2.9.0+26.4 | MIT | [source](https://github.com/DaFuqs/PaginatedAdvancements) |

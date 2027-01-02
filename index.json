@@ -30587,5 +30587,116 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0d568d47758c0cf2311b/mouse-tweaks-chat-heads-krypton-clumps-optigui-freecam-invmove-smooth-swapping-h.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0d568d47758c0cf2311b/mouse-tweaks-chat-heads-krypton-clumps-optigui-freecam-invmove-smooth-swapping-h.2.uncmod"
   ]
+ },
+ {
+  "id": "1d56d5ccb89050a0bbfb",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "LMoUD09i",
+   "PBs6hru1",
+   "wgWQV1e7",
+   "2rMo4j05",
+   "dEeROMbu"
+  ],
+  "at": 1798883803358,
+  "seconds": 586,
+  "mods": [
+   {
+    "project": "ayPU0OHc",
+    "slug": "structure-layout-optimizer",
+    "name": "Structure Layout Optimizer",
+    "summary": "Attempts to optimize the generation of Jigsaw Structures and NBT pieces",
+    "icon": "https://cdn.modrinth.com/data/ayPU0OHc/0e99f63cf0ba0080df6c35ca50731a849a9decbb_96.webp",
+    "downloads": 10239956,
+    "version": "1.1.7+26.4.1-fabric",
+    "license": "MIT",
+    "source": "https://github.com/TelepathicGrunt/StructureLayoutOptimizer",
+    "fabric": "structure_layout_optimizer",
+    "authors": [
+     "TelepathicGrunt"
+    ],
+    "about": "An attempt at optimizing jigsaw generation",
+    "page": "https://www.curseforge.com/projects/1087831",
+    "issues": "https://github.com/TelepathicGrunt/StructureLayoutOptimizer/issues",
+    "needs": []
+   },
+   {
+    "project": "5eVpQJSP",
+    "slug": "fastserverpings",
+    "name": "Fast Server Pings",
+    "summary": "Rewritten server ping pipeline using optimized Netty I/O, along with SWR caching.",
+    "icon": "https://cdn.modrinth.com/data/5eVpQJSP/160b7a2f9e98b7790bdbb2c5181b28024e54694c_96.webp",
+    "downloads": 1482939,
+    "version": "1.1.6+26.4",
+    "license": "MIT",
+    "source": "https://github.com/vansencool/FastServerPings",
+    "fabric": "fastserverpings",
+    "authors": [
+     "vansen"
+    ],
+    "about": "Rewritten server ping pipeline using optimized Netty I/O, reduced overhead, and SWR caching for faster server lists on Fabric.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "rrWdhjP0",
+    "slug": "hotbar-lag-fixer",
+    "name": "Async Hotbars",
+    "summary": "Minecraft mod that reduces brief hotbar lag by handling large item data asynchronously, preventing client freezes when saving or opening the creative saved item hotbar. Fixes freeze stutter when saving hotbars.",
+    "icon": "https://cdn.modrinth.com/data/rrWdhjP0/ac4fbc6907e77a0b2c2d9e3d5fedf1b5673ae4b3.webp",
+    "downloads": 35104,
+    "version": "1.1.1",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/xpncvr/hotbar-lag-fixer",
+    "fabric": "hotbarlagfixer",
+    "authors": [
+     "xpncvr"
+    ],
+    "about": "This mod fixes the brief freeze of your game when saving to or loading a large hotbar file",
+    "page": "https://github.com/xpncvr/hotbar-lag-fixer",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "M1953qlQ",
+    "slug": "resourceful-config",
+    "name": "Resourceful Config",
+    "icon": "https://cdn.modrinth.com/data/M1953qlQ/cadcab644905f7e9ee92220d29f5c27113eb167b_96.webp",
+    "version": "7.0.0",
+    "license": "MIT",
+    "source": "https://github.com/Team-Resourceful/Resourceful-Config",
+    "fabric": "resourcefulconfig",
+    "authors": [
+     "ThatGravyBoat"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 5,
+  "room": 59,
+  "size": 23041199,
+  "sha256": "7c9e1f053c3130bc3fcd9c6a79282fddfc54ad467ce7fb34899f1b4a56873181",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1d56d5ccb89050a0bbfb/structure-layout-optimizer-fastserverpings-hotbar-lag-fixer.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1d56d5ccb89050a0bbfb/structure-layout-optimizer-fastserverpings-hotbar-lag-fixer.2.uncmod"
+  ]
  }
 ]
