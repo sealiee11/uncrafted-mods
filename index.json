@@ -34872,5 +34872,88 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c3ed602a2bd82f195085/titanium-budgetgamer1503-optimal-aim.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/2bf90a4dd8de678bb112b2c3de9e8180cfedc43c/titanium-budgetgamer1503-optimal-aim.uncmod"
+ },
+ {
+  "id": "b724b113798ec3eecfa1",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pJOLoIYV",
+   "m3XFVcWH",
+   "PBs6hru1",
+   "l7g01Nk8"
+  ],
+  "at": 1798906229596,
+  "seconds": 894,
+  "mods": [
+   {
+    "project": "9hx3AbJM",
+    "slug": "easy-magic",
+    "name": "Easy Magic",
+    "summary": "Enchanting tables as they always should have been! Items stay after closing, and easy re-rolls.",
+    "icon": "https://cdn.modrinth.com/data/9hx3AbJM/5387d7206ba13438d088d127845d255c1a79b9c2_96.webp",
+    "downloads": 15254325,
+    "version": "26.4.1",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/easymagic",
+    "fabric": "easymagic",
+    "authors": [
+     "Fuzs"
+    ],
+    "about": "Enchanting tables as they always should have been! Items stay after closing, and easy re-rolls.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/easy-magic",
+    "issues": "https://github.com/Fuzss/easy-magic/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "QAGBst4M",
+    "slug": "puzzles-lib",
+    "name": "Puzzles Lib",
+    "icon": "https://cdn.modrinth.com/data/QAGBst4M/c78216c61f65b6ce82593e4e92e9c358402bb524_96.webp",
+    "version": "26.4.6",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/puzzleslib",
+    "fabric": "puzzleslib",
+    "authors": [
+     "Fuzs"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 24113067,
+  "sha256": "55c28a054d07f49dfc2c39f2e548bcb5d9fd0de2cfed8dcb41198a828ab52368",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b724b113798ec3eecfa1/easy-magic.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b724b113798ec3eecfa1/easy-magic.2.uncmod"
+  ]
  }
 ]
