@@ -26856,5 +26856,65 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3172011ee9a3c27e49f8/freecam-durability-viewer-updated.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c43b5bb77309d9da9d5f9b77ec2fefab5f77b87f/freecam-durability-viewer-updated.uncmod"
+ },
+ {
+  "id": "19c6ff636019059dbe61",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "iAxK81AW",
+   "hUMv6DYO",
+   "PBs6hru1",
+   "only:WnbN2C6I"
+  ],
+  "at": 1798866647158,
+  "seconds": 767,
+  "mods": [
+   {
+    "project": "WnbN2C6I",
+    "slug": "durability-viewer-updated",
+    "name": "Durability Viewer Updated",
+    "summary": "Armor and Tool durability HUD",
+    "icon": "https://cdn.modrinth.com/data/WnbN2C6I/6880399a26205ab2d69c5aa55a6a74af7bcc8412.webp",
+    "downloads": 724644,
+    "version": "26.4.1-1.14.0",
+    "license": "MIT",
+    "source": "https://github.com/fantahund/DurabilityViewer",
+    "fabric": "durabilityviewer",
+    "authors": [
+     "Giselbaer",
+     "fanta"
+    ],
+    "about": "Shows various things about the game:\n- the remaining/missing durability on your armor and tools\n- the amount of arrows in your inventory when you're wielding a bow\n- the number of empty inventory slots\n- timeouts for status effects",
+    "page": "https://modrinth.com/mod/durability-viewer-updated",
+    "issues": "https://github.com/fantahund/DurabilityViewer/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "only": "3172011ee9a3c27e49f8",
+  "size": 13973380,
+  "sha256": "b3340e911ad8b120c3b2a14b0ebd85e482c7722cfde5272218a6c862f05c0b15",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-19c6ff636019059dbe61/durability-viewer-updated.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/3289d3df1ff7193e5f2da9dabc2ee8953bffd83b/durability-viewer-updated.uncmod"
  }
 ]
