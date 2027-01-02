@@ -12,33 +12,37 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Ping Wheel](https://modrinth.com/mod/ping-wheel) | 1.13.1 | MIT | [source](https://github.com/LukenSkyne/Minecraft-Ping-Wheel) |
 | [Player Health Indicators Unofficial](https://modrinth.com/mod/player-health-indicators-unofficial) | 1.1.1 | MIT | [source](https://github.com/Gaider10/PlayerHealthIndicators) |
 | [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
+| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
+| [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
+| [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
+| [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
+| [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
+| [Roughly Enough Items (REI)](https://modrinth.com/mod/rei) | 26.4.827+fabric | MIT | [source](https://github.com/shedaniel/RoughlyEnoughItems) |
+| [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
+| [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
+| [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
+| [Searchables](https://modrinth.com/mod/searchables) | 1.0.1 | MIT | [source](https://github.com/jaredlll08/searchables) |
+| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
+| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
+| [Architectury API](https://modrinth.com/mod/architectury-api) | 23.3.7+fabric | LGPL-3.0-only | [source](https://github.com/architectury/architectury) |
 | [Emerald Equipment](https://modrinth.com/mod/emerald-equipment) | 2.3.0 | MIT |  |
 | [Easy Magic](https://modrinth.com/mod/easy-magic) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/easymagic) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Optimal Aim](https://modrinth.com/mod/optimal-aim) | 1.1.7 | Apache-2.0 | [source](https://github.com/sootysplash/optimal-aim) |
-| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Particle Rain](https://modrinth.com/mod/particle-rain) | v4.0.5+26.4-fabric | MIT | [source](https://github.com/PigCart/particle-rain) |
-| [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [Tier Checker](https://modrinth.com/mod/tier-checker) | 1.3.1+26.4.1-fabric | MIT | [source](https://github.com/pog5/TierChecker) |
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.9.12+26.4-fabric | LGPL-3.0-or-later | [source](https://github.com/isXander/YetAnotherConfigLib) |
 | [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
-| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
-| [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [In Game Calculator](https://modrinth.com/mod/in-game-calculator) | 1.2.0 | CC0-1.0 |  |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Auto Totem](https://modrinth.com/mod/autototemmod) | 2.1.1 | MIT | [source](https://github.com/MrLan112/Auto-Totem) |
-| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
-| [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
 | [Tree Vein Miner](https://modrinth.com/mod/tree-vein-miner) | 26.4+mod | AGPL-3.0-only |  |
 | [Command Keys](https://modrinth.com/mod/commandkeys) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/CommandKeys/) |
 | [Time Controller](https://modrinth.com/mod/time-controller) | 1.1.0+26.4.1 | Apache-2.0 | [source](https://github.com/xhyrom/timecontrol) |
 | [Lynx Superpowers](https://modrinth.com/mod/lynx-superpowers) | 1.0.0 | MIT |  |
 | [Gravity Changer Unofficial Port](https://modrinth.com/mod/gravity-changer-unofficial-port) | 1.5.4-beta.1-mc26.4 | MIT | [source](https://github.com/NightEpiphany/gravity-changer-1.21.1) |
-| [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
-| [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
-| [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
 | [Skyboxify](https://modrinth.com/mod/skyboxify) | 3.6.3 | GPL-3.0-only | [source](https://github.com/Nostalgica-Reverie/Skyboxify/) |
 | [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | 1.1.7+26.4.1-fabric | MIT | [source](https://github.com/TelepathicGrunt/StructureLayoutOptimizer) |
 | [Status Effect Bars](https://modrinth.com/mod/status-effect-bars) | 1.0.13 | LGPL-3.0-only | [source](https://github.com/A5b84/status-effect-bars) |
@@ -46,7 +50,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [No Chat Restrictions](https://modrinth.com/mod/no-chat-restrictions) | Fabric-MC26.4-v1.5.0 | WTFPL | [source](https://github.com/Aizistral-Studios/No-Chat-Restrictions) |
 | [Detail Armor Bar Reconstructed](https://modrinth.com/mod/detail-armor-bar-reconstructed) | 5.5.0-26.4.1-fabric | MIT | [source](https://github.com/coredex-source/DetailArmorBarReconstructed) |
 | [ItemPhysic Lite](https://modrinth.com/mod/itemphysic-lite) | 1.6.13 | LGPL-2.1-only | [source](https://github.com/CreativeMD/ItemPhysicLite) |
-| [Searchables](https://modrinth.com/mod/searchables) | 1.0.1 | MIT | [source](https://github.com/jaredlll08/searchables) |
 | [Resourceful Config](https://modrinth.com/mod/resourceful-config) | 7.0.0 | MIT | [source](https://github.com/Team-Resourceful/Resourceful-Config) |
 | [EclipseUI](https://modrinth.com/mod/eclipseui) | 1.1.1+mc26.4.1-fabric | MIT | [source](https://github.com/coredex-source/EclipseUI) |
 | [CreativeCore](https://modrinth.com/mod/creativecore) | 2.14.28 | LGPL-3.0-only | [source](https://github.com/CreativeMD/CreativeCore) |
@@ -59,7 +62,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Better Nether Map](https://modrinth.com/mod/better-nether-map) | 4.3.0+26.1 | MIT | [source](https://github.com/Jummit/better-nether-map) |
 | [WaveyElytra](https://modrinth.com/mod/waveyelytra) | 1.0.1+26.4 | MIT | [source](https://github.com/EnotikSergo/waveyelytra) |
 | [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
-| [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
@@ -172,7 +174,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Cut Through](https://modrinth.com/mod/cut-through) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/cutthrough) |
 | [Dupe Fix](https://modrinth.com/mod/dupefix) | 1.1.4+26.4.1 | CC0-1.0 | [source](https://github.com/TreeOfSelf/PandaAntiDupe/) |
 | [Beautify: Refabricated](https://modrinth.com/mod/beautify-refabricated) | 3.7.6-fabric+26.4.1 | MIT | [source](https://github.com/Suel-ki/beautify-stonecutter) |
-| [Roughly Enough Items (REI)](https://modrinth.com/mod/rei) | 26.4.827+fabric | MIT | [source](https://github.com/shedaniel/RoughlyEnoughItems) |
 | [Architectury API](https://modrinth.com/mod/architectury-api) | 23.3.6+fabric | LGPL-3.0-only | [source](https://github.com/architectury/architectury) |
 | [Crystal Macro Mod](https://modrinth.com/mod/crystal-macro) | 2.0.0-port+26.4 | MIT |  |
 | [Bedrock Bridging](https://modrinth.com/mod/bedrock-bridging) | 1.2+mod | MIT | [source](https://github.com/sniffercraft34/Bedrock-Bridging) |

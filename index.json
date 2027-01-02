@@ -35137,6 +35137,361 @@
   ]
  },
  {
+  "id": "3665c178b5af49a2d01e",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "8CDZT4bq",
+   "VtlA3h1m",
+   "FIckfIc3",
+   "JlOaVcRt",
+   "ttRU5elY",
+   "niRl5TE1",
+   "5gm6MHc3",
+   "xV4m3YdH",
+   "FFM7lJli",
+   "ik2xZAsr",
+   "iAxK81AW",
+   "AzTyvqTN",
+   "wJCR4LOO",
+   "lsOzwrs6",
+   "k4hDkApQ",
+   "3vL3AIxh"
+  ],
+  "at": 1798906842571,
+  "seconds": 1990,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69633590,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56582202,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46396208,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "QwxR6Gcd",
+    "slug": "debugify",
+    "name": "Debugify",
+    "summary": "Fixes Minecraft bugs found on the bug tracker",
+    "icon": "https://cdn.modrinth.com/data/QwxR6Gcd/d16ec025a7f2d9908248bb4d1477e3e624a2f17f_96.webp",
+    "downloads": 42671540,
+    "version": "26.4.1.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/isXander/Debugify/",
+    "fabric": "debugify",
+    "authors": [
+     "isXander"
+    ],
+    "about": "Fixes Minecraft bugs found on the bug tracker\nCredits:\nj-Tai's TieFix - Code used licensed under LGPLv3\n         FlashyReese's Sodium Extra - Code used licensed under LGPLv3\n         Ampflower's 2x2 Surrounded Saplings Fix - Code used licensed under Zlib\n         NoahvdAa's Thorium - Code used licensed under LGPLv3\n         Moulberry's MoulberryTweaks - Code used licensed under MIT",
+    "page": "https://github.com/isXander/Debugify",
+    "issues": "https://github.com/isXander/Debugify/issues",
+    "needs": []
+   },
+   {
+    "project": "xv94TkTM",
+    "slug": "controlling",
+    "name": "Controlling",
+    "summary": "Adds a search bar to the Key-Bindings menu",
+    "icon": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp",
+    "downloads": 46010589,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Controlling",
+    "fabric": "controlling",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Adds the ability to search for keybinds using their name in the KeyBinding menu, this allows players to easily find a key binding in the menu.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/controlling",
+    "issues": "https://github.com/jaredlll08/controlling/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "JuksLGBQ",
+    "slug": "optigui",
+    "name": "OptiGUI",
+    "summary": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp",
+    "downloads": 29646824,
+    "version": "2.3.0-beta.11+26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/opekope2/OptiGUI",
+    "fabric": "optigui",
+    "authors": [
+     "opekope2"
+    ],
+    "about": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "page": "https://opekope2.dev/OptiGUI",
+    "issues": "https://github.com/opekope2/OptiGUI/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "nfn13YXA",
+    "slug": "rei",
+    "name": "Roughly Enough Items (REI)",
+    "summary": "Clean and Customizable. Alternative to Just Enough Items/JEI.",
+    "icon": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp",
+    "downloads": 28497759,
+    "version": "26.4.827+fabric",
+    "license": "MIT",
+    "source": "https://github.com/shedaniel/RoughlyEnoughItems",
+    "fabric": "roughlyenoughitems",
+    "authors": [
+     "shedaniel"
+    ],
+    "about": "Clean and Customizable.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items",
+    "issues": "https://github.com/shedaniel/RoughlyEnoughItems/issues",
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24990988,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26188775,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "lOOpEntO",
+    "slug": "attributefix",
+    "name": "AttributeFix",
+    "summary": "Removes arbitrary limits on Minecraft's attribute system. Fixes MANY mods!",
+    "icon": "https://cdn.modrinth.com/data/lOOpEntO/68a2de475417c87817e11f49beaa903e4774ca20_96.webp",
+    "downloads": 24589334,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/AttributeFix",
+    "fabric": "attributefix",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Extends the maximum attribute ranges to allow for higher values.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/attributefix",
+    "issues": "https://github.com/Darkhax-Minecraft/AttributeFix/issues",
+    "needs": []
+   },
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23267504,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "summary": "Take full control over your vanilla game",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "downloads": 12568563,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ],
+    "about": "Carpet made out of fabric",
+    "page": "https://github.com/gnembon/fabric-carpet",
+    "issues": "https://github.com/gnembon/fabric-carpet/issues",
+    "needs": [],
+    "fixed": true
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "fuuu3xnx",
+    "slug": "searchables",
+    "name": "Searchables",
+    "icon": "https://cdn.modrinth.com/data/fuuu3xnx/206971d54b37b30a2e728b1c194f7f096963d05a_96.webp",
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/searchables",
+    "fabric": "searchables",
+    "authors": [
+     "Jaredlll08"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "lhGA9TYQ",
+    "slug": "architectury-api",
+    "name": "Architectury API",
+    "icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+    "version": "23.3.7+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/architectury/architectury",
+    "fabric": "architectury",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 4,
+  "room": 59,
+  "size": 31648973,
+  "sha256": "a9cf48b98698a75db40cdabcef8acc2257a151af9557982f1a59ff260cf948fd",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3665c178b5af49a2d01e/mouse-tweaks-chat-heads-clumps-debugify-controlling-optigui-rei-freecam-chatanim.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3665c178b5af49a2d01e/mouse-tweaks-chat-heads-clumps-debugify-controlling-optigui-rei-freecam-chatanim.2.uncmod"
+  ]
+ },
+ {
   "id": "a5c9714ed33a42c210be",
   "base": "949c34240cb11e44",
   "versions": [
