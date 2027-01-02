@@ -26918,6 +26918,308 @@
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/3289d3df1ff7193e5f2da9dabc2ee8953bffd83b/durability-viewer-updated.uncmod"
  },
  {
+  "id": "6085936a8d86ea891dcb",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8NK9x1R9",
+   "5gm6MHc3",
+   "PBs6hru1",
+   "p2BbfNB8",
+   "pzdze2tj",
+   "8CDZT4bq",
+   "VtlA3h1m",
+   "AzTyvqTN",
+   "iAxK81AW",
+   "k4hDkApQ",
+   "Mp8k1wXt",
+   "DCkXnx6u",
+   "XgwNNyXi",
+   "WzH0lEPZ"
+  ],
+  "at": 1798867162967,
+  "seconds": 1494,
+  "mods": [
+   {
+    "project": "OhduvhIc",
+    "slug": "veinminer",
+    "name": "VeinMiner",
+    "summary": "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative",
+    "icon": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
+    "downloads": 120669123,
+    "version": "2.14.1",
+    "license": "AGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ],
+    "about": "Mine the whole vein at the same time with a single block break",
+    "page": "https://modrinth.com/mod/veinminer",
+    "issues": "https://dc.mutils.net/",
+    "needs": []
+   },
+   {
+    "project": "dxa0Bm8m",
+    "slug": "veinminer-client",
+    "name": "VeinMiner Hotkey",
+    "summary": "Veinminer Addon - Use a hotkey to veinmine with a dynamic crosshair & block highlighting",
+    "icon": "https://cdn.modrinth.com/data/dxa0Bm8m/3cfaaf9dcd74090bf78a03650ee43bf864d21ea5_96.webp",
+    "downloads": 91096102,
+    "version": "2.14.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer_client",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ],
+    "about": "Client addon for Veinminer to add a hotkey and veinmining preview",
+    "page": "https://modrinth.com/mod/veinminer",
+    "issues": "https://dc.mutils.net/",
+    "clientOnly": true,
+    "needs": [
+     "veinminer"
+    ]
+   },
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69593379,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56552262,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46367277,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26177465,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24978824,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23257737,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Hyjm2AuJ",
+    "slug": "autototemmod",
+    "name": "Auto Totem",
+    "summary": "Automatically moves a Totem of Undying from your inventory to your offhand. Toggled on/off via a hotkey (default: O, For 26.2+ = J). Settings menu (key B or via Mod Menu): statistics HUD and totem usage notification HUD. PvP helper. QoL. Fabric",
+    "icon": "https://cdn.modrinth.com/data/Hyjm2AuJ/fdfac48575fcb0e5a4fedf2edd90fdcecae71359_96.webp",
+    "downloads": 55701,
+    "version": "2.1.1",
+    "license": "MIT",
+    "source": "https://github.com/MrLan112/Auto-Totem",
+    "fabric": "autototem",
+    "authors": [
+     "Mr_Lan123"
+    ],
+    "about": "Puts a Totem of Undying into your offhand for you. Optional health threshold, delay, stats HUD and a custom pop sound. Toggle with J, settings on B or in Mod Menu. Supports Minecraft 26.4-26.4.1.",
+    "page": "https://modrinth.com/mod/autototemmod",
+    "issues": "https://github.com/MrLan112/Auto-Totem/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "x02cBj9Y",
+    "slug": "status-effect-bars",
+    "name": "Status Effect Bars",
+    "summary": "Adds customizable bars to the status effects overlay to show the remaining duration of effects.",
+    "icon": "https://cdn.modrinth.com/data/x02cBj9Y/7ee93fac37512f4f04aa82f15deada7b2ca9269f.png",
+    "downloads": 8806858,
+    "version": "1.0.13",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/A5b84/status-effect-bars",
+    "fabric": "status-effect-bars",
+    "authors": [
+     "A5b84"
+    ],
+    "about": "Adds small customizable bars to the status effects overlay and in the inventory to show the remaining duration of effects.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/status-effect-bars",
+    "issues": "https://github.com/A5b84/status-effect-bars/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "UR0ocuEt",
+    "slug": "nbt-autocomplete",
+    "name": "NBT Autocomplete",
+    "summary": "Adds suggestions for NBT tags in commands",
+    "icon": "https://cdn.modrinth.com/data/UR0ocuEt/3114a4cea537fed3e2d86156b555a5b3d7bdd5ca.png",
+    "downloads": 2312161,
+    "version": "2.1-fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/mt1006/mc-nbtac-mod",
+    "fabric": "nbtac",
+    "authors": [
+     "mt1006"
+    ],
+    "about": "Adds suggestions for NBT tags.",
+    "page": "https://modrinth.com/mod/nbt-autocomplete",
+    "issues": "https://github.com/mt1006/mc-nbtac-mod/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XIIGRXeq",
+    "slug": "nbt-copy",
+    "name": "NBT Copy",
+    "summary": "Adds copy button for the \"/data get\" command output",
+    "icon": "https://cdn.modrinth.com/data/XIIGRXeq/3a922be8a8af3b255ee2e57160d7bb3287168df6.png",
+    "downloads": 120191,
+    "version": "1.0.5-fabric-26.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://codeberg.org/mt1006/mc-metalfences-mod",
+    "fabric": "nbtcopy",
+    "authors": [
+     "mt1006"
+    ],
+    "about": "Adds copy button for the \"/data get\" command output.",
+    "page": "https://modrinth.com/mod/nbt-copy",
+    "issues": "https://github.com/mt1006/mc-nbtcopy-mod/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 24907867,
+  "sha256": "903d3727ed3f5acf13763178b16f6ba8e8b00b444925a19ace156cf496971ef2",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6085936a8d86ea891dcb/veinminer-veinminer-client-mouse-tweaks-chat-heads-clumps-chatanimation-freecam-.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6085936a8d86ea891dcb/veinminer-veinminer-client-mouse-tweaks-chat-heads-clumps-chatanimation-freecam-.2.uncmod"
+  ]
+ },
+ {
   "id": "3d6c249f0f8c6d436607",
   "base": "949c34240cb11e44",
   "versions": [
