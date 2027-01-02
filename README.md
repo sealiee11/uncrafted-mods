@@ -4,8 +4,14 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Emerald Equipment](https://modrinth.com/mod/emerald-equipment) | 2.3.0 | MIT |  |
+| [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
+| [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
+| [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
+| [Ping Wheel](https://modrinth.com/mod/ping-wheel) | 1.13.1 | MIT | [source](https://github.com/LukenSkyne/Minecraft-Ping-Wheel) |
+| [Player Health Indicators Unofficial](https://modrinth.com/mod/player-health-indicators-unofficial) | 1.1.1 | MIT | [source](https://github.com/Gaider10/PlayerHealthIndicators) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
+| [Emerald Equipment](https://modrinth.com/mod/emerald-equipment) | 2.3.0 | MIT |  |
 | [Easy Magic](https://modrinth.com/mod/easy-magic) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/easymagic) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
@@ -55,10 +61,8 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
-| [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
-| [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [More Chat History](https://modrinth.com/mod/morechathistory) | 2.0.0 | CC0-1.0 | [source](https://github.com/JackFredMods/MoreChatHistory) |
 | [kennytvs-epic-force-close-loading-screen-mod-for-fabric](https://modrinth.com/mod/forcecloseworldloadingscreen) | 2.3.8 | MIT | [source](https://github.com/kennytv/kennytvs-epic-force-close-loading-screen-mod-for-fabric/) |
 | [Centered Crosshair](https://modrinth.com/mod/centered-crosshair) | 1.7.0 | MIT | [source](https://github.com/JustAlittleWolf/centered-crosshair) |
@@ -66,7 +70,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Auto Reconnect Reforged](https://modrinth.com/mod/autoreconnectrf) | 3.104.0+26.3 | LGPL-3.0-only | [source](https://github.com/TerminalMC/AutoReconnect) |
 | [Trigger Sit](https://modrinth.com/mod/trigger-sit) | 1.0.28 | MIT |  |
 | [Show My Maps](https://modrinth.com/mod/show-my-maps) | 1.4.2+26.4.1 | MIT | [source](https://github.com/DragonX1901/show-my-maps) |
-| [Player Health Indicators Unofficial](https://modrinth.com/mod/player-health-indicators-unofficial) | 1.1.1 | MIT | [source](https://github.com/Gaider10/PlayerHealthIndicators) |
 | [Armor Durability Indicator](https://modrinth.com/mod/armor-durability-indicator) | 26.4-26.4.1 | MIT |  |
 | [Munch](https://modrinth.com/mod/munch) | 1.0.6+fabric-mc26.4 | MIT |  |
 | [AutoTotem](https://modrinth.com/mod/auto-totem-replace) | 1.0.0 | GPL-3.0-only | [source](https://github.com/tranarchy/utility-mods) |
@@ -79,12 +82,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [NBT Peek](https://modrinth.com/mod/nbtpeek) | 1.3.0 | MIT | [source](https://github.com/flyingfinger1/NBTPeek) |
 | [UUID Command](https://modrinth.com/mod/uuid-command) | 0.2.0-26.4 | LGPL-3.0-only | [source](https://github.com/eclipseisoffline/uuidcommand) |
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |
-| [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [Tooltip Scroll](https://modrinth.com/mod/tooltip-scroll) | 1.6.0+26.4 | MIT | [source](https://github.com/Provismet/Tooltip-Scroll-Fabric) |
 | [Cerulean](https://modrinth.com/mod/cerulean-advancements) | 2.0.1+26.4.1-fabric | GPL-3.0-only | [source](https://github.com/txnimc/Cerulean) |
 | [Tier Tagger](https://modrinth.com/mod/tiertagger) | 2.8.0+mc26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/TierTagger) |
-| [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.2+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
 | [ukulib](https://modrinth.com/mod/ukulib) | 2.3.0+26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/ukulib) |
 | [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |

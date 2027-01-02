@@ -35135,5 +35135,156 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cbf3f3b2c155b643f19a/emerald-equipment.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cbf3f3b2c155b643f19a/emerald-equipment.2.uncmod"
   ]
+ },
+ {
+  "id": "a5c9714ed33a42c210be",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "VtlA3h1m",
+   "PBs6hru1",
+   "AzTyvqTN",
+   "wJCR4LOO",
+   "lsOzwrs6",
+   "SeRyrq5v",
+   "qOsXcXDx"
+  ],
+  "at": 1798907289653,
+  "seconds": 711,
+  "mods": [
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46387674,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26185183,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "lOOpEntO",
+    "slug": "attributefix",
+    "name": "AttributeFix",
+    "summary": "Removes arbitrary limits on Minecraft's attribute system. Fixes MANY mods!",
+    "icon": "https://cdn.modrinth.com/data/lOOpEntO/68a2de475417c87817e11f49beaa903e4774ca20_96.webp",
+    "downloads": 24583963,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/AttributeFix",
+    "fabric": "attributefix",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Extends the maximum attribute ranges to allow for higher values.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/attributefix",
+    "issues": "https://github.com/Darkhax-Minecraft/AttributeFix/issues",
+    "needs": []
+   },
+   {
+    "project": "QQXAdCzh",
+    "slug": "ping-wheel",
+    "name": "Ping Wheel",
+    "summary": "Allows players to temporarily mark locations and entities",
+    "icon": "https://cdn.modrinth.com/data/QQXAdCzh/6d15088ddd1e07abcba1a2e796d1f9c7a3138b1d_96.webp",
+    "downloads": 15694480,
+    "version": "1.13.1",
+    "license": "MIT",
+    "source": "https://github.com/LukenSkyne/Minecraft-Ping-Wheel",
+    "fabric": "pingwheel",
+    "authors": [
+     "Luken"
+    ],
+    "about": "Mark locations similar to the ping mechanism found in modern co-op multiplayer games.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/ping-wheel",
+    "issues": "https://github.com/LukenSkyne/Minecraft-Ping-Wheel/issues",
+    "needs": []
+   },
+   {
+    "project": "qSi8eOwr",
+    "slug": "player-health-indicators-unofficial",
+    "name": "Player Health Indicators Unofficial",
+    "summary": "Displays a health bar above players",
+    "icon": "https://cdn.modrinth.com/data/qSi8eOwr/77f8ff5f133de0ef6570d1eabd6ca103194b1a91_96.webp",
+    "downloads": 108801,
+    "version": "1.1.1",
+    "license": "MIT",
+    "source": "https://github.com/Gaider10/PlayerHealthIndicators",
+    "fabric": "healthindicators",
+    "authors": [
+     "Gaider10"
+    ],
+    "about": "Displays a health bar above players.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23054492,
+  "sha256": "1b7275d3c78e86221f607e34546e0f06201dbf922f4d17fe63a3451fefed7344",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a5c9714ed33a42c210be/clumps-chatanimation-attributefix-ping-wheel-player-health-indicators-unofficial.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a5c9714ed33a42c210be/clumps-chatanimation-attributefix-ping-wheel-player-health-indicators-unofficial.2.uncmod"
+  ]
  }
 ]
