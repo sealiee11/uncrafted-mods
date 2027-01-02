@@ -27358,5 +27358,82 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2e79b3ac9fcde6051688/detail-armor-bar-reconstructed.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/b8ad07a2e8467b920281747a06d27a4778648206/detail-armor-bar-reconstructed.uncmod"
+ },
+ {
+  "id": "1e043d08d6f4a41429bc",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "YeeViF2l",
+   "PBs6hru1",
+   "3vL3AIxh"
+  ],
+  "at": 1798868913166,
+  "seconds": 995,
+  "mods": [
+   {
+    "project": "iXNsQ6XC",
+    "slug": "pvptweak",
+    "name": "PVP Tweaks",
+    "summary": "Low fire, item sizes, shield position, crosshair, crystal and totem pop size, particles, fullbright, zoom. Control and replace any game sound. HUDs for CPS, durability, inventory and fight stats. Profiles, addons and more in one menu.",
+    "icon": "https://cdn.modrinth.com/data/iXNsQ6XC/1f8ddd875edf1f402e05378871cf7fd1b0d0d4dd_96.webp",
+    "downloads": 65278,
+    "version": "2.0.0-mc26.4",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/viper-trick/pvp-tweaks",
+    "fabric": "pvptweaks",
+    "authors": [
+     "viper-trick"
+    ],
+    "about": "Low fire, item sizes, shield position, crosshair, crystal and totem pop size, particles, fullbright, zoom. Control and replace any game sound. HUDs for keystrokes, CPS, durability, inventory and fight stats. Profiles, addons and more in one menu.",
+    "page": "https://github.com/viper-trick/pvp-tweaks",
+    "issues": "https://github.com/viper-trick/pvp-tweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "summary": "Take full control over your vanilla game",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "downloads": 12560669,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ],
+    "about": "Carpet made out of fabric",
+    "page": "https://github.com/gnembon/fabric-carpet",
+    "issues": "https://github.com/gnembon/fabric-carpet/issues",
+    "needs": [],
+    "fixed": true
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 4,
+  "room": 59,
+  "size": 24820183,
+  "sha256": "f4405c641f0c09637dc5c5006989a9f56e010db8729539041c0b86ba9edd0f64",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1e043d08d6f4a41429bc/pvptweak-carpet.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1e043d08d6f4a41429bc/pvptweak-carpet.2.uncmod"
+  ]
  }
 ]
