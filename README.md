@@ -4,8 +4,13 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Scarecrows](https://modrinth.com/mod/scarecrows) | v1.2.1 | MIT | [source](https://github.com/bl4ckscor3/Scarecrows) |
+| [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
+| [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
+| [Falling Leaves](https://modrinth.com/mod/fallingleaves) | 2.0.10+26.4 | MIT | [source](https://github.com/Fourmisain/fallingleaves) |
+| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
+| [Scarecrows](https://modrinth.com/mod/scarecrows) | v1.2.1 | MIT | [source](https://github.com/bl4ckscor3/Scarecrows) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Show My Maps](https://modrinth.com/mod/show-my-maps) | 1.4.2+26.4.1 | MIT | [source](https://github.com/DragonX1901/show-my-maps) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
@@ -26,7 +31,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Item Scroller](https://modrinth.com/mod/item-scroller) | 0.34.3 | LGPL-3.0-only | [source](https://github.com/maruohon/itemscroller/) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
-| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [MaLiLib](https://modrinth.com/mod/malilib) | 0.31.2 | LGPL-3.0-only | [source](https://github.com/maruohon/malilib/) |
 | [Mindful Darkness](https://modrinth.com/mod/mindful-darkness) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/mindfuldarkness) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
@@ -35,12 +39,9 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |
 | [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel-roll) | 3.8.5+26.4.1-fabric | GPL-3.0-only | [source](https://codeberg.org/enjarai/do-a-barrel-roll) |
-| [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [CICADA](https://modrinth.com/mod/cicada) | 0.15.4+26.4.1 | MIT | [source](https://codeberg.org/enjarai/cicada-lib) |
-| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Custom Clear Lag](https://modrinth.com/mod/custom-clear-lag) | 1.2.0+fabric-26.4.1 | MIT | [source](https://github.com/Dreyka-Oas/CustomClearLag) |
-| [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Auto Aim](https://modrinth.com/mod/auto-aim) | 1.4.3 | MIT |  |
 | [Auto Clicker](https://modrinth.com/mod/auto-clicker) | 26.4.0.1 | MIT | [source](https://github.com/AdvancedXRay/Auto-Clicker-Fabric) |
 | [Client Sort](https://modrinth.com/mod/clientsort) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/ClientSort) |
@@ -128,7 +129,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Hotbar Momentum](https://modrinth.com/mod/hotbar-momentum) | 1.0.1 | MIT |  |
 | [Armor Durability Indicator](https://modrinth.com/mod/armor-durability-indicator) | 26.4-26.4.1 | MIT |  |
 | [EnhancedVisuals](https://modrinth.com/mod/enhancedvisuals) | 1.8.37 | LGPL-2.1-only | [source](https://github.com/CreativeMD/EnhancedVisuals) |
-| [Falling Leaves](https://modrinth.com/mod/fallingleaves) | 2.0.10+26.4 | MIT | [source](https://github.com/Fourmisain/fallingleaves) |
 | [Nuit Interop](https://modrinth.com/mod/nuit-interop) | mc26.4.1-1.0.2+fabric | MIT | [source](https://github.com/FlashyReese/fabricskyboxes-interop) |
 | [MiniHUD](https://modrinth.com/mod/minihud) | 0.42.2 | LGPL-3.0-only | [source](https://github.com/maruohon/minihud/) |
 | [Entity View Distance](https://modrinth.com/mod/entity-view-distance) | 1.10.0+26.4 | LGPL-3.0-only | [source](https://github.com/Patbox/EntityViewDistance) |
