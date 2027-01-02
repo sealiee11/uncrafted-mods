@@ -25898,5 +25898,74 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b9e9118066ab19313a9e/auto-aim-auto-reauth-autototemmod-autoelytra-midnight-assist-auto-totem-replace-.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b9e9118066ab19313a9e/auto-aim-auto-reauth-autototemmod-autoelytra-midnight-assist-auto-totem-replace-.2.uncmod"
   ]
+ },
+ {
+  "id": "896f1ac3d48e0e55c5f4",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Xmee1zKm",
+   "FFM7lJli",
+   "PBs6hru1"
+  ],
+  "at": 1798862476572,
+  "seconds": 1043,
+  "mods": [
+   {
+    "project": "2ratxtUc",
+    "slug": "omniminer-with-bedrock-edition",
+    "name": "OmniMiner with Bedrock Edition",
+    "summary": "Vein mine connected blocks with a hotkey, preview outline, auto-collect, and Bedrock-friendly controls for Geyser/Floodgate servers.",
+    "icon": "https://cdn.modrinth.com/data/2ratxtUc/7b86e7786dadf7692d56368c48339c8fab87e840_96.webp",
+    "downloads": 1623,
+    "version": "2.1.2",
+    "license": "MIT",
+    "source": null,
+    "fabric": "omniminer",
+    "authors": [
+     "Misemise"
+    ],
+    "about": "Break connected blocks with server-authoritative limits, previews, automatic collection, and optional Floodgate support.",
+    "page": "https://github.com/misemise8/OmniMiner",
+    "issues": "https://github.com/misemise8/OmniMiner/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23177035,
+  "sha256": "9b7367de259505a41bcf68aa8ffe121aab2664a49f794832edaa98c027c08147",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-896f1ac3d48e0e55c5f4/omniminer-with-bedrock-edition.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-896f1ac3d48e0e55c5f4/omniminer-with-bedrock-edition.2.uncmod"
+  ]
  }
 ]
