@@ -32814,5 +32814,82 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cf020d1201247c775a1e/optimal-aim-optigui.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/433332903599a3c8d8f3b077b70b84ce641bf889/optimal-aim-optigui.uncmod"
+ },
+ {
+  "id": "d32270086177d2961d9a",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5C1GGVsL",
+   "YeeViF2l",
+   "PBs6hru1"
+  ],
+  "at": 1798894539161,
+  "seconds": 524,
+  "mods": [
+   {
+    "project": "V1c2WNSt",
+    "slug": "glowing-trims-mod",
+    "name": "Glowing Trims Mod",
+    "summary": "Glowing Trims adds permanent glow to armor trims.",
+    "icon": "https://cdn.modrinth.com/data/V1c2WNSt/3e5157b8a5b7a6e35388faf98f41d588126d978c_96.webp",
+    "downloads": 801547,
+    "version": "fabric-1.1.26.4.x",
+    "license": "MIT",
+    "source": null,
+    "fabric": "glowing_trims",
+    "authors": [
+     "terex-mint"
+    ],
+    "about": "Glowing Trims adds permanent glow or a configurable pulse to armor trims.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "iXNsQ6XC",
+    "slug": "pvptweak",
+    "name": "PVP Tweaks",
+    "summary": "Low fire, item sizes, shield position, crosshair, crystal and totem pop size, particles, fullbright, zoom. Control and replace any game sound. HUDs for CPS, durability, inventory and fight stats. Profiles, addons and more in one menu.",
+    "icon": "https://cdn.modrinth.com/data/iXNsQ6XC/1f8ddd875edf1f402e05378871cf7fd1b0d0d4dd_96.webp",
+    "downloads": 65480,
+    "version": "2.0.0-mc26.4",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/viper-trick/pvp-tweaks",
+    "fabric": "pvptweaks",
+    "authors": [
+     "viper-trick"
+    ],
+    "about": "Low fire, item sizes, shield position, crosshair, crystal and totem pop size, particles, fullbright, zoom. Control and replace any game sound. HUDs for keystrokes, CPS, durability, inventory and fight stats. Profiles, addons and more in one menu.",
+    "page": "https://github.com/viper-trick/pvp-tweaks",
+    "issues": "https://github.com/viper-trick/pvp-tweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14715269,
+  "sha256": "935231b7209eef71c94d1dcbbc57a272656188a0658bf4fb14c09f26fd632e72",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d32270086177d2961d9a/glowing-trims-mod-pvptweak.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/ebfad94255e5a622a294ce585b8da2fa1c1cb169/glowing-trims-mod-pvptweak.uncmod"
  }
 ]
