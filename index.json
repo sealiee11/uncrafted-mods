@@ -33214,5 +33214,310 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f7fb13d690038e881b31/better-nether-map.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f7fb13d690038e881b31/better-nether-map.2.uncmod"
   ]
+ },
+ {
+  "id": "7281aad8a0684a7da447",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT",
+   "2nI9XGAq",
+   "niRl5TE1",
+   "5gm6MHc3",
+   "PBs6hru1",
+   "1u3hz6Zk",
+   "f3Fh91cl",
+   "oOgq1Bj9",
+   "LMoUD09i",
+   "wgWQV1e7",
+   "LwfKbjZG",
+   "ghCOz606",
+   "tLDCFM6O",
+   "yxxSBFPA",
+   "USaIbira"
+  ],
+  "at": 1798895854457,
+  "seconds": 2457,
+  "mods": [
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12471,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "fQEb0iXm",
+    "slug": "krypton",
+    "name": "Krypton",
+    "summary": "A mod to optimize the Minecraft networking stack",
+    "icon": "https://cdn.modrinth.com/data/fQEb0iXm/3ea60899d060a9286e03b87bfa9e71d0cbe2dde7_96.webp",
+    "downloads": 48440258,
+    "version": "0.3.3",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/astei/krypton",
+    "fabric": "krypton",
+    "authors": [
+     "tuxed"
+    ],
+    "about": "A Fabric mod that optimizes the Minecraft networking stack and entity tracker.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "JuksLGBQ",
+    "slug": "optigui",
+    "name": "OptiGUI",
+    "summary": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp",
+    "downloads": 29636965,
+    "version": "2.3.0-beta.11+26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/opekope2/OptiGUI",
+    "fabric": "optigui",
+    "authors": [
+     "opekope2"
+    ],
+    "about": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "page": "https://opekope2.dev/OptiGUI",
+    "issues": "https://github.com/opekope2/OptiGUI/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "DOUdJVEm",
+    "slug": "controlify",
+    "name": "Controlify (Controller support)",
+    "summary": "Adds the best controller support to Minecraft Java edition!",
+    "icon": "https://cdn.modrinth.com/data/DOUdJVEm/5a6c126c4c761ba3e8e9d3ef09a68e16ff60ff22_96.webp",
+    "downloads": 27279097,
+    "version": "4.1.0+mc26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/Controlify",
+    "fabric": "controlify",
+    "authors": [
+     "isXander"
+    ],
+    "about": "The most advanced controller mod for Minecraft.",
+    "page": "https://github.com/isXander/Controlify",
+    "issues": "https://github.com/isXander/Controlify/issues",
+    "needs": []
+   },
+   {
+    "project": "DWuwk8aA",
+    "slug": "skyboxify",
+    "name": "Skyboxify",
+    "summary": "A skybox mod that allows you to use OptiFine skies in Fabric 1.21+",
+    "icon": "https://cdn.modrinth.com/data/DWuwk8aA/7fe3045177b02be3aaf2706fdbbe469a1e268bd6_96.webp",
+    "downloads": 17654996,
+    "version": "3.6.3",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/Nostalgica-Reverie/Skyboxify/",
+    "fabric": "skyboxify",
+    "authors": [
+     "lowercasebtw",
+     "FlashyReese",
+     "AMereBagatelle"
+    ],
+    "about": "A skybox mod that allows you to use OptiFine skies in Fabric 1.21+",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ayPU0OHc",
+    "slug": "structure-layout-optimizer",
+    "name": "Structure Layout Optimizer",
+    "summary": "Attempts to optimize the generation of Jigsaw Structures and NBT pieces",
+    "icon": "https://cdn.modrinth.com/data/ayPU0OHc/0e99f63cf0ba0080df6c35ca50731a849a9decbb_96.webp",
+    "downloads": 10243472,
+    "version": "1.1.7+26.4.1-fabric",
+    "license": "MIT",
+    "source": "https://github.com/TelepathicGrunt/StructureLayoutOptimizer",
+    "fabric": "structure_layout_optimizer",
+    "authors": [
+     "TelepathicGrunt"
+    ],
+    "about": "An attempt at optimizing jigsaw generation",
+    "page": "https://www.curseforge.com/projects/1087831",
+    "issues": "https://github.com/TelepathicGrunt/StructureLayoutOptimizer/issues",
+    "needs": []
+   },
+   {
+    "project": "jlNms3Jp",
+    "slug": "configmanager",
+    "name": "Config Manager",
+    "summary": "Config Manager is a Minecraft mod that allows modpack developers to ship configuration files without messing with the user's preferences",
+    "icon": "https://cdn.modrinth.com/data/jlNms3Jp/bfeb8f1e34a74c5a8f340deaa0354fe3d443e6a8_96.webp",
+    "downloads": 9089544,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/TheBossMagnus/Config-Manager",
+    "fabric": "config_manager",
+    "authors": [
+     "TheBossMagnus"
+    ],
+    "about": "A mod that allows modpack developers to ship configuration files without messing with user's preferences",
+    "page": "https://modrinth.com/mod/configmanager",
+    "issues": "https://github.com/TheBossMagnus/Config-Manager/issues",
+    "needs": []
+   },
+   {
+    "project": "xEyZuswh",
+    "slug": "animaticarefabricated",
+    "name": "Animatica Refabricated",
+    "summary": "A fork of Animatica implementing the OptiFine/MCPatcher animated texture format.",
+    "icon": "https://cdn.modrinth.com/data/xEyZuswh/7f2b47384ecac893a320f6863b18cbe69d7852ee_96.webp",
+    "downloads": 7298277,
+    "version": "0.8.0+beta.1+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/coredex-source/AnimaticaRefabricated",
+    "fabric": "animatica",
+    "authors": [
+     "FoundationGames, coredex-source"
+    ],
+    "about": "Allow for animating more game textures using the MCPatcher/OptiFine animation format",
+    "page": "https://github.com/coredex-source/AnimaticaRefabricated",
+    "issues": "https://github.com/coredex-source/AnimaticaRefabricated/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XoHTb2Ap",
+    "slug": "calcmod",
+    "name": "CalcMod",
+    "summary": "A calculator in your chat with shortcuts designed for Minecraft",
+    "icon": "https://cdn.modrinth.com/data/XoHTb2Ap/fe87f9fb4d48afbe539314b17e1be68ba242e58a.gif",
+    "downloads": 3790294,
+    "version": "1.6.1+fabric.26.4",
+    "license": "MIT",
+    "source": "https://github.com/js802025/calcmod",
+    "fabric": "calcmod",
+    "authors": [
+     "js802025",
+     "shadeydo"
+    ],
+    "about": "A calculator in your chat with shortcuts designed for Minecraft.",
+    "page": "https://github.com/js802025/calcmod",
+    "issues": "https://github.com/js802025/calcmod/issues",
+    "needs": []
+   },
+   {
+    "project": "pSISfJ4O",
+    "slug": "quick-pack",
+    "name": "quick pack",
+    "summary": "Optimize datapack / resourcepack zip file loading times",
+    "icon": "https://cdn.modrinth.com/data/pSISfJ4O/fa5672b029c13f52a4c767724539a955548b97f2.png",
+    "downloads": 3392660,
+    "version": "fabric-1.5.2+26.3",
+    "license": "MIT",
+    "source": "https://github.com/DrexHD/quick-pack",
+    "fabric": "quick-pack",
+    "authors": [
+     "Drex"
+    ],
+    "about": "Improve datapack / resourcepack zip file loading times",
+    "page": "",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "wFv8yCxM",
+    "slug": "adaptive-tooltips",
+    "name": "Adaptive Tooltips",
+    "summary": "Highly configurable tooltip rendering, so you can always read them!",
+    "icon": "https://cdn.modrinth.com/data/wFv8yCxM/6ac50b5d160f260a939bc75a6e3ceed8d613a67f_96.webp",
+    "downloads": 1637639,
+    "version": "1.4.3+26.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/isXander/AdaptiveTooltips",
+    "fabric": "adaptive_tooltips",
+    "authors": [
+     "isXander"
+    ],
+    "about": "Highly configurable tooltip rendering, so they always fit on the screen.",
+    "page": "https://github.com/isXander/AdaptiveTooltips",
+    "issues": "https://github.com/isXander/AdaptiveTooltips/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   },
+   {
+    "project": "M1953qlQ",
+    "slug": "resourceful-config",
+    "name": "Resourceful Config",
+    "icon": "https://cdn.modrinth.com/data/M1953qlQ/cadcab644905f7e9ee92220d29f5c27113eb167b_96.webp",
+    "version": "7.0.0",
+    "license": "MIT",
+    "source": "https://github.com/Team-Resourceful/Resourceful-Config",
+    "fabric": "resourcefulconfig",
+    "authors": [
+     "ThatGravyBoat"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 9,
+  "room": 59,
+  "size": 27863894,
+  "sha256": "3dacb86a89f1382691378a238c3e3e368f0fddf22406f85a374d9ed5daff257d",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7281aad8a0684a7da447/titanium-budgetgamer1503-krypton-optigui-controlify-skyboxify-structure-layout-o.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7281aad8a0684a7da447/titanium-budgetgamer1503-krypton-optigui-controlify-skyboxify-structure-layout-o.2.uncmod"
+  ]
  }
 ]
