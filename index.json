@@ -36040,5 +36040,221 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bcdce4907a45943d29d2/infinity-full-bright.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/9739731ee3e976aa8c520007eb34a8bf29f06207/infinity-full-bright.uncmod"
+ },
+ {
+  "id": "ac0600a9f189f76214ac",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT",
+   "l0MaO8Ly",
+   "PBs6hru1",
+   "pfJnl01Y",
+   "aoTDfjqM",
+   "VoX4gi1r",
+   "Zg7T2K7z",
+   "XgwNNyXi",
+   "TNaEBIUF",
+   "I9vIzztk"
+  ],
+  "at": 1798910077655,
+  "seconds": 783,
+  "mods": [
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12581,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "mNnf5oRc",
+    "slug": "trim-preview-scientify",
+    "name": "Trim Preview",
+    "summary": "Preview any armor trim on a 3D rotating player right inside inventory tooltips.",
+    "icon": "https://cdn.modrinth.com/data/mNnf5oRc/04ce890fd1edffee71040b132a5a69f18a55d766.png",
+    "downloads": 196,
+    "version": "1.0.0+26.4.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "trimpreview",
+    "authors": [
+     "Scientify"
+    ],
+    "about": "Preview armor trims on a 3D rotating player right inside inventory tooltips. Scroll up to change armor type, scroll down to change trim material, or use /trimplayer to preview on any skin.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "aI3Ifyf0",
+    "slug": "piechart",
+    "name": "PieChart",
+    "summary": "Toggle and edit the Pie Chart.",
+    "icon": "https://cdn.modrinth.com/data/aI3Ifyf0/2c706cd6ad25c5ce5d982f08b442f2c8a18c7847_96.webp",
+    "downloads": 58848,
+    "version": "2.0.3+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Elpu7/PieChart",
+    "fabric": "piechart",
+    "authors": [
+     "Elpu7"
+    ],
+    "about": "Toggle and edit the Pie Chart.",
+    "page": "https://modrinth.com/project/piechart",
+    "issues": "https://github.com/Elpu7/PieChart/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "kqc8wQyk",
+    "slug": "glsl-panorama",
+    "name": "GLSL Panorama Shaders",
+    "summary": "This mod allows resource packs to add GLSL shaders for the title screen panorama",
+    "icon": "https://cdn.modrinth.com/data/kqc8wQyk/icon.png",
+    "downloads": 27195,
+    "version": "0.3.9",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/magistermaks/mod-glsl",
+    "fabric": "glsl",
+    "authors": [
+     "magistermaks"
+    ],
+    "about": "Allows resource packs to add GLSL shaders for the title screen panorama.",
+    "page": "",
+    "issues": "https://github.com/magistermaks/mod-glsl/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "65UyswbY",
+    "slug": "commandkeys",
+    "name": "Command Keys",
+    "summary": "A powerful command macro mod.",
+    "icon": "https://cdn.modrinth.com/data/65UyswbY/d3b3bb722591aef4312e67efe4e93d91341e97a7_96.webp",
+    "downloads": 3595741,
+    "version": "3.106.0+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/TerminalMC/CommandKeys/",
+    "fabric": "commandkeys",
+    "authors": [
+     "NotRyken"
+    ],
+    "about": "Send pre-written chat messages and commands using hotkeys.",
+    "page": "https://modrinth.com/project/65UyswbY",
+    "issues": "https://github.com/TerminalMC/CommandKeys/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "UR0ocuEt",
+    "slug": "nbt-autocomplete",
+    "name": "NBT Autocomplete",
+    "summary": "Adds suggestions for NBT tags in commands",
+    "icon": "https://cdn.modrinth.com/data/UR0ocuEt/3114a4cea537fed3e2d86156b555a5b3d7bdd5ca.png",
+    "downloads": 2317114,
+    "version": "2.1-fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/mt1006/mc-nbtac-mod",
+    "fabric": "nbtac",
+    "authors": [
+     "mt1006"
+    ],
+    "about": "Adds suggestions for NBT tags.",
+    "page": "https://modrinth.com/mod/nbt-autocomplete",
+    "issues": "https://github.com/mt1006/mc-nbtac-mod/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "oI8ngKW7",
+    "slug": "dupeme",
+    "name": "DupeMe!",
+    "summary": "Lets you use a command and/or a key-bind to give yourself the item in your hand!",
+    "icon": "https://cdn.modrinth.com/data/oI8ngKW7/5835e383c78f6aa21e353162c235ad9260fff394.png",
+    "downloads": 122243,
+    "version": "1.6.1+26.4.1-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/pog5/DupeMe",
+    "fabric": "dupeme",
+    "authors": [
+     "pog5"
+    ],
+    "about": "Gives you 2x of what you're holding!",
+    "page": "",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "O9TFn6US",
+    "slug": "string-duper-fix-remover",
+    "name": "String Duper Restorer",
+    "summary": "Removes MC-129055 / MC-59471 patches, making the string duper work on 1.21.2+",
+    "icon": "https://cdn.modrinth.com/data/O9TFn6US/9fe208aa4926ca4c8b65edc769706dc939e35600_96.webp",
+    "downloads": 206600,
+    "version": "1.13",
+    "license": "AGPL-3.0-or-later",
+    "source": "https://github.com/ticua07/stringduperfix/",
+    "fabric": "stringduperfix",
+    "authors": [
+     "ticua07",
+     "WinExp"
+    ],
+    "about": "Removes MC-129055 / MC-59471 patches, making the string duper work on 1.21.2+",
+    "page": "https://github.com/ticua07/stringduperfix",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "NTFkcp6E",
+    "slug": "elib",
+    "name": "Elib",
+    "icon": "https://cdn.modrinth.com/data/NTFkcp6E/3b8e475f414f6747fac6a2553b96348145b2706b.png",
+    "version": "2.0.2+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Elpu7/Elib",
+    "fabric": "elib",
+    "authors": [
+     "Elpu7"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 24184814,
+  "sha256": "ca7e861226a2b57601bf205d44f9557443077b64d33fa84abe3e6292fc97e334",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ac0600a9f189f76214ac/titanium-budgetgamer1503-trim-preview-scientify-piechart-glsl-panorama-commandke.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ac0600a9f189f76214ac/titanium-budgetgamer1503-trim-preview-scientify-piechart-glsl-panorama-commandke.2.uncmod"
+  ]
  }
 ]

@@ -5,8 +5,16 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
-| [Infinity Full Bright](https://modrinth.com/mod/infinity-full-bright) | 1.0 | MIT |  |
+| [Trim Preview](https://modrinth.com/mod/trim-preview-scientify) | 1.0.0+26.4.1 | MIT |  |
+| [PieChart](https://modrinth.com/mod/piechart) | 2.0.3+26.4.1 | Apache-2.0 | [source](https://github.com/Elpu7/PieChart) |
+| [GLSL Panorama Shaders](https://modrinth.com/mod/glsl-panorama) | 0.3.9 | LGPL-3.0-only | [source](https://github.com/magistermaks/mod-glsl) |
+| [Command Keys](https://modrinth.com/mod/commandkeys) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/CommandKeys/) |
+| [NBT Autocomplete](https://modrinth.com/mod/nbt-autocomplete) | 2.1-fabric-26.4 | LGPL-3.0-only | [source](https://github.com/mt1006/mc-nbtac-mod) |
+| [DupeMe!](https://modrinth.com/mod/dupeme) | 1.6.1+26.4.1-fabric | BSD-3-Clause | [source](https://github.com/pog5/DupeMe) |
+| [String Duper Restorer](https://modrinth.com/mod/string-duper-fix-remover) | 1.13 | AGPL-3.0-or-later | [source](https://github.com/ticua07/stringduperfix/) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Elib](https://modrinth.com/mod/elib) | 2.0.2+26.4.1 | Apache-2.0 | [source](https://github.com/Elpu7/Elib) |
+| [Infinity Full Bright](https://modrinth.com/mod/infinity-full-bright) | 1.0 | MIT |  |
 | [Super Powers](https://modrinth.com/mod/svm-powers) | 1.86.1+mod | MIT |  |
 | [Gnetum](https://modrinth.com/mod/gnetum) | 4.8.0+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/decce6/Gnetum) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
@@ -41,7 +49,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Auto Totem](https://modrinth.com/mod/autototemmod) | 2.1.1 | MIT | [source](https://github.com/MrLan112/Auto-Totem) |
 | [Tree Vein Miner](https://modrinth.com/mod/tree-vein-miner) | 26.4+mod | AGPL-3.0-only |  |
-| [Command Keys](https://modrinth.com/mod/commandkeys) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/CommandKeys/) |
 | [Time Controller](https://modrinth.com/mod/time-controller) | 1.1.0+26.4.1 | Apache-2.0 | [source](https://github.com/xhyrom/timecontrol) |
 | [Lynx Superpowers](https://modrinth.com/mod/lynx-superpowers) | 1.0.0 | MIT |  |
 | [Gravity Changer Unofficial Port](https://modrinth.com/mod/gravity-changer-unofficial-port) | 1.5.4-beta.1-mc26.4 | MIT | [source](https://github.com/NightEpiphany/gravity-changer-1.21.1) |
@@ -78,7 +85,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Munch](https://modrinth.com/mod/munch) | 1.0.6+fabric-mc26.4 | MIT |  |
 | [AutoTotem](https://modrinth.com/mod/auto-totem-replace) | 1.0.0 | GPL-3.0-only | [source](https://github.com/tranarchy/utility-mods) |
 | [Throwing Discs](https://modrinth.com/mod/throwing-discs-dp) | V26.x+mod | MIT |  |
-| [NBT Autocomplete](https://modrinth.com/mod/nbt-autocomplete) | 2.1-fabric-26.4 | LGPL-3.0-only | [source](https://github.com/mt1006/mc-nbtac-mod) |
 | [NBT Copy](https://modrinth.com/mod/nbt-copy) | 1.0.5-fabric-26.1 | LGPL-3.0-only | [source](https://codeberg.org/mt1006/mc-metalfences-mod) |
 | [Item Editor - Component & NBT](https://modrinth.com/mod/item-editor) | 26.4-b29 | GPL-3.0-only | [source](https://github.com/noramibu/Item-Editor) |
 | [Nbt Display](https://modrinth.com/mod/nbt-display) | 1.0.2+26.3 | MIT | [source](https://github.com/K1miram/nbt-display) |
@@ -112,7 +118,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Input Optimizer](https://modrinth.com/mod/inputoptimizer) | 1.3.0-mc26.4.1 | LGPL-3.0-only | [source](https://github.com/Kemmlow/inputoptimizer/) |
 | [Elytra Pitch](https://modrinth.com/mod/elytrapitch) | 1.4.6+26.4 | MIT | [source](https://github.com/kennethsible/elytrapitch) |
 | [Cinder (Particle Culling)](https://modrinth.com/mod/cinder-justelias) | 1.2.7 | MIT | [source](https://github.com/ItzjustElias/cinder) |
-| [GLSL Panorama Shaders](https://modrinth.com/mod/glsl-panorama) | 0.3.9 | LGPL-3.0-only | [source](https://github.com/magistermaks/mod-glsl) |
 | [PatPat [Mod & Plugin]](https://modrinth.com/mod/patpat) | 1.3.3+26.4+fabric | LGPL-3.0-only | [source](https://github.com/LopyMine/PatPat) |
 | [Wildlands](https://modrinth.com/mod/wildlands-hunting) | 1.0.1+mc26.4 | MIT |  |
 | [X Ray (no cheats)](https://modrinth.com/mod/x_ray) | 1.1.1 | MIT |  |
@@ -148,7 +153,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Armor Statues Extra Datapack](https://modrinth.com/mod/armor-statues-extra-datapack) | 2.0.2.1+mod | MIT | [source](https://github.com/Tarquitet/armor-statues-extra-datapack) |
 | [SmoothMenu Reloaded](https://modrinth.com/mod/smoothmenu) | 26.4-1.0.0 | MIT | [source](https://github.com/noramibu/SmoothMenuReloaded) |
 | [Durability Ping](https://modrinth.com/mod/durability-ping) | 1.5 | MIT | [source](https://github.com/karlsson1000/DurabilityPing) |
-| [DupeMe!](https://modrinth.com/mod/dupeme) | 1.6.1+26.4.1-fabric | BSD-3-Clause | [source](https://github.com/pog5/DupeMe) |
 | [PolyReflex (Reflex / Anti-Lag / Hit-Reg)](https://modrinth.com/mod/polyreflex) | 0.2.4 | GPL-3.0-only | [source](https://github.com/Polyfrost/PolyReflex/) |
 | [Always Shield](https://modrinth.com/mod/always-shield) | 1.2.2+mc2x.x-Fabric | MIT | [source](https://github.com/Lumynity-Studios/Always-Shield) |
 | [Falling Leaves](https://modrinth.com/mod/fallingleaves) | 2.0.10+26.4 | MIT | [source](https://github.com/Fourmisain/fallingleaves) |
@@ -164,7 +168,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [MaLiLib](https://modrinth.com/mod/malilib) | 0.31.2 | LGPL-3.0-only | [source](https://github.com/maruohon/malilib/) |
 | [Mindful Darkness](https://modrinth.com/mod/mindful-darkness) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/mindfuldarkness) |
 | [Freecam](https://modrinth.com/mod/easy-freecam) | 3.0.3+26.4.1 | Apache-2.0 | [source](https://github.com/Elpu7/easy-freecam) |
-| [Elib](https://modrinth.com/mod/elib) | 2.0.2+26.4.1 | Apache-2.0 | [source](https://github.com/Elpu7/Elib) |
 | [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel-roll) | 3.8.5+26.4.1-fabric | GPL-3.0-only | [source](https://codeberg.org/enjarai/do-a-barrel-roll) |
 | [CICADA](https://modrinth.com/mod/cicada) | 0.15.4+26.4.1 | MIT | [source](https://codeberg.org/enjarai/cicada-lib) |
 | [Custom Clear Lag](https://modrinth.com/mod/custom-clear-lag) | 1.2.0+fabric-26.4.1 | MIT | [source](https://github.com/Dreyka-Oas/CustomClearLag) |
