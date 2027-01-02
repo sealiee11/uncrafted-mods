@@ -4,13 +4,15 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [In Game Calculator](https://modrinth.com/mod/in-game-calculator) | 1.2.0 | CC0-1.0 |  |
+| [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
+| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
+| [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [In Game Calculator](https://modrinth.com/mod/in-game-calculator) | 1.2.0 | CC0-1.0 |  |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Auto Totem](https://modrinth.com/mod/autototemmod) | 2.1.1 | MIT | [source](https://github.com/MrLan112/Auto-Totem) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
-| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Tree Vein Miner](https://modrinth.com/mod/tree-vein-miner) | 26.4+mod | AGPL-3.0-only |  |
 | [Command Keys](https://modrinth.com/mod/commandkeys) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/CommandKeys/) |
 | [Time Controller](https://modrinth.com/mod/time-controller) | 1.1.0+26.4.1 | Apache-2.0 | [source](https://github.com/xhyrom/timecontrol) |
@@ -73,7 +75,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
-| [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
 | [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [Tooltip Scroll](https://modrinth.com/mod/tooltip-scroll) | 1.6.0+26.4 | MIT | [source](https://github.com/Provismet/Tooltip-Scroll-Fabric) |
@@ -92,7 +93,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Ore Vein Miner](https://modrinth.com/mod/ore-vein-miner) | 26.4+mod | AGPL-3.0-only |  |
 | [Safe Crystals](https://modrinth.com/mod/safecrystal) | S1 | MIT | [source](https://github.com/mrkoszos/nocrystalbreak) |
 | [Crystal Carpet Addition](https://modrinth.com/mod/crystalcarpetaddition) | 1.15.1+mc26.4 | GPL-3.0-only | [source](https://github.com/Crystal0404/CrystalCarpetAddition) |
-| [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [MultiGolem](https://modrinth.com/mod/multigolem) | 0.8.3+mc26.4.1 | MIT | [source](https://github.com/TnTBass/multigolem) |
 | [Blur+](https://modrinth.com/mod/blur-plus) | 6.4.1+26.4-fabric | MIT | [source](https://github.com/Motschen/Blur) |
 | [Chamber Extra Biomes](https://modrinth.com/mod/chamber-extra-biomes) | 1.0.0 | MIT |  |
