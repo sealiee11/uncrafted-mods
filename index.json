@@ -28314,5 +28314,61 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-55c46e63c090743d2469/carry-on-patpat.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-55c46e63c090743d2469/carry-on-patpat.2.uncmod"
   ]
+ },
+ {
+  "id": "868f481d87e3033ab47e",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "VoX4gi1r",
+   "PBs6hru1"
+  ],
+  "at": 1798875321473,
+  "seconds": 611,
+  "mods": [
+   {
+    "project": "kqc8wQyk",
+    "slug": "glsl-panorama",
+    "name": "GLSL Panorama Shaders",
+    "summary": "This mod allows resource packs to add GLSL shaders for the title screen panorama",
+    "icon": "https://cdn.modrinth.com/data/kqc8wQyk/icon.png",
+    "downloads": 27186,
+    "version": "0.3.9",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/magistermaks/mod-glsl",
+    "fabric": "glsl",
+    "authors": [
+     "magistermaks"
+    ],
+    "about": "Allows resource packs to add GLSL shaders for the title screen panorama.",
+    "page": "",
+    "issues": "https://github.com/magistermaks/mod-glsl/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14354224,
+  "sha256": "d695e748acbc472f6750fee0ea3cd5bb914a338f9132ef60ca59903d8dd4bd5c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-868f481d87e3033ab47e/glsl-panorama.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/752478e850a52ec40d15fc386b7fccc499da2bbf/glsl-panorama.uncmod"
  }
 ]
