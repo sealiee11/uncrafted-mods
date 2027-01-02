@@ -32334,5 +32334,68 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-28efed36531649c47cb1/clumps-glowing-trims-mod-player-health-indicators-unofficial-armor-durability-in.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-28efed36531649c47cb1/clumps-glowing-trims-mod-player-health-indicators-unofficial-armor-durability-in.2.uncmod"
   ]
+ },
+ {
+  "id": "bcb20407444877ed4a49",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "VtlA3h1m",
+   "PBs6hru1",
+   "5C1GGVsL",
+   "qOsXcXDx",
+   "aX3G2hNC",
+   "RT248t07",
+   "5QONc4PT",
+   "only:opk07DIE"
+  ],
+  "at": 1798891033146,
+  "seconds": 566,
+  "mods": [
+   {
+    "project": "opk07DIE",
+    "slug": "armor-durability-indicator",
+    "name": "Armor Durability Indicator",
+    "summary": "Changes the colour of armour based on its durability",
+    "icon": "https://cdn.modrinth.com/data/opk07DIE/bbf5b2be8db33bdfea7fb22a5c15511db0dbecbf_96.webp",
+    "downloads": 193,
+    "version": "26.4-26.4.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "armordurabilityindicator",
+    "authors": [
+     "GAMER_TIGE99"
+    ],
+    "about": "Worn armour changes colour by its remaining durability: green when healthy, through yellow and orange, to red when it is about to break. Durability bars and tooltips are coloured too, with a colour-blind palette and a full in-game settings screen.",
+    "page": "https://gamertige.site/",
+    "issues": "https://github.com/GAMERTIGE/ArmorDurabilityIndicator/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "28efed36531649c47cb1",
+  "size": 21798313,
+  "sha256": "23c52a6a990f73fb624895d76ff9cb441796230a5ae13748ce43efb58fa4885d",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bcb20407444877ed4a49/armor-durability-indicator.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bcb20407444877ed4a49/armor-durability-indicator.2.uncmod"
+  ]
  }
 ]
