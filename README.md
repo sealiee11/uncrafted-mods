@@ -4,9 +4,11 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
+| [Tooltip Scroll](https://modrinth.com/mod/tooltip-scroll) | 1.6.0+26.4 | MIT | [source](https://github.com/Provismet/Tooltip-Scroll-Fabric) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [PatPat [Mod & Plugin]](https://modrinth.com/mod/patpat) | 1.3.3+26.4+fabric | LGPL-3.0-only | [source](https://github.com/LopyMine/PatPat) |
 | [Merl](https://modrinth.com/mod/downloadableducks-merl) | 1.0.0-26.4 | MIT | [source](https://github.com/downloadableduck/merl) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Smooth Gui](https://modrinth.com/mod/smooth-gui) | 2.1.2+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/SmoothGui) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
@@ -36,7 +38,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | 26.4.3 | MPL-2.0 | [source](https://github.com/Fuzss/armorstatues) |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
-| [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
 | [Legacy Console Edition Swing Animation](https://modrinth.com/mod/legacy-console-edition-swing-animation) | 1.0.8 | MIT |  |
@@ -120,7 +121,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [No Chat Restrictions](https://modrinth.com/mod/no-chat-restrictions) | Fabric-MC26.4-v1.5.0 | WTFPL | [source](https://github.com/Aizistral-Studios/No-Chat-Restrictions) |
 | [Detail Armor Bar Reconstructed](https://modrinth.com/mod/detail-armor-bar-reconstructed) | 5.5.0-26.4.1-fabric | MIT | [source](https://github.com/coredex-source/DetailArmorBarReconstructed) |
 | [ItemPhysic Lite](https://modrinth.com/mod/itemphysic-lite) | 1.6.13 | LGPL-2.1-only | [source](https://github.com/CreativeMD/ItemPhysicLite) |
-| [Tooltip Scroll](https://modrinth.com/mod/tooltip-scroll) | 1.6.0+26.4 | MIT | [source](https://github.com/Provismet/Tooltip-Scroll-Fabric) |
 | [Resourceful Config](https://modrinth.com/mod/resourceful-config) | 7.0.0 | MIT | [source](https://github.com/Team-Resourceful/Resourceful-Config) |
 | [EclipseUI](https://modrinth.com/mod/eclipseui) | 1.1.1+mc26.4.1-fabric | MIT | [source](https://github.com/coredex-source/EclipseUI) |
 | [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.7.1+26.4.fabric | MIT | [source](https://github.com/squeeglii/BridgingMod) |
