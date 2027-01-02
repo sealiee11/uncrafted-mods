@@ -24657,5 +24657,104 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f0c62773f534cf5e01f4/mouse-tweaks-veinminer-client.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c42b2b1b9de232534e2ac14f67385c3da39355d2/mouse-tweaks-veinminer-client.uncmod"
+ },
+ {
+  "id": "bcf9ab5141c65d68c516",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "8CDZT4bq",
+   "8qcmuwZa"
+  ],
+  "at": 1798856473764,
+  "seconds": 879,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69553707,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56525056,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "m5T5xmUy",
+    "slug": "bettergrassify",
+    "name": "BetterGrassify",
+    "summary": "Gamers can finally touch grass!?\n\nOptiFine's Fancy and Fast better grass implemented on Fabric and NeoForge!",
+    "icon": "https://cdn.modrinth.com/data/m5T5xmUy/a69f6abbc0c2007e7b630f55f797c505c23c11f5_96.webp",
+    "downloads": 20278006,
+    "version": "1.8.8+fabric.26.3",
+    "license": "Apache-2.0",
+    "source": "https://github.com/UltimatChamp/BetterGrassify",
+    "fabric": "bettergrass",
+    "authors": [
+     "UltimatChamp, JayemCeekay"
+    ],
+    "about": "Gamers can finally touch grass!?\nOptiFine's Fancy and Fast better grass for Fabric!",
+    "page": "https://github.com/UltimatChamp/BetterGrassify",
+    "issues": "https://github.com/UltimatChamp/BetterGrassify/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 1,
+  "room": 59,
+  "size": 14572614,
+  "sha256": "07d23885b001ce9da40a73404e01be95ba449885fe80884860cab9ab0c7d53be",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bcf9ab5141c65d68c516/mouse-tweaks-chat-heads-bettergrassify.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/f746e31b23ace4eb7da200edcef9ff5659ea71f3/mouse-tweaks-chat-heads-bettergrassify.uncmod"
  }
 ]

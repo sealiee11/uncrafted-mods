@@ -5,8 +5,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
-| [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
+| [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
+| [BetterGrassify](https://modrinth.com/mod/bettergrassify) | 1.8.8+fabric.26.3 | Apache-2.0 | [source](https://github.com/UltimatChamp/BetterGrassify) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
@@ -17,7 +19,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Server-Side Horror](https://modrinth.com/mod/server-side-horror) | 26.4.1-fabric-5.4 | MIT | [source](https://github.com/Mars-The-Planet/server-side-horror) |
 | [Deimos](https://modrinth.com/mod/deimos) | 26.4.1-fabric-3 | MIT | [source](https://github.com/Mars-The-Planet/Deimos) |
-| [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
 | [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
 | [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
@@ -107,7 +108,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.7.1+26.4.fabric | MIT | [source](https://github.com/squeeglii/BridgingMod) |
 | [More Chat History](https://modrinth.com/mod/morechathistory) | 2.0.0 | CC0-1.0 | [source](https://github.com/JackFredMods/MoreChatHistory) |
 | [Controlify (Controller support)](https://modrinth.com/mod/controlify) | 4.1.0+mc26.4 | LGPL-3.0-or-later | [source](https://github.com/isXander/Controlify) |
-| [BetterGrassify](https://modrinth.com/mod/bettergrassify) | 1.8.8+fabric.26.3 | Apache-2.0 | [source](https://github.com/UltimatChamp/BetterGrassify) |
 | [Paginated Advancements & Custom Frames](https://modrinth.com/mod/paginatedadvancements) | 2.9.0+26.4 | MIT | [source](https://github.com/DaFuqs/PaginatedAdvancements) |
 | [Config Manager](https://modrinth.com/mod/configmanager) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/TheBossMagnus/Config-Manager) |
 | [Renice Shot](https://modrinth.com/mod/renice-shot) | 1.4.1+mc26.4.1 | MIT | [source](https://github.com/wechirok/renice-shot) |
