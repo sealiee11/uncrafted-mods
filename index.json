@@ -36877,5 +36877,77 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-35fa6576092d7eb91421/pandas-falling-trees-titanium-budgetgamer1503.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-35fa6576092d7eb91421/pandas-falling-trees-titanium-budgetgamer1503.2.uncmod"
   ]
+ },
+ {
+  "id": "80208e4fac4eab68155a",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8gR2rZSX",
+   "G5UYrswy",
+   "PBs6hru1",
+   "5QONc4PT",
+   "only:i2kUe4lq"
+  ],
+  "at": 1798912409470,
+  "seconds": 743,
+  "mods": [
+   {
+    "project": "i2kUe4lq",
+    "slug": "pandas-falling-trees",
+    "name": "Panda's Falling Trees",
+    "summary": "Make trees fall when cut down",
+    "icon": "https://cdn.modrinth.com/data/i2kUe4lq/e378cb21110ccc7e693f3d37f2bf5f9021759e2b_96.webp",
+    "downloads": 4068582,
+    "version": "1.0.1+26.4.1-fabric",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/ThePandaOliver/Pandas-Falling-Trees",
+    "fabric": "fallingtrees",
+    "authors": [
+     "The Panda Oliver"
+    ],
+    "about": "Makes trees fall realistically.",
+    "page": "",
+    "issues": "https://github.com/ThePandaOliver/Pandas-Falling-Trees/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "mEEGbEIu",
+    "slug": "pandalib",
+    "name": "PandaLib",
+    "icon": "https://cdn.modrinth.com/data/mEEGbEIu/bd63e50c5d1649c10f31f0eefd3f7da3e88f4660_96.webp",
+    "version": "1.0.1+26.4.1-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/ThePandaOliver/PandaLib",
+    "fabric": "pandalib",
+    "authors": [
+     "The Panda Oliver"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "35fa6576092d7eb91421",
+  "size": 23356415,
+  "sha256": "524d8d404c809e273f2a31dec2c1254e7dcdbdfea84358cb6b98c4b06df7e4eb",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-80208e4fac4eab68155a/pandas-falling-trees.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-80208e4fac4eab68155a/pandas-falling-trees.2.uncmod"
+  ]
  }
 ]
