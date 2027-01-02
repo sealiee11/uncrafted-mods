@@ -31258,5 +31258,145 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e81f09f80c031491bc1b/bactromod-controlling.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c11b82120f9d454252a78ccf80f64729b1559487/bactromod-controlling.uncmod"
+ },
+ {
+  "id": "5dd2dce2f95896624cc7",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "VtlA3h1m",
+   "iAxK81AW",
+   "AzTyvqTN",
+   "k4hDkApQ"
+  ],
+  "at": 1798886084968,
+  "seconds": 569,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69598017,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46368911,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24979605,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26178122,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23258554,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23390824,
+  "sha256": "c900c0881bcba4b64ab5a009205feb2c5d8593043d911c1ee5d2c95ad666cbf6",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5dd2dce2f95896624cc7/mouse-tweaks-clumps-freecam-chatanimation-dynamiccrosshair.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5dd2dce2f95896624cc7/mouse-tweaks-clumps-freecam-chatanimation-dynamiccrosshair.2.uncmod"
+  ]
  }
 ]
