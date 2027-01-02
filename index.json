@@ -35437,5 +35437,62 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5800c85dd4480b0608b5/ping-wheel.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5800c85dd4480b0608b5/ping-wheel.2.uncmod"
   ]
+ },
+ {
+  "id": "9f5e4d9b02024b982612",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "a4PTr0jt",
+   "PBs6hru1"
+  ],
+  "at": 1798907752760,
+  "seconds": 338,
+  "mods": [
+   {
+    "project": "7MoE34WK",
+    "slug": "gnetum",
+    "name": "Gnetum",
+    "summary": "Distribute HUD updates over multiple frames to improve performance",
+    "icon": "https://cdn.modrinth.com/data/7MoE34WK/859d00e4c659579b988c3a10ecec1c30fb572158.png",
+    "downloads": 7400687,
+    "version": "4.8.0+26.4.1-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/decce6/Gnetum",
+    "fabric": "gnetum",
+    "authors": [
+     "decce"
+    ],
+    "about": "Minecraft mod that distributes HUD updates over multiple frames to improve performance.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/gnetum",
+    "issues": "https://github.com/decce6/Gnetum/issues",
+    "clientOnly": true,
+    "needs": [],
+    "fixed": true
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14452824,
+  "sha256": "ae7dc936aa70bc727c6cb7ee475a12582ed55d10e43030fc1ec5f8101c3ae1fc",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9f5e4d9b02024b982612/gnetum.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/d75e2a81c366daa8d1aabae275616678725ef780/gnetum.uncmod"
  }
 ]

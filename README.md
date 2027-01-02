@@ -4,12 +4,13 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Gnetum](https://modrinth.com/mod/gnetum) | 4.8.0+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/decce6/Gnetum) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
 | [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
 | [Ping Wheel](https://modrinth.com/mod/ping-wheel) | 1.13.1 | MIT | [source](https://github.com/LukenSkyne/Minecraft-Ping-Wheel) |
 | [Player Health Indicators Unofficial](https://modrinth.com/mod/player-health-indicators-unofficial) | 1.1.1 | MIT | [source](https://github.com/Gaider10/PlayerHealthIndicators) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
 | [Emerald Equipment](https://modrinth.com/mod/emerald-equipment) | 2.3.0 | MIT |  |
 | [Easy Magic](https://modrinth.com/mod/easy-magic) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/easymagic) |
@@ -41,7 +42,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Skyboxify](https://modrinth.com/mod/skyboxify) | 3.6.3 | GPL-3.0-only | [source](https://github.com/Nostalgica-Reverie/Skyboxify/) |
 | [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | 1.1.7+26.4.1-fabric | MIT | [source](https://github.com/TelepathicGrunt/StructureLayoutOptimizer) |
 | [Status Effect Bars](https://modrinth.com/mod/status-effect-bars) | 1.0.13 | LGPL-3.0-only | [source](https://github.com/A5b84/status-effect-bars) |
-| [Gnetum](https://modrinth.com/mod/gnetum) | 4.8.0+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/decce6/Gnetum) |
 | [Animatica Refabricated](https://modrinth.com/mod/animaticarefabricated) | 0.8.0+beta.1+26.4-fabric | LGPL-3.0-only | [source](https://github.com/coredex-source/AnimaticaRefabricated) |
 | [No Chat Restrictions](https://modrinth.com/mod/no-chat-restrictions) | Fabric-MC26.4-v1.5.0 | WTFPL | [source](https://github.com/Aizistral-Studios/No-Chat-Restrictions) |
 | [Detail Armor Bar Reconstructed](https://modrinth.com/mod/detail-armor-bar-reconstructed) | 5.5.0-26.4.1-fabric | MIT | [source](https://github.com/coredex-source/DetailArmorBarReconstructed) |
