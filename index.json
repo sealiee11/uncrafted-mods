@@ -31455,5 +31455,137 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b385cd1433c2710daf7c/freecam.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/47c9c2e0d59d86848667ce5755ce81dda99b1240/freecam.uncmod"
+ },
+ {
+  "id": "d99e53f99f418afaaf26",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "2nI9XGAq",
+   "niRl5TE1",
+   "5gm6MHc3",
+   "whlVilfC"
+  ],
+  "at": 1798886590245,
+  "seconds": 1511,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69598017,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "fQEb0iXm",
+    "slug": "krypton",
+    "name": "Krypton",
+    "summary": "A mod to optimize the Minecraft networking stack",
+    "icon": "https://cdn.modrinth.com/data/fQEb0iXm/3ea60899d060a9286e03b87bfa9e71d0cbe2dde7_96.webp",
+    "downloads": 48435089,
+    "version": "0.3.3",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/astei/krypton",
+    "fabric": "krypton",
+    "authors": [
+     "tuxed"
+    ],
+    "about": "A Fabric mod that optimizes the Minecraft networking stack and entity tracker.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "JuksLGBQ",
+    "slug": "optigui",
+    "name": "OptiGUI",
+    "summary": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp",
+    "downloads": 29633186,
+    "version": "2.3.0-beta.11+26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/opekope2/OptiGUI",
+    "fabric": "optigui",
+    "authors": [
+     "opekope2"
+    ],
+    "about": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "page": "https://opekope2.dev/OptiGUI",
+    "issues": "https://github.com/opekope2/OptiGUI/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "blWBX5n1",
+    "slug": "forcecloseworldloadingscreen",
+    "name": "kennytvs-epic-force-close-loading-screen-mod-for-fabric",
+    "summary": "Instantly closes the loading terrain screen on world changing and drastically reduces the resource pack loading screen duration",
+    "icon": "https://cdn.modrinth.com/data/blWBX5n1/d492b6615d766b09e2e5a274f224e1649dbeea21_96.webp",
+    "downloads": 8764897,
+    "version": "2.3.8",
+    "license": "MIT",
+    "source": "https://github.com/kennytv/kennytvs-epic-force-close-loading-screen-mod-for-fabric/",
+    "fabric": "forcecloseworldloadingscreen",
+    "authors": [
+     "kennytv"
+    ],
+    "about": "Force closes the level receiving and resource pack loading screen instead of having to wait for the chunks you're in to be sent",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 1,
+  "room": 59,
+  "size": 23696355,
+  "sha256": "2c2262eb6c8bb728a02faf5c398142536449cdf45b948cbfb8ccdabff733ee4d",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d99e53f99f418afaaf26/mouse-tweaks-krypton-optigui-forcecloseworldloadingscreen.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d99e53f99f418afaaf26/mouse-tweaks-krypton-optigui-forcecloseworldloadingscreen.2.uncmod"
+  ]
  }
 ]
