@@ -36541,5 +36541,109 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c4f7ec2410875b572e10/clumps-carry-on.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c4f7ec2410875b572e10/clumps-carry-on.2.uncmod"
   ]
+ },
+ {
+  "id": "909168eafb28cd958a3b",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8NK9x1R9",
+   "5gm6MHc3",
+   "PBs6hru1",
+   "bxggH06Z",
+   "m3XFVcWH"
+  ],
+  "at": 1798911384387,
+  "seconds": 872,
+  "mods": [
+   {
+    "project": "OhduvhIc",
+    "slug": "veinminer",
+    "name": "VeinMiner",
+    "summary": "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative",
+    "icon": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
+    "downloads": 120791681,
+    "version": "2.14.1",
+    "license": "AGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ],
+    "about": "Mine the whole vein at the same time with a single block break",
+    "page": "https://modrinth.com/mod/veinminer",
+    "issues": "https://dc.mutils.net/",
+    "needs": []
+   },
+   {
+    "project": "kepjj2sy",
+    "slug": "shoulder-surfing-reloaded",
+    "name": "Shoulder Surfing Reloaded",
+    "summary": "Highly configurable third person camera mod",
+    "icon": "https://cdn.modrinth.com/data/kepjj2sy/4e83375b655b3a9f0e981bd747b095a4009df4e9_96.webp",
+    "downloads": 13719684,
+    "version": "26.4.1-5.4.1+fabric",
+    "license": "MIT",
+    "source": "https://github.com/Exopandora/ShoulderSurfing",
+    "fabric": "shouldersurfing",
+    "authors": [
+     "Exopandora"
+    ],
+    "about": "Shoulder Surfing Reloaded is a highly configurable third person camera mod for Minecraft, originally made by Sabar.",
+    "page": "https://github.com/Exopandora/ShoulderSurfing",
+    "issues": "https://github.com/Exopandora/ShoulderSurfing/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 24641633,
+  "sha256": "ae7ec34c15f5ce19c5767c9a027fdeb6c1d646601db651dd64dcbfaa39beb164",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-909168eafb28cd958a3b/veinminer-shoulder-surfing-reloaded.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-909168eafb28cd958a3b/veinminer-shoulder-surfing-reloaded.2.uncmod"
+  ]
  }
 ]
