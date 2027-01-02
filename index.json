@@ -37897,5 +37897,167 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-34151b67c8a84e7c0015/accurate-block-placement-reborn.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-34151b67c8a84e7c0015/accurate-block-placement-reborn.2.uncmod"
   ]
+ },
+ {
+  "id": "1af81f692669416a1f54",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "iAxK81AW",
+   "No8SC7HR",
+   "PBs6hru1",
+   "w1D9rny6",
+   "XHwbKnWz",
+   "IV6fNcoR",
+   "U1Eb2gqd"
+  ],
+  "at": 1798914058470,
+  "seconds": 639,
+  "mods": [
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24995538,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "nrikgvxm",
+    "slug": "particle-rain",
+    "name": "Particle Rain",
+    "summary": "Replaces weather with prettier particle effects",
+    "icon": "https://cdn.modrinth.com/data/nrikgvxm/e637304d1bec07c39e833d810aa4bdbb9703bf95_96.webp",
+    "downloads": 24841797,
+    "version": "v4.0.5+26.4-fabric",
+    "license": "MIT",
+    "source": "https://github.com/PigCart/particle-rain",
+    "fabric": "particlerain",
+    "authors": [
+     "pigcart"
+    ],
+    "about": "Replaces weather with prettier particle effects",
+    "page": "https://modrinth.com/mod/particle-rain",
+    "issues": "https://github.com/PigCart/particle-rain/issues?q=is%3Aissue",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "DcSJwUyy",
+    "slug": "fastchest-revived",
+    "name": "FastChest Revived",
+    "summary": "Renders chests as normal blocks instead of block entities, so big storage rooms stop eating your FPS",
+    "icon": "https://cdn.modrinth.com/data/DcSJwUyy/3a9d965945dd33b1952001d4835183abf8dbf88e_96.webp",
+    "downloads": 159400,
+    "version": "2.0.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/AkisYTB3/FastChestRevived",
+    "fabric": "fastchestrevived",
+    "authors": [
+     "Akis",
+     "Domi"
+    ],
+    "about": "Renders chests as normal blocks instead of block entities, so big storage rooms stop eating your FPS.",
+    "page": "https://modrinth.com/mod/fastchest-revived",
+    "issues": "https://github.com/YeahAkis/FastChestRevived/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XIGtm28Z",
+    "slug": "no-collision",
+    "name": "NoCollision",
+    "summary": "Removes collision from a few passive mobs to increase FPS and TPS!",
+    "icon": "https://cdn.modrinth.com/data/XIGtm28Z/a685c8c133eac545b079478c8e5cfb8098bce3d1_96.webp",
+    "downloads": 94775,
+    "version": "0.1+mod",
+    "license": "MIT",
+    "source": null,
+    "fabric": "mr_no_collision",
+    "authors": [
+     "sniffercraft34"
+    ],
+    "about": "Removes collision from a few passive mobs to increase FPS and TPS!",
+    "page": "https://modrinth.com/datapack/no-collision",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "eNKAxsVp",
+    "slug": "framepacer",
+    "name": "FramePacer",
+    "summary": "\ud83d\udd25FramePacer - Stable FPS cap without jitters!\ud83d\udd25",
+    "icon": "https://cdn.modrinth.com/data/eNKAxsVp/e2fb576bff7cc416e3b72747d70967c4be083b19.png",
+    "downloads": 44926,
+    "version": "1.3",
+    "license": "MIT",
+    "source": null,
+    "fabric": "framepacer",
+    "authors": [
+     "supcherski"
+    ],
+    "about": "Pace your FPS",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "RdozSWNj",
+    "slug": "breaking-place",
+    "name": "Breaking Place [Block Particle Control]",
+    "summary": "Adds satisfying destruction particles when placing blocks, with full control over block breaking particles! Boost FPS or amplify your visuals.",
+    "icon": "https://cdn.modrinth.com/data/RdozSWNj/6a1a0769547ddb1cae0fece988fdb8580d13a117_96.webp",
+    "downloads": 62882,
+    "version": "2.2.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "breakingplace",
+    "authors": [
+     "xFeneq"
+    ],
+    "about": "Adds satisfying block particles and provides full control over placement and breaking effects.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/breaking-place",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23807654,
+  "sha256": "d3d7e3914f74864fdb010ff4ab64329d6e237bc5ff4a90e7bc18ec3f9751a926",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1af81f692669416a1f54/freecam-particle-rain-fastchest-revived-no-collision-framepacer-breaking-place.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1af81f692669416a1f54/freecam-particle-rain-fastchest-revived-no-collision-framepacer-breaking-place.2.uncmod"
+  ]
  }
 ]

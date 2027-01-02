@@ -4,13 +4,19 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
+| [Particle Rain](https://modrinth.com/mod/particle-rain) | v4.0.5+26.4-fabric | MIT | [source](https://github.com/PigCart/particle-rain) |
+| [FastChest Revived](https://modrinth.com/mod/fastchest-revived) | 2.0.1+fabric-26.4 | MIT | [source](https://github.com/AkisYTB3/FastChestRevived) |
+| [NoCollision](https://modrinth.com/mod/no-collision) | 0.1+mod | MIT |  |
+| [FramePacer](https://modrinth.com/mod/framepacer) | 1.3 | MIT |  |
+| [Breaking Place [Block Particle Control]](https://modrinth.com/mod/breaking-place) | 2.2.1 | MIT |  |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.7.1+26.4.fabric | MIT | [source](https://github.com/squeeglii/BridgingMod) |
 | [Accurate Block Placement Reborn](https://modrinth.com/mod/accurate-block-placement-reborn) | 1.4.13 | MIT | [source](https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn/) |
 | [ItemPhysic Lite](https://modrinth.com/mod/itemphysic-lite) | 1.6.13 | LGPL-2.1-only | [source](https://github.com/CreativeMD/ItemPhysicLite) |
 | [PatPat [Mod & Plugin]](https://modrinth.com/mod/patpat) | 1.3.3+26.4+fabric | LGPL-3.0-only | [source](https://github.com/LopyMine/PatPat) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.2+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.9.12+26.4-fabric | LGPL-3.0-or-later | [source](https://github.com/isXander/YetAnotherConfigLib) |
 | [CreativeCore](https://modrinth.com/mod/creativecore) | 2.14.28 | LGPL-3.0-only | [source](https://github.com/CreativeMD/CreativeCore) |
 | [Tier Tagger](https://modrinth.com/mod/tiertagger) | 2.8.0+mc26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/TierTagger) |
@@ -31,7 +37,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [PandaLib](https://modrinth.com/mod/pandalib) | 1.0.1+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/ThePandaOliver/PandaLib) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
-| [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Shoulder Surfing Reloaded](https://modrinth.com/mod/shoulder-surfing-reloaded) | 26.4.1-5.4.1+fabric | MIT | [source](https://github.com/Exopandora/ShoulderSurfing) |
@@ -63,7 +68,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Emerald Equipment](https://modrinth.com/mod/emerald-equipment) | 2.3.0 | MIT |  |
 | [Easy Magic](https://modrinth.com/mod/easy-magic) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/easymagic) |
 | [Optimal Aim](https://modrinth.com/mod/optimal-aim) | 1.1.7 | Apache-2.0 | [source](https://github.com/sootysplash/optimal-aim) |
-| [Particle Rain](https://modrinth.com/mod/particle-rain) | v4.0.5+26.4-fabric | MIT | [source](https://github.com/PigCart/particle-rain) |
 | [Tier Checker](https://modrinth.com/mod/tier-checker) | 1.3.1+26.4.1-fabric | MIT | [source](https://github.com/pog5/TierChecker) |
 | [BactroMod](https://modrinth.com/mod/bactromod) | 4.5 | LGPL-3.0-only | [source](https://github.com/Bactrosaurus/bactromod) |
 | [In Game Calculator](https://modrinth.com/mod/in-game-calculator) | 1.2.0 | CC0-1.0 |  |
