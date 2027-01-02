@@ -4,6 +4,12 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Command Keys](https://modrinth.com/mod/commandkeys) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/CommandKeys/) |
+| [Time Controller](https://modrinth.com/mod/time-controller) | 1.1.0+26.4.1 | Apache-2.0 | [source](https://github.com/xhyrom/timecontrol) |
+| [Lynx Superpowers](https://modrinth.com/mod/lynx-superpowers) | 1.0.0 | MIT |  |
+| [Gravity Changer Unofficial Port](https://modrinth.com/mod/gravity-changer-unofficial-port) | 1.5.4-beta.1-mc26.4 | MIT | [source](https://github.com/NightEpiphany/gravity-changer-1.21.1) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
 | [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
@@ -17,13 +23,11 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Detail Armor Bar Reconstructed](https://modrinth.com/mod/detail-armor-bar-reconstructed) | 5.5.0-26.4.1-fabric | MIT | [source](https://github.com/coredex-source/DetailArmorBarReconstructed) |
 | [ItemPhysic Lite](https://modrinth.com/mod/itemphysic-lite) | 1.6.13 | LGPL-2.1-only | [source](https://github.com/CreativeMD/ItemPhysicLite) |
 | [Searchables](https://modrinth.com/mod/searchables) | 1.0.1 | MIT | [source](https://github.com/jaredlll08/searchables) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.9.12+26.4-fabric | LGPL-3.0-or-later | [source](https://github.com/isXander/YetAnotherConfigLib) |
 | [Resourceful Config](https://modrinth.com/mod/resourceful-config) | 7.0.0 | MIT | [source](https://github.com/Team-Resourceful/Resourceful-Config) |
 | [EclipseUI](https://modrinth.com/mod/eclipseui) | 1.1.1+mc26.4.1-fabric | MIT | [source](https://github.com/coredex-source/EclipseUI) |
 | [CreativeCore](https://modrinth.com/mod/creativecore) | 2.14.28 | LGPL-3.0-only | [source](https://github.com/CreativeMD/CreativeCore) |
-| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Krypton](https://modrinth.com/mod/krypton) | 0.3.3 | LGPL-3.0-only | [source](https://github.com/astei/krypton) |
 | [Controlify (Controller support)](https://modrinth.com/mod/controlify) | 4.1.0+mc26.4 | LGPL-3.0-or-later | [source](https://github.com/isXander/Controlify) |
 | [Config Manager](https://modrinth.com/mod/configmanager) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/TheBossMagnus/Config-Manager) |
@@ -156,8 +160,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Custom Clear Lag](https://modrinth.com/mod/custom-clear-lag) | 1.2.0+fabric-26.4.1 | MIT | [source](https://github.com/Dreyka-Oas/CustomClearLag) |
 | [Client Sort](https://modrinth.com/mod/clientsort) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/ClientSort) |
 | [FallingTree](https://modrinth.com/mod/fallingtree) | 26.4.1-26.4.1.2 | LGPL-3.0-only | [source](https://github.com/RakambdaOrg/FallingTree) |
-| [Command Keys](https://modrinth.com/mod/commandkeys) | 3.106.0+26.4.1 | Apache-2.0 | [source](https://github.com/TerminalMC/CommandKeys/) |
-| [Time Controller](https://modrinth.com/mod/time-controller) | 1.1.0+26.4.1 | Apache-2.0 | [source](https://github.com/xhyrom/timecontrol) |
 | [Stun Slam Bot](https://modrinth.com/mod/stunslambot) | 3.2+mod | MIT |  |
 | [Nuit](https://modrinth.com/mod/nuit) | mc26.4-1.0.0+fabric | MIT | [source](https://github.com/FlashyReese/nuit) |
 | [Lumenfuchs' Dummy](https://modrinth.com/mod/lumenfuchs-dummy) | 2.0.1+mod | MIT | [source](https://github.com/LumenfuchsStudios/Dummy) |

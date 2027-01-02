@@ -33907,5 +33907,135 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-372a0f35ad03ade356b5/titanium-budgetgamer1503-controlling-debugify-optigui-skyboxify-structure-layout.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-372a0f35ad03ade356b5/titanium-budgetgamer1503-controlling-debugify-optigui-skyboxify-structure-layout.2.uncmod"
   ]
+ },
+ {
+  "id": "048afa3668695604638f",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Zg7T2K7z",
+   "n6jwUlJF",
+   "PBs6hru1",
+   "qaPO9EWt",
+   "3nrO0PUF",
+   "FFM7lJli"
+  ],
+  "at": 1798898064281,
+  "seconds": 511,
+  "mods": [
+   {
+    "project": "65UyswbY",
+    "slug": "commandkeys",
+    "name": "Command Keys",
+    "summary": "A powerful command macro mod.",
+    "icon": "https://cdn.modrinth.com/data/65UyswbY/d3b3bb722591aef4312e67efe4e93d91341e97a7_96.webp",
+    "downloads": 3595191,
+    "version": "3.106.0+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/TerminalMC/CommandKeys/",
+    "fabric": "commandkeys",
+    "authors": [
+     "NotRyken"
+    ],
+    "about": "Send pre-written chat messages and commands using hotkeys.",
+    "page": "https://modrinth.com/project/65UyswbY",
+    "issues": "https://github.com/TerminalMC/CommandKeys/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "HT32RjB5",
+    "slug": "time-controller",
+    "name": "Time Controller",
+    "summary": "Experience seamless control over the flow of time in Minecraft with this mod. It allows you to accelerate, decelerate, or even halt time entirely, all through the use of specific items.",
+    "icon": "https://cdn.modrinth.com/data/HT32RjB5/1da3652d4a6b1568fa9896d87a52936126045c94.png",
+    "downloads": 28844,
+    "version": "1.1.0+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/xhyrom/timecontrol",
+    "fabric": "timecontrol",
+    "authors": [
+     "xHyroM"
+    ],
+    "about": "Control time easily with magic items",
+    "page": "https://xhyrom.dev/",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "Wtkzxpta",
+    "slug": "lynx-superpowers",
+    "name": "Lynx Superpowers",
+    "summary": "Lynx Superpowers introduces a flexible superpower system to Minecraft Fabric: every player can choose a power and activate it using hotkeys. Powers include flight, super speed with time manipulation, invisibility, teleportation and Hulk-like strength.",
+    "icon": "https://cdn.modrinth.com/data/Wtkzxpta/fc7a90eb1edeb63cf8ab62a6e419f782dc22c026_96.webp",
+    "downloads": 2264,
+    "version": "1.0.0",
+    "license": "MIT",
+    "source": null,
+    "fabric": "morph",
+    "authors": [
+     "Liam"
+    ],
+    "about": "Morph into any mob!",
+    "page": "https://fabricmc.net/",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "jwgNKFuT",
+    "slug": "gravity-changer-unofficial-port",
+    "name": "Gravity Changer Unofficial Port",
+    "summary": "Change gravity direction. A higher fabric port of the mod Gravity Changer.",
+    "icon": "https://cdn.modrinth.com/data/jwgNKFuT/0c753151efa14fb0d3007a7c286687b491eddc23.webp",
+    "downloads": 68752,
+    "version": "1.5.4-beta.1-mc26.4",
+    "license": "MIT",
+    "source": "https://github.com/NightEpiphany/gravity-changer-1.21.1",
+    "fabric": "gravity_changer",
+    "authors": [
+     "NightEpiphany"
+    ],
+    "about": "Multiple directional gravity choices for a refreshed survival experience.",
+    "page": "https://modrinth.com/mod/gravity-changer-unofficial-port",
+    "issues": "https://github.com/NightEpiphany/GravityChanger/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23312085,
+  "sha256": "1d65795eb09ae67401577aff3f5ceabe8c2960ceca417820720cfec6e752c015",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-048afa3668695604638f/commandkeys-time-controller-lynx-superpowers-gravity-changer-unofficial-port.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-048afa3668695604638f/commandkeys-time-controller-lynx-superpowers-gravity-changer-unofficial-port.2.uncmod"
+  ]
  }
 ]
