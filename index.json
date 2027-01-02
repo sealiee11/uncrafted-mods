@@ -35849,5 +35849,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9f5e4d9b02024b982612/gnetum.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/d75e2a81c366daa8d1aabae275616678725ef780/gnetum.uncmod"
+ },
+ {
+  "id": "de0f8ca5cd76abd4f78c",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "tShHPbSo",
+   "PBs6hru1"
+  ],
+  "at": 1798908626652,
+  "seconds": 759,
+  "mods": [
+   {
+    "project": "34GeP0Mj",
+    "slug": "svm-powers",
+    "name": "Super Powers",
+    "summary": "SVM Powers is a Super Power datapack adding a variety of abilities, new structures, mobs, items and more!",
+    "icon": "https://cdn.modrinth.com/data/34GeP0Mj/ecdeb73d993935eb7260e4af864622906504228b.gif",
+    "downloads": 210494,
+    "version": "1.86.1+mod",
+    "license": "MIT",
+    "source": null,
+    "fabric": "mr_svm_powers",
+    "authors": [
+     "LordGacie"
+    ],
+    "about": "SVM Powers is a Super Power datapack adding a variety of abilities, new structures, mobs, items and more!",
+    "page": "https://modrinth.com/datapack/svm-powers",
+    "issues": "https://discord.gg/3Ku2mDtTtv",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 27395742,
+  "sha256": "9a1f119b341fcda2506b7f0bc08fd7323463f425b2576909d91d0895f1762e4a",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-de0f8ca5cd76abd4f78c/svm-powers.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-de0f8ca5cd76abd4f78c/svm-powers.2.uncmod"
+  ]
  }
 ]
