@@ -12327,6 +12327,129 @@
   ]
  },
  {
+  "id": "7913853db8de2a1494bb",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "2rMo4j05",
+   "AZf2KONs",
+   "DOlSXTpR",
+   "Anuy7iXg",
+   "CbCWwFEr",
+   "PBs6hru1",
+   "FQknZQd6",
+   "5QONc4PT",
+   "only:3LSDQnDJ+CJtW2DnP+QEakbPvF+QSvN5pBU"
+  ],
+  "at": 1798802487457,
+  "seconds": 936,
+  "mods": [
+   {
+    "project": "CJtW2DnP",
+    "slug": "fastchest-update",
+    "name": "FastChest Update",
+    "summary": "Unofficial port of FastChest with an in-game config screen: chests render as static block models for better FPS, with per-type toggles.",
+    "icon": "https://cdn.modrinth.com/data/CJtW2DnP/ba2743b74019ab59ed1a72b09b1793d1bc20c288_96.webp",
+    "downloads": 20131,
+    "version": "1.12+26.4.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "fastchest",
+    "authors": [
+     "Domi"
+    ],
+    "about": "Makes chests use static block models for improved performance.",
+    "page": "https://domi.re/mc-mods/fastchest",
+    "issues": "https://github.com/FakeDomi/FastChest/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "QEakbPvF",
+    "slug": "tenbees-cart-optimizer",
+    "name": "Tenbees Cart optimizer",
+    "summary": "A lightweight client-side Fabric mod that improves TNT minecart responsiveness, reduces visual ghosting, and offers configurable interaction delays.",
+    "icon": "https://cdn.modrinth.com/data/QEakbPvF/4772170187ef7c46cd83480e4f9adb50e43b6c03_96.webp",
+    "downloads": 1691,
+    "version": "1.1.0+mc26.4",
+    "license": "MIT",
+    "source": null,
+    "fabric": "tenbeescartoptimizer",
+    "authors": [
+     "Tenbees"
+    ],
+    "about": "Faster rail-to-TNT-cart and bow transitions, hotbar prediction and optional spawn timing.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "QSvN5pBU",
+    "slug": "railoptimization",
+    "name": "RailOptimization",
+    "summary": "A simple mod that makes powered/activator rails turn on/off up to 20x faster.",
+    "icon": "https://cdn.modrinth.com/data/QSvN5pBU/5456518fde22b808a8d4c1e4a90a2070be9eb4e6_96.webp",
+    "downloads": 613925,
+    "version": "2.5",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/EasterGhost/RailOptimization",
+    "fabric": "railoptimization",
+    "authors": [
+     "Andrew Elizabeth / EasterGhost"
+    ],
+    "about": "A simple mod that makes powered/activator rails turn on/off up to 10x faster",
+    "page": "https://modrinth.com/mod/railoptimization",
+    "issues": "https://github.com/EasterGhost/RailOptimization/issues",
+    "needs": []
+   },
+   {
+    "project": "3LSDQnDJ",
+    "slug": "inputoptimizer",
+    "name": "Input Optimizer",
+    "summary": "Near-zero client input latency.",
+    "icon": "https://cdn.modrinth.com/data/3LSDQnDJ/102204fab821e020b5e4c6857d67cc2062724cc1_96.webp",
+    "downloads": 81926,
+    "version": "1.3.0-mc26.4.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Kemmlow/inputoptimizer/",
+    "fabric": "inputoptimizer",
+    "authors": [
+     "Kemmlow"
+    ],
+    "about": "Near-zero client input latency.",
+    "page": "https://modrinth.com/mod/inputoptimizer/",
+    "issues": "https://github.com/Kemmlow/inputoptimizer/issues/",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "a2e3f80ce97989f25b86",
+  "size": 21850620,
+  "sha256": "5b29f29ddcf972d27c6abfafed379795a1fb533bf64e308501c69cb27dbd8ca5",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7913853db8de2a1494bb/fastchest-update-tenbees-cart-optimizer-railoptimization-inputoptimizer.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7913853db8de2a1494bb/fastchest-update-tenbees-cart-optimizer-railoptimization-inputoptimizer.2.uncmod"
+  ]
+ },
+ {
   "id": "bbbba47815465da012a7",
   "base": "949c34240cb11e44",
   "versions": [
