@@ -26777,5 +26777,84 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d1efb75783c32efca8bc/mouse-tweaks-optigui-dynamiccrosshair.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/4f434d779ee6d785b7b5718641220364b5295e2a/mouse-tweaks-optigui-dynamiccrosshair.uncmod"
+ },
+ {
+  "id": "3172011ee9a3c27e49f8",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "iAxK81AW",
+   "hUMv6DYO",
+   "PBs6hru1"
+  ],
+  "at": 1798866647158,
+  "seconds": 767,
+  "mods": [
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24978824,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "WnbN2C6I",
+    "slug": "durability-viewer-updated",
+    "name": "Durability Viewer Updated",
+    "summary": "Armor and Tool durability HUD",
+    "icon": "https://cdn.modrinth.com/data/WnbN2C6I/6880399a26205ab2d69c5aa55a6a74af7bcc8412.webp",
+    "downloads": 724343,
+    "version": "26.4.1-1.14.0",
+    "license": "MIT",
+    "source": "https://github.com/fantahund/DurabilityViewer",
+    "fabric": "durabilityviewer",
+    "authors": [
+     "Giselbaer",
+     "fanta"
+    ],
+    "about": "Shows various things about the game:\n- the remaining/missing durability on your armor and tools\n- the amount of arrows in your inventory when you're wielding a bow\n- the number of empty inventory slots\n- timeouts for status effects",
+    "page": "https://modrinth.com/mod/durability-viewer-updated",
+    "issues": "https://github.com/fantahund/DurabilityViewer/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14820531,
+  "sha256": "830540da0fbdd0f4162efd7c6b783a3dbc71c9bc5f021a4252f64ab7f87fd725",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3172011ee9a3c27e49f8/freecam-durability-viewer-updated.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c43b5bb77309d9da9d5f9b77ec2fefab5f77b87f/freecam-durability-viewer-updated.uncmod"
  }
 ]

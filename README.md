@@ -4,10 +4,12 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
+| [Durability Viewer Updated](https://modrinth.com/mod/durability-viewer-updated) | 26.4.1-1.14.0 | MIT | [source](https://github.com/fantahund/DurabilityViewer) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
 | [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Tooltip Scroll](https://modrinth.com/mod/tooltip-scroll) | 1.6.0+26.4 | MIT | [source](https://github.com/Provismet/Tooltip-Scroll-Fabric) |
@@ -32,7 +34,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Signed Paintings](https://modrinth.com/mod/signed-paintings) | 1.2.19-mc26.4 | LGPL-3.0-only | [source](https://github.com/Nettakrim/Signed-Paintings) |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Optimal Aim](https://modrinth.com/mod/optimal-aim) | 1.1.7 | Apache-2.0 | [source](https://github.com/sootysplash/optimal-aim) |
-| [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [HitRange](https://modrinth.com/mod/hitrange) | 1.10.0+mc26.4-fabric | MIT | [source](https://github.com/uku3lig/hitrange) |
 | [Mace "Faah" Sound Effect](https://modrinth.com/mod/mace-meme-faah-sfx) | 1.1.1+26.4-fabric | MIT |  |
 | [ukulib](https://modrinth.com/mod/ukulib) | 2.3.0+26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/ukulib) |
