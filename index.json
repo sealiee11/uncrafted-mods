@@ -34703,5 +34703,83 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-333954ef511979081fd5/tier-checker.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c3b0cfec14ee96f3f650864005c7b9ccb9cd9aa2/tier-checker.uncmod"
+ },
+ {
+  "id": "b8d0233abb3923bd9aef",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "No8SC7HR",
+   "PBs6hru1",
+   "iAxK81AW"
+  ],
+  "at": 1798904558879,
+  "seconds": 374,
+  "mods": [
+   {
+    "project": "nrikgvxm",
+    "slug": "particle-rain",
+    "name": "Particle Rain",
+    "summary": "Replaces weather with prettier particle effects",
+    "icon": "https://cdn.modrinth.com/data/nrikgvxm/e637304d1bec07c39e833d810aa4bdbb9703bf95_96.webp",
+    "downloads": 24830239,
+    "version": "v4.0.5+26.4-fabric",
+    "license": "MIT",
+    "source": "https://github.com/PigCart/particle-rain",
+    "fabric": "particlerain",
+    "authors": [
+     "pigcart"
+    ],
+    "about": "Replaces weather with prettier particle effects",
+    "page": "https://modrinth.com/mod/particle-rain",
+    "issues": "https://github.com/PigCart/particle-rain/issues?q=is%3Aissue",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24985035,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 15377230,
+  "sha256": "297f19270ea21e0dbf2f4c6eb83bb38c262c794a079071b677f07bd9358e7897",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b8d0233abb3923bd9aef/particle-rain-freecam.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/4efe6e7d04ef68d7d6619e88e1915de1f8f4c562/particle-rain-freecam.uncmod"
  }
 ]
