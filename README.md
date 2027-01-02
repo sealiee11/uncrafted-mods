@@ -4,8 +4,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Super Powers](https://modrinth.com/mod/svm-powers) | 1.86.1+mod | MIT |  |
+| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
+| [Infinity Full Bright](https://modrinth.com/mod/infinity-full-bright) | 1.0 | MIT |  |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Super Powers](https://modrinth.com/mod/svm-powers) | 1.86.1+mod | MIT |  |
 | [Gnetum](https://modrinth.com/mod/gnetum) | 4.8.0+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/decce6/Gnetum) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
@@ -30,7 +32,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Easy Magic](https://modrinth.com/mod/easy-magic) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/easymagic) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
-| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Optimal Aim](https://modrinth.com/mod/optimal-aim) | 1.1.7 | Apache-2.0 | [source](https://github.com/sootysplash/optimal-aim) |
 | [Particle Rain](https://modrinth.com/mod/particle-rain) | v4.0.5+26.4-fabric | MIT | [source](https://github.com/PigCart/particle-rain) |
 | [Tier Checker](https://modrinth.com/mod/tier-checker) | 1.3.1+26.4.1-fabric | MIT | [source](https://github.com/pog5/TierChecker) |
