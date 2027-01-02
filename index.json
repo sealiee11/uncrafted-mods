@@ -34037,5 +34037,79 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-048afa3668695604638f/commandkeys-time-controller-lynx-superpowers-gravity-changer-unofficial-port.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-048afa3668695604638f/commandkeys-time-controller-lynx-superpowers-gravity-changer-unofficial-port.2.uncmod"
   ]
+ },
+ {
+  "id": "f11713664b2b71dddc8d",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Zg7T2K7z",
+   "n6jwUlJF",
+   "PBs6hru1",
+   "qaPO9EWt",
+   "3nrO0PUF",
+   "FFM7lJli",
+   "only:Wtkzxpta"
+  ],
+  "at": 1798898064281,
+  "seconds": 511,
+  "mods": [
+   {
+    "project": "Wtkzxpta",
+    "slug": "lynx-superpowers",
+    "name": "Lynx Superpowers",
+    "summary": "Lynx Superpowers introduces a flexible superpower system to Minecraft Fabric: every player can choose a power and activate it using hotkeys. Powers include flight, super speed with time manipulation, invisibility, teleportation and Hulk-like strength.",
+    "icon": "https://cdn.modrinth.com/data/Wtkzxpta/fc7a90eb1edeb63cf8ab62a6e419f782dc22c026_96.webp",
+    "downloads": 2279,
+    "version": "1.0.0",
+    "license": "MIT",
+    "source": null,
+    "fabric": "morph",
+    "authors": [
+     "Liam"
+    ],
+    "about": "Morph into any mob!",
+    "page": "https://fabricmc.net/",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "048afa3668695604638f",
+  "size": 22033844,
+  "sha256": "0d7201c6827dc9fa538a53367593cf4152b69c22e5430fff621d5b28400c1312",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f11713664b2b71dddc8d/lynx-superpowers.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f11713664b2b71dddc8d/lynx-superpowers.2.uncmod"
+  ]
  }
 ]
