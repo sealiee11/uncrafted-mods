@@ -26100,5 +26100,80 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-57b3e98dfbc6977fdb08/smooth-swapping-patpat-titanium-budgetgamer1503-smooth-hud.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-57b3e98dfbc6977fdb08/smooth-swapping-patpat-titanium-budgetgamer1503-smooth-hud.2.uncmod"
   ]
+ },
+ {
+  "id": "c7a0c0ab0b0d03cdc1b9",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "cFubOcXN",
+   "5QONc4PT",
+   "8wGZf6qK",
+   "only:wZNh7SDS"
+  ],
+  "at": 1798862752268,
+  "seconds": 967,
+  "mods": [
+   {
+    "project": "wZNh7SDS",
+    "slug": "smooth-hud",
+    "name": "SmoothHud",
+    "summary": "animate the selected hotbar slot highlight when switching slots",
+    "icon": "https://cdn.modrinth.com/data/wZNh7SDS/1ef7604cae0bc291a616c3db1620d01ed75d9cd5_96.webp",
+    "downloads": 384364,
+    "version": "1.3.2",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/treegfx2/smoothHud",
+    "fabric": "smoothhud",
+    "authors": [
+     "treegfx"
+    ],
+    "about": "Animate the selected hotbar slot highlight when switching slots.",
+    "page": "https://modrinth.com/mod/smooth-hud",
+    "issues": "https://github.com/treegfx2/smoothHud/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "57b3e98dfbc6977fdb08",
+  "size": 22725359,
+  "sha256": "cfc99f57e965015ec280d99f85f248acfcc290e1dd7423d1f60b9ba21343f91a",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c7a0c0ab0b0d03cdc1b9/smooth-hud.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c7a0c0ab0b0d03cdc1b9/smooth-hud.2.uncmod"
+  ]
  }
 ]
