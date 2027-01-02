@@ -4,8 +4,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Anchor's No Shield Delay](https://modrinth.com/mod/anchors-no-shield-delay) | 2.0.0 | MIT |  |
+| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
+| [Chamber Extra Biomes](https://modrinth.com/mod/chamber-extra-biomes) | 1.0.0 | MIT |  |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Anchor's No Shield Delay](https://modrinth.com/mod/anchors-no-shield-delay) | 2.0.0 | MIT |  |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
@@ -22,7 +24,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
 | [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
 | [X Ray (no cheats)](https://modrinth.com/mod/x_ray) | 1.1.1 | MIT |  |
-| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Auto Clicker](https://modrinth.com/mod/auto-clicker) | 26.4.0.1 | MIT | [source](https://github.com/AdvancedXRay/Auto-Clicker-Fabric) |

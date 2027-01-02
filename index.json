@@ -28578,5 +28578,81 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d252a2c48031715d4c41/anchors-no-shield-delay.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/866a04158e5cf65824f49ba8e9a1f7ac26135f86/anchors-no-shield-delay.uncmod"
+ },
+ {
+  "id": "60c8ccf2218b83a88d67",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT",
+   "Fz9Qyvgm",
+   "PBs6hru1"
+  ],
+  "at": 1798876424569,
+  "seconds": 838,
+  "mods": [
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12444,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "iq63GZyt",
+    "slug": "chamber-extra-biomes",
+    "name": "Chamber Extra Biomes",
+    "summary": "Enable Trial Chambers to spawn in biomes added by mods",
+    "icon": "https://cdn.modrinth.com/data/iq63GZyt/5121ec49d6dd396f33e83e61be7287e41e751320.png",
+    "downloads": 8808,
+    "version": "1.0.0",
+    "license": "MIT",
+    "source": null,
+    "fabric": "chamber_extra_biomes",
+    "authors": [
+     "Minor2CCh"
+    ],
+    "about": "Enable Trial Chambers to spawn in biomes added by mods",
+    "page": "https://modrinth.com/datapack/chamber-extra-biomes",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 22825006,
+  "sha256": "f3d4302d596389a0941869f91fe11ac20f4ea36c6b909f4125fa8a253ebbb212",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-60c8ccf2218b83a88d67/titanium-budgetgamer1503-chamber-extra-biomes.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-60c8ccf2218b83a88d67/titanium-budgetgamer1503-chamber-extra-biomes.2.uncmod"
+  ]
  }
 ]
