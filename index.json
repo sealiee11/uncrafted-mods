@@ -30230,5 +30230,81 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-57035bbdfe47a53d6e93/bactromod-mouse-tweaks-clumps-controlify-freecam-titanium-budgetgamer1503.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-57035bbdfe47a53d6e93/bactromod-mouse-tweaks-clumps-controlify-freecam-titanium-budgetgamer1503.2.uncmod"
   ]
+ },
+ {
+  "id": "3b1ef5a21cdfbef7ef85",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ud57MLiP",
+   "PBs6hru1",
+   "pzdze2tj",
+   "VtlA3h1m",
+   "1u3hz6Zk",
+   "f3Fh91cl",
+   "iAxK81AW",
+   "5QONc4PT",
+   "only:DOUdJVEm"
+  ],
+  "at": 1798881192673,
+  "seconds": 1758,
+  "mods": [
+   {
+    "project": "DOUdJVEm",
+    "slug": "controlify",
+    "name": "Controlify (Controller support)",
+    "summary": "Adds the best controller support to Minecraft Java edition!",
+    "icon": "https://cdn.modrinth.com/data/DOUdJVEm/5a6c126c4c761ba3e8e9d3ef09a68e16ff60ff22_96.webp",
+    "downloads": 27274021,
+    "version": "4.1.0+mc26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/Controlify",
+    "fabric": "controlify",
+    "authors": [
+     "isXander"
+    ],
+    "about": "The most advanced controller mod for Minecraft.",
+    "page": "https://github.com/isXander/Controlify",
+    "issues": "https://github.com/isXander/Controlify/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "57035bbdfe47a53d6e93",
+  "size": 24918334,
+  "sha256": "8a566bc8facc6070a73a29d732f6b62d051cc8b026d57a6446818ffbfbb8e47b",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3b1ef5a21cdfbef7ef85/controlify.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3b1ef5a21cdfbef7ef85/controlify.2.uncmod"
+  ]
  }
 ]
