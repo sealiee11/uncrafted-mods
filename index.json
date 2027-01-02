@@ -30845,5 +30845,327 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c0538ed18b6976cfa5a3/hotbar-lag-fixer.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c0538ed18b6976cfa5a3/hotbar-lag-fixer.2.uncmod"
   ]
+ },
+ {
+  "id": "41481063dd191840962c",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "niRl5TE1",
+   "PBs6hru1",
+   "5gm6MHc3",
+   "AzTyvqTN",
+   "iAxK81AW",
+   "wJCR4LOO",
+   "lsOzwrs6",
+   "ZVKXjiHB",
+   "d5ro3xDs",
+   "LwfKbjZG",
+   "3n2ZcTRx",
+   "HKWkXkQi",
+   "C2VhfOLa",
+   "TlU2wfsm",
+   "tLDCFM6O",
+   "ud57MLiP"
+  ],
+  "at": 1798884057149,
+  "seconds": 1704,
+  "mods": [
+   {
+    "project": "JuksLGBQ",
+    "slug": "optigui",
+    "name": "OptiGUI",
+    "summary": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp",
+    "downloads": 29640812,
+    "version": "2.3.0-beta.11+26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/opekope2/OptiGUI",
+    "fabric": "optigui",
+    "authors": [
+     "opekope2"
+    ],
+    "about": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "page": "https://opekope2.dev/OptiGUI",
+    "issues": "https://github.com/opekope2/OptiGUI/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26183543,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24985035,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "lOOpEntO",
+    "slug": "attributefix",
+    "name": "AttributeFix",
+    "summary": "Removes arbitrary limits on Minecraft's attribute system. Fixes MANY mods!",
+    "icon": "https://cdn.modrinth.com/data/lOOpEntO/68a2de475417c87817e11f49beaa903e4774ca20_96.webp",
+    "downloads": 24582297,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/AttributeFix",
+    "fabric": "attributefix",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Extends the maximum attribute ranges to allow for higher values.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/attributefix",
+    "issues": "https://github.com/Darkhax-Minecraft/AttributeFix/issues",
+    "needs": []
+   },
+   {
+    "project": "ydZic5r4",
+    "slug": "smooth-swapping",
+    "name": "Smooth Swapping",
+    "summary": "Moves items smoothly in inventories",
+    "icon": "https://cdn.modrinth.com/data/ydZic5r4/2d949628d59149ec28c08f50f61d2984dd81ecbb_96.webp",
+    "downloads": 9554318,
+    "version": "2.0.0+fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Schauweg/Smooth-Swapping",
+    "fabric": "smooth_swapping",
+    "authors": [
+     "Schauweg",
+     "Riflusso"
+    ],
+    "about": "Animates item swapping inside Inventories",
+    "page": "",
+    "issues": "https://github.com/Schauweg/Smooth-Swapping/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "jlNms3Jp",
+    "slug": "configmanager",
+    "name": "Config Manager",
+    "summary": "Config Manager is a Minecraft mod that allows modpack developers to ship configuration files without messing with the user's preferences",
+    "icon": "https://cdn.modrinth.com/data/jlNms3Jp/bfeb8f1e34a74c5a8f340deaa0354fe3d443e6a8_96.webp",
+    "downloads": 9091835,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/TheBossMagnus/Config-Manager",
+    "fabric": "config_manager",
+    "authors": [
+     "TheBossMagnus"
+    ],
+    "about": "A mod that allows modpack developers to ship configuration files without messing with user's preferences",
+    "page": "https://modrinth.com/mod/configmanager",
+    "issues": "https://github.com/TheBossMagnus/Config-Manager/issues",
+    "needs": []
+   },
+   {
+    "project": "wySVd6d8",
+    "slug": "tooltip-scroll",
+    "name": "Tooltip Scroll",
+    "summary": "The premier Fabric mod that allows you to move/scroll tooltips.",
+    "icon": "https://cdn.modrinth.com/data/wySVd6d8/e410db2a8ad103ba6d7d16602f7747424fcbb530.png",
+    "downloads": 3917210,
+    "version": "1.6.0+26.4",
+    "license": "MIT",
+    "source": "https://github.com/Provismet/Tooltip-Scroll-Fabric",
+    "fabric": "tooltipscroll",
+    "authors": [
+     "Provismet"
+    ],
+    "about": "Allows the tooltip GUI to be moved with the scrollwheel or configurable keys.",
+    "page": "https://github.com/Provismet/Tooltip-Scroll-Fabric",
+    "issues": "https://github.com/Provismet/Tooltip-Scroll-Fabric/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "dv57xmf9",
+    "slug": "cerulean-advancements",
+    "name": "Cerulean",
+    "summary": "Advancements optimization mod, updated fork of Icterine with added features",
+    "icon": "https://cdn.modrinth.com/data/dv57xmf9/5b42e0c801a93151b046a795f5b0a2bda903b7b2_96.webp",
+    "downloads": 3852503,
+    "version": "2.0.1+26.4.1-fabric",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/txnimc/Cerulean",
+    "fabric": "cerulean",
+    "authors": [
+     "ol1v3, Mephodio"
+    ],
+    "about": "Advancements optimization mod, updated fork of Icterine with added features",
+    "page": "https://github.com/txnimc/Cerulean",
+    "issues": "",
+    "needs": []
+   },
+   {
+    "project": "dpkYdLu5",
+    "slug": "tiertagger",
+    "name": "Tier Tagger",
+    "summary": "Display player's PvP Tiers in their nametag! (MCTiers and SubTiers)",
+    "icon": "https://cdn.modrinth.com/data/dpkYdLu5/615620ee7555fdb5d825427a3b63bb6201d073e2_96.webp",
+    "downloads": 3806477,
+    "version": "2.8.0+mc26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/TierTagger",
+    "fabric": "tiertagger",
+    "authors": [
+     "uku",
+     "netiyiy (original creator)"
+    ],
+    "about": "Display player's PvP Tiers in their nametag!",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XoHTb2Ap",
+    "slug": "calcmod",
+    "name": "CalcMod",
+    "summary": "A calculator in your chat with shortcuts designed for Minecraft",
+    "icon": "https://cdn.modrinth.com/data/XoHTb2Ap/fe87f9fb4d48afbe539314b17e1be68ba242e58a.gif",
+    "downloads": 3790708,
+    "version": "1.6.1+fabric.26.4",
+    "license": "MIT",
+    "source": "https://github.com/js802025/calcmod",
+    "fabric": "calcmod",
+    "authors": [
+     "js802025",
+     "shadeydo"
+    ],
+    "about": "A calculator in your chat with shortcuts designed for Minecraft.",
+    "page": "https://github.com/js802025/calcmod",
+    "issues": "https://github.com/js802025/calcmod/issues",
+    "needs": []
+   },
+   {
+    "project": "2Ok6dkOD",
+    "slug": "bactromod",
+    "name": "BactroMod",
+    "summary": "Fullbright, low fire, low shield, item scaling, no fog, no pumpkin blur and more all in one mod!",
+    "icon": "https://cdn.modrinth.com/data/2Ok6dkOD/dcf98a7493e9bf1fced4100b3dc1b8c91b1bb04e.png",
+    "downloads": 2907960,
+    "version": "4.5",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Bactrosaurus/bactromod",
+    "fabric": "bactromod",
+    "authors": [
+     "Bactrosaurus"
+    ],
+    "about": "A lightweight client-side mod with useful visual and gameplay tweaks.",
+    "page": "https://modrinth.com/mod/bactromod",
+    "issues": "https://github.com/Bactrosaurus/bactromod/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   },
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.2+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "Y8uFrUil",
+    "slug": "ukulib",
+    "name": "ukulib",
+    "icon": "https://cdn.modrinth.com/data/Y8uFrUil/3306adc6d3ba21b11bb14f06f00c21cd5f47e506.webp",
+    "version": "2.3.0+26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/ukulib",
+    "fabric": "ukulib",
+    "authors": [
+     "uku"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 24111495,
+  "sha256": "4afd616c6432b9d2f3b50ed38414e363dbe211c4178685bd043cfe19b7a3bc9a",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-41481063dd191840962c/optigui-chatanimation-freecam-attributefix-smooth-swapping-configmanager-tooltip.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-41481063dd191840962c/optigui-chatanimation-freecam-attributefix-smooth-swapping-configmanager-tooltip.2.uncmod"
+  ]
  }
 ]
