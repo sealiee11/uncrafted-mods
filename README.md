@@ -8,9 +8,21 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Chamber Extra Biomes](https://modrinth.com/mod/chamber-extra-biomes) | 1.0.0 | MIT |  |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Anchor's No Shield Delay](https://modrinth.com/mod/anchors-no-shield-delay) | 2.0.0 | MIT |  |
+| [FastChest Update](https://modrinth.com/mod/fastchest-update) | 1.12+26.4.1 | MIT |  |
+| [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
+| [RailOptimization](https://modrinth.com/mod/railoptimization) | 2.5 | GPL-3.0-only | [source](https://github.com/EasterGhost/RailOptimization) |
+| [Input Optimizer](https://modrinth.com/mod/inputoptimizer) | 1.3.0-mc26.4.1 | LGPL-3.0-only | [source](https://github.com/Kemmlow/inputoptimizer/) |
+| [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
+| [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
+| [Elytra Pitch](https://modrinth.com/mod/elytrapitch) | 1.4.6+26.4 | MIT | [source](https://github.com/kennethsible/elytrapitch) |
+| [Cinder (Particle Culling)](https://modrinth.com/mod/cinder-justelias) | 1.2.7 | MIT | [source](https://github.com/ItzjustElias/cinder) |
+| [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
+| [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
+| [Krypton](https://modrinth.com/mod/krypton) | 0.3.3 | LGPL-3.0-only | [source](https://github.com/astei/krypton) |
+| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
+| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
-| [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
 | [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
 | [Searchables](https://modrinth.com/mod/searchables) | 1.0.1 | MIT | [source](https://github.com/jaredlll08/searchables) |
@@ -18,7 +30,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [PatPat [Mod & Plugin]](https://modrinth.com/mod/patpat) | 1.3.3+26.4+fabric | LGPL-3.0-only | [source](https://github.com/LopyMine/PatPat) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
-| [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [Wildlands](https://modrinth.com/mod/wildlands-hunting) | 1.0.1+mc26.4 | MIT |  |
 | [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
 | [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
@@ -37,8 +48,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [AncientCity Locator](https://modrinth.com/mod/ancientcity-locator) | 1.0 | MIT | [source](https://github.com/KAkos1220/AncientCityLocator) |
 | [Aim Assistance](https://modrinth.com/mod/motor-assistance) | 3.3.1-MC26.4.1-fabric | GPL-3.0-only | [source](https://github.com/lilgallon/AimAssistanceMod) |
 | [Armored Elytra](https://modrinth.com/mod/elytra-armor) | 1.17.0 | MIT | [source](https://github.com/DorkixAzIgazi/armored-elytra) |
-| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
-| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Detail Armor Bar Reconstructed](https://modrinth.com/mod/detail-armor-bar-reconstructed) | 5.5.0-26.4.1-fabric | MIT | [source](https://github.com/coredex-source/DetailArmorBarReconstructed) |
 | [EclipseUI](https://modrinth.com/mod/eclipseui) | 1.1.1+mc26.4.1-fabric | MIT | [source](https://github.com/coredex-source/EclipseUI) |
 | [Music Notification](https://modrinth.com/mod/music-notification) | 3.5.0 | LGPL-3.0-only | [source](https://github.com/KosmoMoustache/MusicNotification) |
@@ -47,7 +56,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [NBT Autocomplete](https://modrinth.com/mod/nbt-autocomplete) | 2.1-fabric-26.4 | LGPL-3.0-only | [source](https://github.com/mt1006/mc-nbtac-mod) |
 | [NBT Copy](https://modrinth.com/mod/nbt-copy) | 1.0.5-fabric-26.1 | LGPL-3.0-only | [source](https://codeberg.org/mt1006/mc-metalfences-mod) |
 | [Durability Viewer Updated](https://modrinth.com/mod/durability-viewer-updated) | 26.4.1-1.14.0 | MIT | [source](https://github.com/fantahund/DurabilityViewer) |
-| [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
 | [Tooltip Scroll](https://modrinth.com/mod/tooltip-scroll) | 1.6.0+26.4 | MIT | [source](https://github.com/Provismet/Tooltip-Scroll-Fabric) |
 | [Merl](https://modrinth.com/mod/downloadableducks-merl) | 1.0.0-26.4 | MIT | [source](https://github.com/downloadableduck/merl) |
 | [Smooth Gui](https://modrinth.com/mod/smooth-gui) | 2.1.2+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/SmoothGui) |
@@ -72,7 +80,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | 26.4.3 | MPL-2.0 | [source](https://github.com/Fuzss/armorstatues) |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
-| [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
 | [Legacy Console Edition Swing Animation](https://modrinth.com/mod/legacy-console-edition-swing-animation) | 1.0.8 | MIT |  |
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.9.12+26.4-fabric | LGPL-3.0-or-later | [source](https://github.com/isXander/YetAnotherConfigLib) |
 | [BetterGrassify](https://modrinth.com/mod/bettergrassify) | 1.8.8+fabric.26.3 | Apache-2.0 | [source](https://github.com/UltimatChamp/BetterGrassify) |
@@ -83,7 +90,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Deimos](https://modrinth.com/mod/deimos) | 26.4.1-fabric-3 | MIT | [source](https://github.com/Mars-The-Planet/Deimos) |
 | [Armor Statues Extra Datapack](https://modrinth.com/mod/armor-statues-extra-datapack) | 2.0.2.1+mod | MIT | [source](https://github.com/Tarquitet/armor-statues-extra-datapack) |
 | [SmoothMenu Reloaded](https://modrinth.com/mod/smoothmenu) | 26.4-1.0.0 | MIT | [source](https://github.com/noramibu/SmoothMenuReloaded) |
-| [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
 | [Durability Ping](https://modrinth.com/mod/durability-ping) | 1.5 | MIT | [source](https://github.com/karlsson1000/DurabilityPing) |
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |
 | [DupeMe!](https://modrinth.com/mod/dupeme) | 1.6.1+26.4.1-fabric | BSD-3-Clause | [source](https://github.com/pog5/DupeMe) |
@@ -125,9 +131,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Crystal Macro Mod](https://modrinth.com/mod/crystal-macro) | 2.0.0-port+26.4 | MIT |  |
 | [Bedrock Bridging](https://modrinth.com/mod/bedrock-bridging) | 1.2+mod | MIT | [source](https://github.com/sniffercraft34/Bedrock-Bridging) |
 | [Tick Sync](https://modrinth.com/mod/tick-sync) | 2.2.1 | MIT |  |
-| [FastChest Update](https://modrinth.com/mod/fastchest-update) | 1.12+26.4.1 | MIT |  |
-| [RailOptimization](https://modrinth.com/mod/railoptimization) | 2.5 | GPL-3.0-only | [source](https://github.com/EasterGhost/RailOptimization) |
-| [Input Optimizer](https://modrinth.com/mod/inputoptimizer) | 1.3.0-mc26.4.1 | LGPL-3.0-only | [source](https://github.com/Kemmlow/inputoptimizer/) |
 | [Glow Trims](https://modrinth.com/mod/glow-trims) | 1.1 | MIT | [source](https://github.com/T0RNATO/glow-trims) |
 | [Drop's Flashlight](https://modrinth.com/mod/drops-flashlight) | fabric-26.4-v1.0.3 | GPL-3.0-only | [source](https://github.com/DropOfAWater/drops-flashlight) |
 | [Skyboxify](https://modrinth.com/mod/skyboxify) | 3.6.3 | GPL-3.0-only | [source](https://github.com/Nostalgica-Reverie/Skyboxify/) |
@@ -155,7 +158,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Async Pack Scan](https://modrinth.com/mod/async-pack-scan) | 26.4.0 | MIT | [source](https://git.frohnmeyer-wds.de/JfMods/async-pack-scan) |
 | [LibJF](https://modrinth.com/mod/libjf) | 26.4.3 | LGPL-3.0-or-later | [source](https://git.frohnmeyer-wds.de/JfMods/LibJF) |
 | [Tweakeroo](https://modrinth.com/mod/tweakeroo) | 0.31.3 | LGPL-3.0-only | [source](https://github.com/maruohon/tweakeroo/) |
-| [Krypton](https://modrinth.com/mod/krypton) | 0.3.3 | LGPL-3.0-only | [source](https://github.com/astei/krypton) |
 | [Modify Player Data](https://modrinth.com/mod/modify-player-data) | 0.4.3-26.4 | LGPL-3.0-only | [source](https://github.com/eclipseisoffline/modifyplayerdata) |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | 26.4.1-0.0.12-fabric | LGPL-3.0-only | [source](https://github.com/50ap5ud5/BoatItemView) |
 | [Shield Stun](https://modrinth.com/mod/shieldstun) | 0.1.7+26.4.1 | LGPL-3.0-only | [source](https://github.com/Libreh/ShieldStun) |

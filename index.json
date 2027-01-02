@@ -28525,6 +28525,298 @@
   ]
  },
  {
+  "id": "dc06260d5a6fa5b8cc71",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "DOlSXTpR",
+   "Anuy7iXg",
+   "CbCWwFEr",
+   "PBs6hru1",
+   "FQknZQd6",
+   "VtlA3h1m",
+   "iAxK81AW",
+   "2GpZGMXi",
+   "FFM7lJli",
+   "b0vcPPiq",
+   "2rMo4j05",
+   "niRl5TE1",
+   "5gm6MHc3",
+   "2nI9XGAq"
+  ],
+  "at": 1798875847865,
+  "seconds": 3036,
+  "mods": [
+   {
+    "project": "CJtW2DnP",
+    "slug": "fastchest-update",
+    "name": "FastChest Update",
+    "summary": "Unofficial port of FastChest with an in-game config screen: chests render as static block models for better FPS, with per-type toggles.",
+    "icon": "https://cdn.modrinth.com/data/CJtW2DnP/ba2743b74019ab59ed1a72b09b1793d1bc20c288_96.webp",
+    "downloads": 20229,
+    "version": "1.12+26.4.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "fastchest",
+    "authors": [
+     "Domi"
+    ],
+    "about": "Makes chests use static block models for improved performance.",
+    "page": "https://domi.re/mc-mods/fastchest",
+    "issues": "https://github.com/FakeDomi/FastChest/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "QEakbPvF",
+    "slug": "tenbees-cart-optimizer",
+    "name": "Tenbees Cart optimizer",
+    "summary": "A lightweight client-side Fabric mod that improves TNT minecart responsiveness, reduces visual ghosting, and offers configurable interaction delays.",
+    "icon": "https://cdn.modrinth.com/data/QEakbPvF/4772170187ef7c46cd83480e4f9adb50e43b6c03_96.webp",
+    "downloads": 1774,
+    "version": "1.1.0+mc26.4",
+    "license": "MIT",
+    "source": null,
+    "fabric": "tenbeescartoptimizer",
+    "authors": [
+     "Tenbees"
+    ],
+    "about": "Faster rail-to-TNT-cart and bow transitions, hotbar prediction and optional spawn timing.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "QSvN5pBU",
+    "slug": "railoptimization",
+    "name": "RailOptimization",
+    "summary": "A simple mod that makes powered/activator rails turn on/off up to 20x faster.",
+    "icon": "https://cdn.modrinth.com/data/QSvN5pBU/5456518fde22b808a8d4c1e4a90a2070be9eb4e6_96.webp",
+    "downloads": 614539,
+    "version": "2.5",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/EasterGhost/RailOptimization",
+    "fabric": "railoptimization",
+    "authors": [
+     "Andrew Elizabeth / EasterGhost"
+    ],
+    "about": "A simple mod that makes powered/activator rails turn on/off up to 10x faster",
+    "page": "https://modrinth.com/mod/railoptimization",
+    "issues": "https://github.com/EasterGhost/RailOptimization/issues",
+    "needs": []
+   },
+   {
+    "project": "3LSDQnDJ",
+    "slug": "inputoptimizer",
+    "name": "Input Optimizer",
+    "summary": "Near-zero client input latency.",
+    "icon": "https://cdn.modrinth.com/data/3LSDQnDJ/102204fab821e020b5e4c6857d67cc2062724cc1_96.webp",
+    "downloads": 82471,
+    "version": "1.3.0-mc26.4.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Kemmlow/inputoptimizer/",
+    "fabric": "inputoptimizer",
+    "authors": [
+     "Kemmlow"
+    ],
+    "about": "Near-zero client input latency.",
+    "page": "https://modrinth.com/mod/inputoptimizer/",
+    "issues": "https://github.com/Kemmlow/inputoptimizer/issues/",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46372221,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24981078,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "NSHJxibg",
+    "slug": "elytrapitch",
+    "name": "Elytra Pitch",
+    "summary": "A customizable elytra HUD to maintain optimal pitch, monitor flight stats, and track durability.",
+    "icon": "https://cdn.modrinth.com/data/NSHJxibg/3c979f5b222c633f7eae89b819dbedaa0bcb0d83.png",
+    "downloads": 403346,
+    "version": "1.4.6+26.4",
+    "license": "MIT",
+    "source": "https://github.com/kennethsible/elytrapitch",
+    "fabric": "elytrapitch",
+    "authors": [
+     "FatalFlare"
+    ],
+    "about": "Adds an elytra HUD for maintaining optimal pitch.",
+    "page": "https://modrinth.com/project/elytrapitch",
+    "issues": "https://github.com/kennethsible/elytrapitch/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "veRuWh3p",
+    "slug": "cinder-justelias",
+    "name": "Cinder (Particle Culling)",
+    "summary": "A lightweight Fabric mod that makes particles way less laggy, without making them look worse.",
+    "icon": "https://cdn.modrinth.com/data/veRuWh3p/86e14b7e17c4d264a06be69c53200f1c6bcc8e7d_96.webp",
+    "downloads": 1275,
+    "version": "1.2.7",
+    "license": "MIT",
+    "source": "https://github.com/ItzjustElias/cinder",
+    "fabric": "cinder",
+    "authors": [
+     "Elias"
+    ],
+    "about": "A particle engine optimization mod!",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "5eVpQJSP",
+    "slug": "fastserverpings",
+    "name": "Fast Server Pings",
+    "summary": "Rewritten server ping pipeline using optimized Netty I/O, along with SWR caching.",
+    "icon": "https://cdn.modrinth.com/data/5eVpQJSP/160b7a2f9e98b7790bdbb2c5181b28024e54694c_96.webp",
+    "downloads": 1484509,
+    "version": "1.1.6+26.4",
+    "license": "MIT",
+    "source": "https://github.com/vansencool/FastServerPings",
+    "fabric": "fastserverpings",
+    "authors": [
+     "vansen"
+    ],
+    "about": "Rewritten server ping pipeline using optimized Netty I/O, reduced overhead, and SWR caching for faster server lists on Fabric.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "JuksLGBQ",
+    "slug": "optigui",
+    "name": "OptiGUI",
+    "summary": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp",
+    "downloads": 29636030,
+    "version": "2.3.0-beta.11+26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/opekope2/OptiGUI",
+    "fabric": "optigui",
+    "authors": [
+     "opekope2"
+    ],
+    "about": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "page": "https://opekope2.dev/OptiGUI",
+    "issues": "https://github.com/opekope2/OptiGUI/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "fQEb0iXm",
+    "slug": "krypton",
+    "name": "Krypton",
+    "summary": "A mod to optimize the Minecraft networking stack",
+    "icon": "https://cdn.modrinth.com/data/fQEb0iXm/3ea60899d060a9286e03b87bfa9e71d0cbe2dde7_96.webp",
+    "downloads": 48438892,
+    "version": "0.3.3",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/astei/krypton",
+    "fabric": "krypton",
+    "authors": [
+     "tuxed"
+    ],
+    "about": "A Fabric mod that optimizes the Minecraft networking stack and entity tracker.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 1,
+  "room": 59,
+  "size": 24181898,
+  "sha256": "ae9daccdfffd0a51c19f02ed16a47d618395b45e69d80d176d378ae0d0b05b9f",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-dc06260d5a6fa5b8cc71/fastchest-update-tenbees-cart-optimizer-railoptimization-inputoptimizer-clumps-f.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-dc06260d5a6fa5b8cc71/fastchest-update-tenbees-cart-optimizer-railoptimization-inputoptimizer-clumps-f.2.uncmod"
+  ]
+ },
+ {
   "id": "d252a2c48031715d4c41",
   "base": "949c34240cb11e44",
   "versions": [
