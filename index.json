@@ -36645,5 +36645,147 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-909168eafb28cd958a3b/veinminer-shoulder-surfing-reloaded.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-909168eafb28cd958a3b/veinminer-shoulder-surfing-reloaded.2.uncmod"
   ]
+ },
+ {
+  "id": "1f015fa5ab477fb933aa",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "iAxK81AW",
+   "5QONc4PT",
+   "Anuy7iXg",
+   "3vL3AIxh",
+   "PBs6hru1"
+  ],
+  "at": 1798911976484,
+  "seconds": 992,
+  "mods": [
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56582202,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24990116,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12538,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "QEakbPvF",
+    "slug": "tenbees-cart-optimizer",
+    "name": "Tenbees Cart optimizer",
+    "summary": "A lightweight client-side Fabric mod that improves TNT minecart responsiveness, reduces visual ghosting, and offers configurable interaction delays.",
+    "icon": "https://cdn.modrinth.com/data/QEakbPvF/4772170187ef7c46cd83480e4f9adb50e43b6c03_96.webp",
+    "downloads": 1798,
+    "version": "1.1.0+mc26.4",
+    "license": "MIT",
+    "source": null,
+    "fabric": "tenbeescartoptimizer",
+    "authors": [
+     "Tenbees"
+    ],
+    "about": "Faster rail-to-TNT-cart and bow transitions, hotbar prediction and optional spawn timing.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "summary": "Take full control over your vanilla game",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "downloads": 12568134,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ],
+    "about": "Carpet made out of fabric",
+    "page": "https://github.com/gnembon/fabric-carpet",
+    "issues": "https://github.com/gnembon/fabric-carpet/issues",
+    "needs": [],
+    "fixed": true
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 4,
+  "room": 59,
+  "size": 24884416,
+  "sha256": "f5e4c97c0adde7204f877a7c8c32ef78859239b8e5b4d1d82f313832071b3dcc",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1f015fa5ab477fb933aa/chat-heads-freecam-titanium-budgetgamer1503-tenbees-cart-optimizer-carpet.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1f015fa5ab477fb933aa/chat-heads-freecam-titanium-budgetgamer1503-tenbees-cart-optimizer-carpet.2.uncmod"
+  ]
  }
 ]
