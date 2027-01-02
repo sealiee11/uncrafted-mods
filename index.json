@@ -29536,5 +29536,92 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0abf15b38f6ce3655659/safecrystal-crystalcarpetaddition.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0abf15b38f6ce3655659/safecrystal-crystalcarpetaddition.2.uncmod"
   ]
+ },
+ {
+  "id": "5462dfd146594dc66065",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "NqrrfeJC",
+   "PBs6hru1",
+   "ptla8gjQ",
+   "3vL3AIxh",
+   "FFM7lJli",
+   "only:AsLLfeLa"
+  ],
+  "at": 1798878159770,
+  "seconds": 983,
+  "mods": [
+   {
+    "project": "AsLLfeLa",
+    "slug": "safecrystal",
+    "name": "Safe Crystals",
+    "summary": "Prevents punching obsidian while holding an end crystal (client-side).",
+    "icon": "https://cdn.modrinth.com/data/AsLLfeLa/c497b76074c849c5826d99f319921c6c971b5942_96.webp",
+    "downloads": 33670,
+    "version": "S1",
+    "license": "MIT",
+    "source": "https://github.com/mrkoszos/nocrystalbreak",
+    "fabric": "nocrystalbreak",
+    "authors": [
+     "mrkoszos"
+    ],
+    "about": "Faster, safer crystal placement.",
+    "page": "https://modrinth.com/mod/safecrystal",
+    "issues": "https://github.com/mrkoszos/nocrystalbreak/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "TQTTVgYE",
+    "slug": "carpet",
+    "name": "Carpet",
+    "icon": "https://cdn.modrinth.com/data/TQTTVgYE/3ad650635d067b6bfa09403cf5e70e0947a05c07_96.webp",
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/gnembon/fabric-carpet",
+    "fabric": "carpet",
+    "authors": [
+     "gnembon, ..."
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "0abf15b38f6ce3655659",
+  "size": 23588947,
+  "sha256": "6730a0e8611b0a9534b13cd1478c37f72ee01836e95957d66e8cce5be71b0e6d",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5462dfd146594dc66065/safecrystal.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5462dfd146594dc66065/safecrystal.2.uncmod"
+  ]
  }
 ]
