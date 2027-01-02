@@ -26552,5 +26552,117 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7e049ed36859d485ad3e/tooltip-scroll.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/3466bc820d83117e1a730b64b5cbf01467a110bf/tooltip-scroll.uncmod"
+ },
+ {
+  "id": "d1efb75783c32efca8bc",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "niRl5TE1",
+   "5gm6MHc3",
+   "k4hDkApQ"
+  ],
+  "at": 1798865480165,
+  "seconds": 1440,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69572141,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "JuksLGBQ",
+    "slug": "optigui",
+    "name": "OptiGUI",
+    "summary": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp",
+    "downloads": 29623107,
+    "version": "2.3.0-beta.11+26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/opekope2/OptiGUI",
+    "fabric": "optigui",
+    "authors": [
+     "opekope2"
+    ],
+    "about": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "page": "https://opekope2.dev/OptiGUI",
+    "issues": "https://github.com/opekope2/OptiGUI/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23254682,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 15095177,
+  "sha256": "2cc5bbf669b1552be93b45b3ddf9472ed4bfbcc9a2c46bdb3b6805a419afa991",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d1efb75783c32efca8bc/mouse-tweaks-optigui-dynamiccrosshair.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/4f434d779ee6d785b7b5718641220364b5295e2a/mouse-tweaks-optigui-dynamiccrosshair.uncmod"
  }
 ]
