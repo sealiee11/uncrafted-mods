@@ -34781,5 +34781,96 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b8d0233abb3923bd9aef/particle-rain-freecam.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/4efe6e7d04ef68d7d6619e88e1915de1f8f4c562/particle-rain-freecam.uncmod"
+ },
+ {
+  "id": "c3ed602a2bd82f195085",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT",
+   "PNtplZhQ",
+   "PBs6hru1",
+   "FFM7lJli"
+  ],
+  "at": 1798905314984,
+  "seconds": 370,
+  "mods": [
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12499,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "dvXkdgAc",
+    "slug": "optimal-aim",
+    "name": "Optimal Aim",
+    "summary": "Optimal aim renders a cube on other entities to aid in aiming and best utilizing your reach. Aimed towards pvp.",
+    "icon": "https://cdn.modrinth.com/data/dvXkdgAc/935b3c3c7c0e019c9e63b2707d080cac1ad493c1_96.webp",
+    "downloads": 390821,
+    "version": "1.1.7",
+    "license": "Apache-2.0",
+    "source": "https://github.com/sootysplash/optimal-aim",
+    "fabric": "optimalaim",
+    "authors": [
+     "Sootysplash"
+    ],
+    "about": "This mod renders a cube at the best place to aim for optimal reach utilization.",
+    "page": "https://github.com/sootysplash",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14592036,
+  "sha256": "b224c1cdbcab3cc05ede929a7b438582a9d522797ae8f9e8981846155212821f",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c3ed602a2bd82f195085/titanium-budgetgamer1503-optimal-aim.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/2bf90a4dd8de678bb112b2c3de9e8180cfedc43c/titanium-budgetgamer1503-optimal-aim.uncmod"
  }
 ]
