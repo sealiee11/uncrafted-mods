@@ -4,9 +4,13 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Blur+](https://modrinth.com/mod/blur-plus) | 6.4.1+26.4-fabric | MIT | [source](https://github.com/Motschen/Blur) |
+| [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
+| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Chamber Extra Biomes](https://modrinth.com/mod/chamber-extra-biomes) | 1.0.0 | MIT |  |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Anchor's No Shield Delay](https://modrinth.com/mod/anchors-no-shield-delay) | 2.0.0 | MIT |  |
 | [FastChest Update](https://modrinth.com/mod/fastchest-update) | 1.12+26.4.1 | MIT |  |
 | [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
@@ -20,7 +24,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
 | [Krypton](https://modrinth.com/mod/krypton) | 0.3.3 | LGPL-3.0-only | [source](https://github.com/astei/krypton) |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
-| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
@@ -39,7 +42,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Auto Clicker](https://modrinth.com/mod/auto-clicker) | 26.4.0.1 | MIT | [source](https://github.com/AdvancedXRay/Auto-Clicker-Fabric) |
 | [Auto Totem](https://modrinth.com/mod/autototemmod) | 2.1.1 | MIT | [source](https://github.com/MrLan112/Auto-Totem) |
-| [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Multi Key Bindings](https://modrinth.com/mod/multi-key-bindings) | 1.4.1+26.4.1 | GPL-3.0-only | [source](https://github.com/kennybc/multi-key-bindings) |
 | [VeinMiner Enchantment](https://modrinth.com/mod/veinminer-enchantment) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Better End Sky](https://modrinth.com/mod/better-end-sky) | 0.3.2+26.4 | MIT | [source](https://github.com/PinkGoosik/better-end-sky) |
@@ -51,7 +53,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Detail Armor Bar Reconstructed](https://modrinth.com/mod/detail-armor-bar-reconstructed) | 5.5.0-26.4.1-fabric | MIT | [source](https://github.com/coredex-source/DetailArmorBarReconstructed) |
 | [EclipseUI](https://modrinth.com/mod/eclipseui) | 1.1.1+mc26.4.1-fabric | MIT | [source](https://github.com/coredex-source/EclipseUI) |
 | [Music Notification](https://modrinth.com/mod/music-notification) | 3.5.0 | LGPL-3.0-only | [source](https://github.com/KosmoMoustache/MusicNotification) |
-| [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Status Effect Bars](https://modrinth.com/mod/status-effect-bars) | 1.0.13 | LGPL-3.0-only | [source](https://github.com/A5b84/status-effect-bars) |
 | [NBT Autocomplete](https://modrinth.com/mod/nbt-autocomplete) | 2.1-fabric-26.4 | LGPL-3.0-only | [source](https://github.com/mt1006/mc-nbtac-mod) |
 | [NBT Copy](https://modrinth.com/mod/nbt-copy) | 1.0.5-fabric-26.1 | LGPL-3.0-only | [source](https://codeberg.org/mt1006/mc-metalfences-mod) |
