@@ -30771,5 +30771,79 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6981a3b6cc79570f3c45/structure-layout-optimizer.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6981a3b6cc79570f3c45/structure-layout-optimizer.2.uncmod"
   ]
+ },
+ {
+  "id": "c0538ed18b6976cfa5a3",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "LMoUD09i",
+   "PBs6hru1",
+   "wgWQV1e7",
+   "2rMo4j05",
+   "dEeROMbu",
+   "only:rrWdhjP0"
+  ],
+  "at": 1798883803358,
+  "seconds": 586,
+  "mods": [
+   {
+    "project": "rrWdhjP0",
+    "slug": "hotbar-lag-fixer",
+    "name": "Async Hotbars",
+    "summary": "Minecraft mod that reduces brief hotbar lag by handling large item data asynchronously, preventing client freezes when saving or opening the creative saved item hotbar. Fixes freeze stutter when saving hotbars.",
+    "icon": "https://cdn.modrinth.com/data/rrWdhjP0/ac4fbc6907e77a0b2c2d9e3d5fedf1b5673ae4b3.webp",
+    "downloads": 35171,
+    "version": "1.1.1",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/xpncvr/hotbar-lag-fixer",
+    "fabric": "hotbarlagfixer",
+    "authors": [
+     "xpncvr"
+    ],
+    "about": "This mod fixes the brief freeze of your game when saving to or loading a large hotbar file",
+    "page": "https://github.com/xpncvr/hotbar-lag-fixer",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "M1953qlQ",
+    "slug": "resourceful-config",
+    "name": "Resourceful Config",
+    "icon": "https://cdn.modrinth.com/data/M1953qlQ/cadcab644905f7e9ee92220d29f5c27113eb167b_96.webp",
+    "version": "7.0.0",
+    "license": "MIT",
+    "source": "https://github.com/Team-Resourceful/Resourceful-Config",
+    "fabric": "resourcefulconfig",
+    "authors": [
+     "ThatGravyBoat"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "1d56d5ccb89050a0bbfb",
+  "size": 21908604,
+  "sha256": "dddc873e8ae51a0497822808acc2fed9f5e76d10705596858ea00529f1ca61a3",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c0538ed18b6976cfa5a3/hotbar-lag-fixer.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c0538ed18b6976cfa5a3/hotbar-lag-fixer.2.uncmod"
+  ]
  }
 ]
