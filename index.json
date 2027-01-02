@@ -32174,5 +32174,165 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1f10c0a56b50e98bf59e/auto-totem-replace.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/242e28eca214e9ab428a79a6f405d84a3d4a7f2f/auto-totem-replace.uncmod"
+ },
+ {
+  "id": "28efed36531649c47cb1",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "VtlA3h1m",
+   "PBs6hru1",
+   "5C1GGVsL",
+   "qOsXcXDx",
+   "aX3G2hNC",
+   "RT248t07",
+   "5QONc4PT"
+  ],
+  "at": 1798891033146,
+  "seconds": 566,
+  "mods": [
+   {
+    "project": "Wnxd13zP",
+    "slug": "clumps",
+    "name": "Clumps",
+    "summary": "Clumps XP orbs together to reduce lag",
+    "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+    "downloads": 46389866,
+    "version": "26.4.1.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Clumps",
+    "fabric": "clumps",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Clumps xp orbs together.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues",
+    "needs": []
+   },
+   {
+    "project": "V1c2WNSt",
+    "slug": "glowing-trims-mod",
+    "name": "Glowing Trims Mod",
+    "summary": "Glowing Trims adds permanent glow to armor trims.",
+    "icon": "https://cdn.modrinth.com/data/V1c2WNSt/3e5157b8a5b7a6e35388faf98f41d588126d978c_96.webp",
+    "downloads": 801917,
+    "version": "fabric-1.1.26.4.x",
+    "license": "MIT",
+    "source": null,
+    "fabric": "glowing_trims",
+    "authors": [
+     "terex-mint"
+    ],
+    "about": "Glowing Trims adds permanent glow or a configurable pulse to armor trims.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "qSi8eOwr",
+    "slug": "player-health-indicators-unofficial",
+    "name": "Player Health Indicators Unofficial",
+    "summary": "Displays a health bar above players",
+    "icon": "https://cdn.modrinth.com/data/qSi8eOwr/77f8ff5f133de0ef6570d1eabd6ca103194b1a91_96.webp",
+    "downloads": 108807,
+    "version": "1.1.1",
+    "license": "MIT",
+    "source": "https://github.com/Gaider10/PlayerHealthIndicators",
+    "fabric": "healthindicators",
+    "authors": [
+     "Gaider10"
+    ],
+    "about": "Displays a health bar above players.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "opk07DIE",
+    "slug": "armor-durability-indicator",
+    "name": "Armor Durability Indicator",
+    "summary": "Changes the colour of armour based on its durability",
+    "icon": "https://cdn.modrinth.com/data/opk07DIE/bbf5b2be8db33bdfea7fb22a5c15511db0dbecbf_96.webp",
+    "downloads": 193,
+    "version": "26.4-26.4.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "armordurabilityindicator",
+    "authors": [
+     "GAMER_TIGE99"
+    ],
+    "about": "Worn armour changes colour by its remaining durability: green when healthy, through yellow and orange, to red when it is about to break. Durability bars and tooltips are coloured too, with a colour-blind palette and a full in-game settings screen.",
+    "page": "https://gamertige.site/",
+    "issues": "https://github.com/GAMERTIGE/ArmorDurabilityIndicator/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "D3lssbuQ",
+    "slug": "munch",
+    "name": "Munch",
+    "summary": "Eating and drinking animations for every food, modded ones included. Each chew takes a bite out of it, and drinks drain as you sip.",
+    "icon": "https://cdn.modrinth.com/data/D3lssbuQ/23e055f1639acda38ce9321b94d87f186e5741dd.gif",
+    "downloads": 3197,
+    "version": "1.0.6+fabric-mc26.4",
+    "license": "MIT",
+    "source": null,
+    "fabric": "munch",
+    "authors": [
+     "comedy01"
+    ],
+    "about": "Eating and drinking animations. Food gets bitten down with every chew, and drinks drain as you sip, for every food and drink, modded ones included. Client-side only.",
+    "page": "https://github.com/comedy01/Munch",
+    "issues": "https://github.com/comedy01/Munch/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12511,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23024987,
+  "sha256": "cf9e0a00961b57647989b94a4bc9951fe820847e4affc505dc048ae3bdc7d853",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-28efed36531649c47cb1/clumps-glowing-trims-mod-player-health-indicators-unofficial-armor-durability-in.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-28efed36531649c47cb1/clumps-glowing-trims-mod-player-health-indicators-unofficial-armor-durability-in.2.uncmod"
+  ]
  }
 ]
