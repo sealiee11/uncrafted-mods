@@ -34480,5 +34480,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-033808308c781e3b1598/veinminer-autototemmod.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-033808308c781e3b1598/veinminer-autototemmod.2.uncmod"
   ]
+ },
+ {
+  "id": "fd6574462b28c228f3d7",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "saKiUyjw",
+   "PBs6hru1"
+  ],
+  "at": 1798900371574,
+  "seconds": 520,
+  "mods": [
+   {
+    "project": "TGChcbfg",
+    "slug": "in-game-calculator",
+    "name": "In Game Calculator",
+    "summary": "Adds a /calculator command to Minecraft for quick in-game math. Supports basic operations, parentheses, crafting math, coordinate conversions, hopper timers, geometry, time conversions, and random number generation \u2014 perfect for builders, redstone engineer",
+    "icon": "https://cdn.modrinth.com/data/TGChcbfg/e44fc8cc0efd1f4bbf24ca33a77f4eb5a46b1f2b_96.webp",
+    "downloads": 4021,
+    "version": "1.2.0",
+    "license": "CC0-1.0",
+    "source": null,
+    "fabric": "ig-calculator",
+    "authors": [
+     "hindustani_gamer_fardin"
+    ],
+    "about": "This mod creates a special command known as /calculator to do in-game calculations",
+    "page": "https://fabricmc.net/",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14342022,
+  "sha256": "78533af1fd3714d4ff54cad404e4436db7d71c9574ba166e2d12f400b6c3fc8c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fd6574462b28c228f3d7/in-game-calculator.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/e71cd18351caf4cf7e1f1546c7af807765e81419/in-game-calculator.uncmod"
  }
 ]
