@@ -36256,5 +36256,84 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ac0600a9f189f76214ac/titanium-budgetgamer1503-trim-preview-scientify-piechart-glsl-panorama-commandke.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ac0600a9f189f76214ac/titanium-budgetgamer1503-trim-preview-scientify-piechart-glsl-panorama-commandke.2.uncmod"
   ]
+ },
+ {
+  "id": "476c6056b121fdc98eef",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT",
+   "l0MaO8Ly",
+   "PBs6hru1",
+   "pfJnl01Y",
+   "aoTDfjqM",
+   "VoX4gi1r",
+   "Zg7T2K7z",
+   "XgwNNyXi",
+   "TNaEBIUF",
+   "I9vIzztk",
+   "only:O9TFn6US"
+  ],
+  "at": 1798910077655,
+  "seconds": 783,
+  "mods": [
+   {
+    "project": "O9TFn6US",
+    "slug": "string-duper-fix-remover",
+    "name": "String Duper Restorer",
+    "summary": "Removes MC-129055 / MC-59471 patches, making the string duper work on 1.21.2+",
+    "icon": "https://cdn.modrinth.com/data/O9TFn6US/9fe208aa4926ca4c8b65edc769706dc939e35600_96.webp",
+    "downloads": 206851,
+    "version": "1.13",
+    "license": "AGPL-3.0-or-later",
+    "source": "https://github.com/ticua07/stringduperfix/",
+    "fabric": "stringduperfix",
+    "authors": [
+     "ticua07",
+     "WinExp"
+    ],
+    "about": "Removes MC-129055 / MC-59471 patches, making the string duper work on 1.21.2+",
+    "page": "https://github.com/ticua07/stringduperfix",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "NTFkcp6E",
+    "slug": "elib",
+    "name": "Elib",
+    "icon": "https://cdn.modrinth.com/data/NTFkcp6E/3b8e475f414f6747fac6a2553b96348145b2706b.png",
+    "version": "2.0.2+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Elpu7/Elib",
+    "fabric": "elib",
+    "authors": [
+     "Elpu7"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "ac0600a9f189f76214ac",
+  "size": 22995977,
+  "sha256": "c88c8499d5db33666e29c57b6ded2a76ad59bd443a241afcfd6e8a2771975359",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-476c6056b121fdc98eef/string-duper-fix-remover.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-476c6056b121fdc98eef/string-duper-fix-remover.2.uncmod"
+  ]
  }
 ]
