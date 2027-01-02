@@ -33089,5 +33089,61 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-73997770316bf71b2ac5/veinminer-veinminer-client-chat-heads-carry-on-chatanimation-particle-rain-dynam.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-73997770316bf71b2ac5/veinminer-veinminer-client-chat-heads-carry-on-chatanimation-particle-rain-dynam.2.uncmod"
   ]
+ },
+ {
+  "id": "14cc85a5049124b60702",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "wpG2GGLU",
+   "PBs6hru1"
+  ],
+  "at": 1798895288590,
+  "seconds": 568,
+  "mods": [
+   {
+    "project": "Wgw8z8bz",
+    "slug": "waveyelytra",
+    "name": "WaveyElytra",
+    "summary": "Replaces the static elytra with simulated wings.",
+    "icon": "https://cdn.modrinth.com/data/Wgw8z8bz/1f0fef7dd723f5e4638873be74f108df41f1efa2_96.webp",
+    "downloads": 2565,
+    "version": "1.0.1+26.4",
+    "license": "MIT",
+    "source": "https://github.com/EnotikSergo/waveyelytra",
+    "fabric": "waveyelytra",
+    "authors": [
+     "EnotikSergo"
+    ],
+    "about": "Replaces the static elytra with simulated wings.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14500708,
+  "sha256": "c911e0b1497b84afcac22f1bc12cb95a969a04f567ca1421b25184050aa8e5b3",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-14cc85a5049124b60702/waveyelytra.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/21cfd2e3d40c5cede0183668098e79fe67a26de1/waveyelytra.uncmod"
  }
 ]
