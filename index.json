@@ -27907,5 +27907,67 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9ab762cb06e9c15ca391/freecam-titanium-budgetgamer1503-pvptweak.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/7e03b86580a530f3d42206bd4ce6d66e1b708028/freecam-titanium-budgetgamer1503-pvptweak.uncmod"
+ },
+ {
+  "id": "91c5c2f9f0cad49cc556",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "v8YkKEKN"
+  ],
+  "at": 1798871154278,
+  "seconds": 1005,
+  "mods": [
+   {
+    "project": "Wb5oqrBJ",
+    "slug": "chat-heads",
+    "name": "Chat Heads",
+    "summary": "See who you're chatting with!",
+    "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+    "downloads": 56549936,
+    "version": "1.3.8",
+    "license": "MPL-2.0",
+    "source": "https://github.com/dzwdz/chat_heads",
+    "fabric": "chat_heads",
+    "authors": [
+     "dzwdz",
+     "Fourmisain"
+    ],
+    "about": "See who are you chatting with!\nThis mod adds player heads next to their chat messages.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "r8hnR3m9",
+    "slug": "x_ray",
+    "name": "X Ray (no cheats)",
+    "summary": "Find ores in mines faster and easier.",
+    "icon": "https://cdn.modrinth.com/data/r8hnR3m9/2d8ba063feeef5c9ea0378f4216645f0bb77bdfb_96.webp",
+    "downloads": 1008661,
+    "version": "1.1.1",
+    "license": "MIT",
+    "source": null,
+    "fabric": "x_ray",
+    "authors": [
+     "BizCub"
+    ],
+    "about": "Find ores faster and easier",
+    "page": "https://modrinth.com/project/r8hnR3m9",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 22693145,
+  "sha256": "4ed1b6159c3e22b3b835e3dc51a52119fcbccf8e0b9a740f20fd00554f4ac89c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-91c5c2f9f0cad49cc556/chat-heads-xray.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-91c5c2f9f0cad49cc556/chat-heads-xray.2.uncmod"
+  ]
  }
 ]
