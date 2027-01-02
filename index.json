@@ -37275,5 +37275,76 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fa69691a529a9764e7c6/veinminer-xray.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-fa69691a529a9764e7c6/veinminer-xray.2.uncmod"
   ]
+ },
+ {
+  "id": "e2c99d0d835cecb71bc4",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "C2VhfOLa",
+   "TlU2wfsm",
+   "PBs6hru1"
+  ],
+  "at": 1798913255678,
+  "seconds": 547,
+  "mods": [
+   {
+    "project": "dpkYdLu5",
+    "slug": "tiertagger",
+    "name": "Tier Tagger",
+    "summary": "Display player's PvP Tiers in their nametag! (MCTiers and SubTiers)",
+    "icon": "https://cdn.modrinth.com/data/dpkYdLu5/615620ee7555fdb5d825427a3b63bb6201d073e2_96.webp",
+    "downloads": 3807638,
+    "version": "2.8.0+mc26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/TierTagger",
+    "fabric": "tiertagger",
+    "authors": [
+     "uku",
+     "netiyiy (original creator)"
+    ],
+    "about": "Display player's PvP Tiers in their nametag!",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "Y8uFrUil",
+    "slug": "ukulib",
+    "name": "ukulib",
+    "icon": "https://cdn.modrinth.com/data/Y8uFrUil/3306adc6d3ba21b11bb14f06f00c21cd5f47e506.webp",
+    "version": "2.3.0+26.4-fabric",
+    "license": "MPL-2.0",
+    "source": "https://github.com/uku3lig/ukulib",
+    "fabric": "ukulib",
+    "authors": [
+     "uku"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14495054,
+  "sha256": "50ccf7458501edf43e28c7dff62788090963f5a3019366d73857870891781d2f",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e2c99d0d835cecb71bc4/tiertagger.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/64cadb79e5d44b7dcfd65ad3b30ffb3aaff0f98e/tiertagger.uncmod"
  }
 ]
