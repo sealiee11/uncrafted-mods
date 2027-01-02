@@ -4,12 +4,14 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Panda's Falling Trees](https://modrinth.com/mod/pandas-falling-trees) | 1.0.1+26.4.1-fabric | GPL-3.0-only | [source](https://github.com/ThePandaOliver/Pandas-Falling-Trees) |
+| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
+| [PandaLib](https://modrinth.com/mod/pandalib) | 1.0.1+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/ThePandaOliver/PandaLib) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
-| [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Tenbees Cart optimizer](https://modrinth.com/mod/tenbees-cart-optimizer) | 1.1.0+mc26.4 | MIT |  |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Shoulder Surfing Reloaded](https://modrinth.com/mod/shoulder-surfing-reloaded) | 26.4.1-5.4.1+fabric | MIT | [source](https://github.com/Exopandora/ShoulderSurfing) |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
@@ -215,8 +217,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Better Mace](https://modrinth.com/mod/mace) | 1.0.0 | Apache-2.0 | [source](https://github.com/Eclipse-Studios/better_maces) |
 | [Expanded Mace Enchantings](https://modrinth.com/mod/expanded-mace-enchantings) | 1.13.1+mod | Apache-2.0 |  |
 | [Better Than Mending](https://modrinth.com/mod/better-than-mending) | 2.3.0 | LGPL-3.0-only | [source](https://github.com/legobmw99/BetterThanMending) |
-| [Panda's Falling Trees](https://modrinth.com/mod/pandas-falling-trees) | 1.0.1+26.4.1-fabric | GPL-3.0-only | [source](https://github.com/ThePandaOliver/Pandas-Falling-Trees) |
-| [PandaLib](https://modrinth.com/mod/pandalib) | 1.0.1+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/ThePandaOliver/PandaLib) |
 | [Minecraft but Crouching dupes items](https://modrinth.com/mod/minecraft-but-crouching-dupes-items) | 1.3 | MIT |  |
 | [Heart Indicator](https://modrinth.com/mod/heart-indicator) | 26.4.1 | MIT |  |
 | [Easy NPC](https://modrinth.com/mod/easy-npc) | 7.25.0 | MIT | [source](https://github.com/MarkusBordihn/BOs-Easy-NPC) |
