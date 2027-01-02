@@ -24181,5 +24181,61 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-be460000fad21eb5f939/server-side-horror.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-be460000fad21eb5f939/server-side-horror.2.uncmod"
   ]
+ },
+ {
+  "id": "6cc0dd5f993d8d360237",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "DCkXnx6u",
+   "FFM7lJli"
+  ],
+  "at": 1798855373280,
+  "seconds": 1290,
+  "mods": [
+   {
+    "project": "x02cBj9Y",
+    "slug": "status-effect-bars",
+    "name": "Status Effect Bars",
+    "summary": "Adds customizable bars to the status effects overlay to show the remaining duration of effects.",
+    "icon": "https://cdn.modrinth.com/data/x02cBj9Y/7ee93fac37512f4f04aa82f15deada7b2ca9269f.png",
+    "downloads": 8800749,
+    "version": "1.0.13",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/A5b84/status-effect-bars",
+    "fabric": "status-effect-bars",
+    "authors": [
+     "A5b84"
+    ],
+    "about": "Adds small customizable bars to the status effects overlay and in the inventory to show the remaining duration of effects.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/status-effect-bars",
+    "issues": "https://github.com/A5b84/status-effect-bars/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14497040,
+  "sha256": "40b5418cbf88399f3bc5afc4719c0579aeeba2ec75c2bd362b4850523fee839c",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6cc0dd5f993d8d360237/status-effect-bars.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/e953080a777a3e4ac9f6291006de5e72a10c91ce/status-effect-bars.uncmod"
  }
 ]
