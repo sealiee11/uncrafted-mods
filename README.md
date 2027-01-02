@@ -4,9 +4,11 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Music Notification](https://modrinth.com/mod/music-notification) | 3.5.0 | LGPL-3.0-only | [source](https://github.com/KosmoMoustache/MusicNotification) |
+| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [Durability Viewer Updated](https://modrinth.com/mod/durability-viewer-updated) | 26.4.1-1.14.0 | MIT | [source](https://github.com/fantahund/DurabilityViewer) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
 | [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
@@ -21,7 +23,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [SmoothHud](https://modrinth.com/mod/smooth-hud) | 1.3.2 | LGPL-3.0-or-later | [source](https://github.com/treegfx2/smoothHud) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
 | [OmniMiner with Bedrock Edition](https://modrinth.com/mod/omniminer-with-bedrock-edition) | 2.1.2 | MIT |  |
-| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Auto Aim](https://modrinth.com/mod/auto-aim) | 1.4.3 | MIT |  |
 | [Auto Reauth](https://modrinth.com/mod/auto-reauth) | 0.4.1 | MIT | [source](https://github.com/Basicprogrammer10/auto-reauth) |
 | [Auto Totem](https://modrinth.com/mod/autototemmod) | 2.1.1 | MIT | [source](https://github.com/MrLan112/Auto-Totem) |

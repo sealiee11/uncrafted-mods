@@ -26916,5 +26916,75 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-19c6ff636019059dbe61/durability-viewer-updated.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/3289d3df1ff7193e5f2da9dabc2ee8953bffd83b/durability-viewer-updated.uncmod"
+ },
+ {
+  "id": "3d6c249f0f8c6d436607",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "UPDP7xy7",
+   "FFM7lJli",
+   "PBs6hru1"
+  ],
+  "at": 1798867258654,
+  "seconds": 554,
+  "mods": [
+   {
+    "project": "A4YQgwzz",
+    "slug": "music-notification",
+    "name": "Music Notification",
+    "summary": "Configure visual notifications when music is played in-game",
+    "icon": "https://cdn.modrinth.com/data/A4YQgwzz/cb98214bb1f4ecb2bcb2072759b4ab4a76ec0deb.png",
+    "downloads": 6317983,
+    "version": "3.5.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/KosmoMoustache/MusicNotification",
+    "fabric": "musicnotification",
+    "authors": [
+     "KosmoMoustache"
+    ],
+    "about": "Configure visual notifications when music is played in-game.",
+    "page": "https://mod.kosmo.ovh/",
+    "issues": "https://github.com/KosmoMoustache/MusicNotification/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14625662,
+  "sha256": "6bb4659b03684a3bb3418846a4f15e5686fd9da74662d3807666de92c1091d57",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3d6c249f0f8c6d436607/music-notification.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/2a0c9df03c13123c8ef3206442a934de30323104/music-notification.uncmod"
  }
 ]
