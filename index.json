@@ -29286,5 +29286,95 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-40e7f5fd4c687e3a0af2/blur-plus-veinminer-client.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/d37019b7f191f84227d681f2ef47e964bcba698c/blur-plus-veinminer-client.uncmod"
+ },
+ {
+  "id": "cfdb867e669478396aa9",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Id5RL4JD",
+   "PBs6hru1",
+   "p2BbfNB8",
+   "8NK9x1R9",
+   "5gm6MHc3",
+   "only:NK39zBp2"
+  ],
+  "at": 1798877020447,
+  "seconds": 885,
+  "mods": [
+   {
+    "project": "NK39zBp2",
+    "slug": "blur-plus",
+    "name": "Blur+",
+    "summary": "Spices up the boring vanilla blur effect \u2013 featuring animations, colors and lots of customizability!",
+    "icon": "https://cdn.modrinth.com/data/NK39zBp2/1bb976c95042f20f26e27e6c4eb9e359e45d5002.webp",
+    "downloads": 12268694,
+    "version": "6.4.1+26.4-fabric",
+    "license": "MIT",
+    "source": "https://github.com/Motschen/Blur",
+    "fabric": "blur",
+    "authors": [
+     "Motschen",
+     "amiralimollaei",
+     "tterrag1098",
+     "Pyrofab"
+    ],
+    "about": "Various enhancements for the blur effect behind Minecraft GUIs",
+    "page": "https://modrinth.com/mod/blur-fabric",
+    "issues": "https://github.com/Motschen/Blur/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "OhduvhIc",
+    "slug": "veinminer",
+    "name": "VeinMiner",
+    "icon": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
+    "version": "2.14.1",
+    "license": "AGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "only": "40e7f5fd4c687e3a0af2",
+  "size": 14393871,
+  "sha256": "1eae5a43aaefce9085d1679917b470fb7076d078a95915638748ba464cb65d39",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cfdb867e669478396aa9/blur-plus.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/eba3423cc51a1a4c9b2a517c4c50995bd96a7129/blur-plus.uncmod"
  }
 ]
