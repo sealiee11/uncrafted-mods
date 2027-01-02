@@ -29376,5 +29376,61 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cfdb867e669478396aa9/blur-plus.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/eba3423cc51a1a4c9b2a517c4c50995bd96a7129/blur-plus.uncmod"
+ },
+ {
+  "id": "cc045cd9293d56bf9128",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "uCwd87ML",
+   "PBs6hru1"
+  ],
+  "at": 1798877903050,
+  "seconds": 956,
+  "mods": [
+   {
+    "project": "KTpFotEw",
+    "slug": "multigolem",
+    "name": "MultiGolem",
+    "summary": "This project adds the ability to create new golems out of Lapis, Copper, Gold, Redstone, Emerald, Diamond, and Netherite blocks that have special abilities beyond the basic Iron Golem",
+    "icon": "https://cdn.modrinth.com/data/KTpFotEw/139dd4e05c538fa955ac542acb248be6345700bd_96.webp",
+    "downloads": 6656,
+    "version": "0.8.3+mc26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/TnTBass/multigolem",
+    "fabric": "multigolem",
+    "authors": [
+     "Tyler",
+     "Charles"
+    ],
+    "about": "Adds Copper, Gold, Emerald, Diamond, Netherite, and Zombie Iron Golem variants. Server-side functional; vanilla clients welcome.",
+    "page": "https://modrinth.com/mod/multigolem",
+    "issues": "https://github.com/TnTBass/multigolem/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23244558,
+  "sha256": "d71ae197a3be2703e9f0524cfdacd3c6cae65c090739e02a676c62172c0310c8",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cc045cd9293d56bf9128/multigolem.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cc045cd9293d56bf9128/multigolem.2.uncmod"
+  ]
  }
 ]
