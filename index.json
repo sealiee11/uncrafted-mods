@@ -27288,5 +27288,75 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3d6c249f0f8c6d436607/music-notification.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/2a0c9df03c13123c8ef3206442a934de30323104/music-notification.uncmod"
+ },
+ {
+  "id": "2e79b3ac9fcde6051688",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "TTwBD8Jb",
+   "PBs6hru1",
+   "ij9kKdpN"
+  ],
+  "at": 1798867709692,
+  "seconds": 857,
+  "mods": [
+   {
+    "project": "Si9Uim4y",
+    "slug": "detail-armor-bar-reconstructed",
+    "name": "Detail Armor Bar Reconstructed",
+    "summary": "More details about armor in the armor bar!",
+    "icon": "https://cdn.modrinth.com/data/Si9Uim4y/01f8bfb3455a5c13bdd8bc3402e4779ecf3b7bbe_96.webp",
+    "downloads": 5289470,
+    "version": "5.5.0-26.4.1-fabric",
+    "license": "MIT",
+    "source": "https://github.com/coredex-source/DetailArmorBarReconstructed",
+    "fabric": "detailabreconst",
+    "authors": [
+     "coredex-source"
+    ],
+    "about": "Show more details of armors in Armor bar!",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "99cGtHRy",
+    "slug": "eclipseui",
+    "name": "EclipseUI",
+    "icon": "https://cdn.modrinth.com/data/99cGtHRy/34be6e13fc6d04cd70b58632249eb69ab47d8ea7_96.webp",
+    "version": "1.1.1+mc26.4.1-fabric",
+    "license": "MIT",
+    "source": "https://github.com/coredex-source/EclipseUI",
+    "fabric": "eclipseui",
+    "authors": [
+     "coredex-source"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14535298,
+  "sha256": "a0ee8ca580de5d2b509676cd161bbfc8bfe203256ff8357a521e2c87099963a1",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-2e79b3ac9fcde6051688/detail-armor-bar-reconstructed.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/b8ad07a2e8467b920281747a06d27a4778648206/detail-armor-bar-reconstructed.uncmod"
  }
 ]
