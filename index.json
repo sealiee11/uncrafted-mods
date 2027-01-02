@@ -31398,5 +31398,62 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5dd2dce2f95896624cc7/mouse-tweaks-clumps-freecam-chatanimation-dynamiccrosshair.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-5dd2dce2f95896624cc7/mouse-tweaks-clumps-freecam-chatanimation-dynamiccrosshair.2.uncmod"
   ]
+ },
+ {
+  "id": "b385cd1433c2710daf7c",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "iAxK81AW",
+   "PBs6hru1"
+  ],
+  "at": 1798886180264,
+  "seconds": 650,
+  "mods": [
+   {
+    "project": "XeEZ3fK2",
+    "slug": "freecam",
+    "name": "Freecam",
+    "summary": "A highly customizable freecam mod.",
+    "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+    "downloads": 24984252,
+    "version": "1.6.1",
+    "license": "MIT",
+    "source": "https://github.com/MinecraftFreecam/Freecam",
+    "fabric": "freecam",
+    "authors": [
+     "hashalite",
+     "Matt Sturgeon"
+    ],
+    "about": "A highly customizable freecam mod.",
+    "page": "https://minecraftfreecam.github.io/",
+    "issues": "https://github.com/MinecraftFreecam/Freecam/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14618038,
+  "sha256": "02b7664785f40b7066fa1770c66520d6cdcb459271c70084e99e4df95d3aafc8",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b385cd1433c2710daf7c/freecam.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/47c9c2e0d59d86848667ce5755ce81dda99b1240/freecam.uncmod"
  }
 ]
