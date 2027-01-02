@@ -35286,5 +35286,81 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a5c9714ed33a42c210be/clumps-chatanimation-attributefix-ping-wheel-player-health-indicators-unofficial.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-a5c9714ed33a42c210be/clumps-chatanimation-attributefix-ping-wheel-player-health-indicators-unofficial.2.uncmod"
   ]
+ },
+ {
+  "id": "c4e10b1c6a53f6e44f6e",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "VtlA3h1m",
+   "PBs6hru1",
+   "AzTyvqTN",
+   "wJCR4LOO",
+   "lsOzwrs6",
+   "SeRyrq5v",
+   "qOsXcXDx",
+   "only:qSi8eOwr"
+  ],
+  "at": 1798907289653,
+  "seconds": 711,
+  "mods": [
+   {
+    "project": "qSi8eOwr",
+    "slug": "player-health-indicators-unofficial",
+    "name": "Player Health Indicators Unofficial",
+    "summary": "Displays a health bar above players",
+    "icon": "https://cdn.modrinth.com/data/qSi8eOwr/77f8ff5f133de0ef6570d1eabd6ca103194b1a91_96.webp",
+    "downloads": 108895,
+    "version": "1.1.1",
+    "license": "MIT",
+    "source": "https://github.com/Gaider10/PlayerHealthIndicators",
+    "fabric": "healthindicators",
+    "authors": [
+     "Gaider10"
+    ],
+    "about": "Displays a health bar above players.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "a5c9714ed33a42c210be",
+  "size": 21934382,
+  "sha256": "72e43d6a98d95df820f867074c2f449381a7a05fda16646a745dc304424dba06",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c4e10b1c6a53f6e44f6e/player-health-indicators-unofficial.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-c4e10b1c6a53f6e44f6e/player-health-indicators-unofficial.2.uncmod"
+  ]
  }
 ]
