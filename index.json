@@ -31587,5 +31587,80 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d99e53f99f418afaaf26/mouse-tweaks-krypton-optigui-forcecloseworldloadingscreen.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d99e53f99f418afaaf26/mouse-tweaks-krypton-optigui-forcecloseworldloadingscreen.2.uncmod"
   ]
+ },
+ {
+  "id": "84c19016a5de57148369",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "2nI9XGAq",
+   "niRl5TE1",
+   "5gm6MHc3",
+   "whlVilfC",
+   "only:blWBX5n1"
+  ],
+  "at": 1798886590245,
+  "seconds": 1511,
+  "mods": [
+   {
+    "project": "blWBX5n1",
+    "slug": "forcecloseworldloadingscreen",
+    "name": "kennytvs-epic-force-close-loading-screen-mod-for-fabric",
+    "summary": "Instantly closes the loading terrain screen on world changing and drastically reduces the resource pack loading screen duration",
+    "icon": "https://cdn.modrinth.com/data/blWBX5n1/d492b6615d766b09e2e5a274f224e1649dbeea21_96.webp",
+    "downloads": 8764897,
+    "version": "2.3.8",
+    "license": "MIT",
+    "source": "https://github.com/kennytv/kennytvs-epic-force-close-loading-screen-mod-for-fabric/",
+    "fabric": "forcecloseworldloadingscreen",
+    "authors": [
+     "kennytv"
+    ],
+    "about": "Force closes the level receiving and resource pack loading screen instead of having to wait for the chunks you're in to be sent",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "d99e53f99f418afaaf26",
+  "size": 22550257,
+  "sha256": "dc3a1cee5d07f7f620a23a050fe22196aaba0991bbbfaaab517da63062731ae4",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-84c19016a5de57148369/forcecloseworldloadingscreen.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-84c19016a5de57148369/forcecloseworldloadingscreen.2.uncmod"
+  ]
  }
 ]
