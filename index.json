@@ -24756,5 +24756,75 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bcf9ab5141c65d68c516/mouse-tweaks-chat-heads-bettergrassify.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/f746e31b23ace4eb7da200edcef9ff5659ea71f3/mouse-tweaks-chat-heads-bettergrassify.uncmod"
+ },
+ {
+  "id": "7e1158b80cbfb9500237",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "Hlm5aSDO",
+   "f3Fh91cl",
+   "PBs6hru1"
+  ],
+  "at": 1798856542281,
+  "seconds": 486,
+  "mods": [
+   {
+    "project": "vdmoLRYa",
+    "slug": "legacy-console-edition-swing-animation",
+    "name": "Legacy Console Edition Swing Animation",
+    "summary": "This mod brings the TU13 swing animation to Java Edition.",
+    "icon": "https://cdn.modrinth.com/data/vdmoLRYa/3582b676a3718a3b773767e8acaa7a04d43dd5ed_96.webp",
+    "downloads": 906,
+    "version": "1.0.8",
+    "license": "MIT",
+    "source": null,
+    "fabric": "legacy-broken-swing-animation",
+    "authors": [
+     "NILLYY"
+    ],
+    "about": "Brings back the nostalgic TU13 'choppy' arm movement",
+    "page": "https://fabricmc.net/",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "1eAoo2KR",
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+    "version": "3.9.12+26.4-fabric",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/isXander/YetAnotherConfigLib",
+    "fabric": "yet_another_config_lib_v3",
+    "authors": [
+     "isXander"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14456779,
+  "sha256": "3eec7243939fccedacb0eac8e98f9f7e676ff5df20205b70ea2f2279c33fb128",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7e1158b80cbfb9500237/legacy-console-edition-swing-animation.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/b6b4ce5816d274bbba4c75b5b41138ae0a967d72/legacy-console-edition-swing-animation.uncmod"
  }
 ]
