@@ -4,8 +4,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [Show My Maps](https://modrinth.com/mod/show-my-maps) | 1.4.2+26.4.1 | MIT | [source](https://github.com/DragonX1901/show-my-maps) |
+| [Scarecrows](https://modrinth.com/mod/scarecrows) | v1.2.1 | MIT | [source](https://github.com/bl4ckscor3/Scarecrows) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
+| [Show My Maps](https://modrinth.com/mod/show-my-maps) | 1.4.2+26.4.1 | MIT | [source](https://github.com/DragonX1901/show-my-maps) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
@@ -24,7 +26,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Item Scroller](https://modrinth.com/mod/item-scroller) | 0.34.3 | LGPL-3.0-only | [source](https://github.com/maruohon/itemscroller/) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.1+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
-| [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [MaLiLib](https://modrinth.com/mod/malilib) | 0.31.2 | LGPL-3.0-only | [source](https://github.com/maruohon/malilib/) |
 | [Mindful Darkness](https://modrinth.com/mod/mindful-darkness) | 26.4.1 | MPL-2.0 | [source](https://github.com/Fuzss/mindfuldarkness) |

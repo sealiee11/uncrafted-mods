@@ -22884,5 +22884,74 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b4caa6d1b6aae6edccd1/show-my-maps.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b4caa6d1b6aae6edccd1/show-my-maps.2.uncmod"
   ]
+ },
+ {
+  "id": "85cde809c70d0ef2cfff",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "kQU02Zii",
+   "PBs6hru1",
+   "m3XFVcWH"
+  ],
+  "at": 1798848256872,
+  "seconds": 879,
+  "mods": [
+   {
+    "project": "qsyWSAhB",
+    "slug": "scarecrows",
+    "name": "Scarecrows",
+    "summary": "Adds scarecrows that keep monsters (and animals if you want) off your lawn.",
+    "icon": "https://cdn.modrinth.com/data/qsyWSAhB/f6ae8d15a96709a72bb934a98c8b012151b75587_96.webp",
+    "downloads": 9623,
+    "version": "v1.2.1",
+    "license": "MIT",
+    "source": "https://github.com/bl4ckscor3/Scarecrows",
+    "fabric": "scarecrows",
+    "authors": [
+     "bl4ckscor3"
+    ],
+    "about": "Adds scarecrows that keep monsters (and animals if you want) off your lawn.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/scarecrows",
+    "issues": "https://github.com/bl4ckscor3/Scarecrows/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 21727477,
+  "sha256": "046b663888f6fc0d30188cc5bd5c13ce8b7e498c5dba7570ee12329295b87766",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-85cde809c70d0ef2cfff/scarecrows.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-85cde809c70d0ef2cfff/scarecrows.2.uncmod"
+  ]
  }
 ]
