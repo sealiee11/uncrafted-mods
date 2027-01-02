@@ -35981,5 +35981,64 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3bcadd8a696fc60a2e9f/titanium-budgetgamer1503-infinity-full-bright.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/cb69566b85b3c376afa1c6cba43e194724fa1831/titanium-budgetgamer1503-infinity-full-bright.uncmod"
+ },
+ {
+  "id": "bcdce4907a45943d29d2",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "5QONc4PT",
+   "OLArY7Y1",
+   "PBs6hru1",
+   "only:Oss1vzIR"
+  ],
+  "at": 1798909082652,
+  "seconds": 808,
+  "mods": [
+   {
+    "project": "Oss1vzIR",
+    "slug": "infinity-full-bright",
+    "name": "Infinity Full Bright",
+    "summary": "Press \"I\" to toggle Full Bright in Minecraft. Night Vision \nClient-side",
+    "icon": "https://cdn.modrinth.com/data/Oss1vzIR/e45a238ce285afd75dc37d912c191f11a26633f5_96.webp",
+    "downloads": 23969,
+    "version": "1.0",
+    "license": "MIT",
+    "source": null,
+    "fabric": "infinityfullbright",
+    "authors": [
+     "USeAr3658"
+    ],
+    "about": "Toggle FullBright with a single keybind (default: I).",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "only": "3bcadd8a696fc60a2e9f",
+  "size": 13719660,
+  "sha256": "79cb28eff27a655f38c8b1b533b12ac111b053b7575c0bfea693f79d7f33e04b",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-bcdce4907a45943d29d2/infinity-full-bright.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/9739731ee3e976aa8c520007eb34a8bf29f06207/infinity-full-bright.uncmod"
  }
 ]
