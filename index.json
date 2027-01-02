@@ -28178,5 +28178,65 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d2d93b6d5f56b490355d/carry-on-chatanimation-freecam-wildlands-hunting.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d2d93b6d5f56b490355d/carry-on-chatanimation-freecam-wildlands-hunting.2.uncmod"
   ]
+ },
+ {
+  "id": "566236af95d67df08e3b",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "vOtUnmZZ",
+   "PBs6hru1",
+   "AzTyvqTN",
+   "iAxK81AW",
+   "YA1oSB7A",
+   "only:x3g5qeDV"
+  ],
+  "at": 1798871913370,
+  "seconds": 942,
+  "mods": [
+   {
+    "project": "x3g5qeDV",
+    "slug": "wildlands-hunting",
+    "name": "Wildlands",
+    "summary": "Nineteen wild species that see, hear and smell you. Track, watch, photograph or hunt them through four seasons.",
+    "icon": "https://cdn.modrinth.com/data/x3g5qeDV/fab3bc741b75f7f464b5e4c71738bee95fc1e1f2_96.webp",
+    "downloads": 359,
+    "version": "1.0.1+mc26.4",
+    "license": "MIT",
+    "source": null,
+    "fabric": "wildlands",
+    "authors": [
+     "16zk"
+    ],
+    "about": "Nineteen wild species: deer, roe deer, boars, moose, bison, mouflons, ibex, chamois, marmots, brown bears, lynx, badgers, raccoons, squirrels, hares, ducks, geese, partridges and pheasants that see, hear and smell you, flee in herds, charge, bleed and leave tracks to follow. Seasons change their lives. Watch them with binoculars, a camera and trail cameras, or hunt with a bow, crossbow, shotgun or rifle: where you hit matters. Butcher the carcass with a hunting knife and mount your trophies.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "only": "d2d93b6d5f56b490355d",
+  "size": 27233255,
+  "sha256": "41ec679aa518a800dc24711cbed93218d4003a4befd8fad09d39b45563b4fb58",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-566236af95d67df08e3b/wildlands-hunting.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-566236af95d67df08e3b/wildlands-hunting.2.uncmod"
+  ]
  }
 ]
