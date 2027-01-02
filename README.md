@@ -4,13 +4,15 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
+| [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [X Ray (no cheats)](https://modrinth.com/mod/x_ray) | 1.1.1 | MIT |  |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
-| [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Auto Clicker](https://modrinth.com/mod/auto-clicker) | 26.4.0.1 | MIT | [source](https://github.com/AdvancedXRay/Auto-Clicker-Fabric) |
 | [Auto Totem](https://modrinth.com/mod/autototemmod) | 2.1.1 | MIT | [source](https://github.com/MrLan112/Auto-Totem) |
@@ -72,12 +74,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Server-Side Horror](https://modrinth.com/mod/server-side-horror) | 26.4.1-fabric-5.4 | MIT | [source](https://github.com/Mars-The-Planet/server-side-horror) |
 | [Deimos](https://modrinth.com/mod/deimos) | 26.4.1-fabric-3 | MIT | [source](https://github.com/Mars-The-Planet/Deimos) |
 | [Debugify](https://modrinth.com/mod/debugify) | 26.4.1.0 | LGPL-3.0-only | [source](https://github.com/isXander/Debugify/) |
-| [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
 | [Armor Statues Extra Datapack](https://modrinth.com/mod/armor-statues-extra-datapack) | 2.0.2.1+mod | MIT | [source](https://github.com/Tarquitet/armor-statues-extra-datapack) |
 | [SmoothMenu Reloaded](https://modrinth.com/mod/smoothmenu) | 26.4-1.0.0 | MIT | [source](https://github.com/noramibu/SmoothMenuReloaded) |
 | [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
 | [Durability Ping](https://modrinth.com/mod/durability-ping) | 1.5 | MIT | [source](https://github.com/karlsson1000/DurabilityPing) |
-| [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
 | [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |

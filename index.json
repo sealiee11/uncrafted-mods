@@ -27969,5 +27969,95 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-91c5c2f9f0cad49cc556/chat-heads-xray.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-91c5c2f9f0cad49cc556/chat-heads-xray.2.uncmod"
   ]
+ },
+ {
+  "id": "092726b4df8ae2777155",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "k4hDkApQ",
+   "PBs6hru1",
+   "wJCR4LOO",
+   "lsOzwrs6"
+  ],
+  "at": 1798871613253,
+  "seconds": 1334,
+  "mods": [
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23258205,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "lOOpEntO",
+    "slug": "attributefix",
+    "name": "AttributeFix",
+    "summary": "Removes arbitrary limits on Minecraft's attribute system. Fixes MANY mods!",
+    "icon": "https://cdn.modrinth.com/data/lOOpEntO/68a2de475417c87817e11f49beaa903e4774ca20_96.webp",
+    "downloads": 24577777,
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/AttributeFix",
+    "fabric": "attributefix",
+    "authors": [
+     "Darkhax"
+    ],
+    "about": "Extends the maximum attribute ranges to allow for higher values.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/attributefix",
+    "issues": "https://github.com/Darkhax-Minecraft/AttributeFix/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "aaRl8GiW",
+    "slug": "prickle",
+    "name": "Prickle",
+    "icon": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+    "version": "26.4.1.1",
+    "license": "LGPL-2.1-only",
+    "source": "https://github.com/Darkhax-Minecraft/PrickleMC",
+    "fabric": "prickle",
+    "authors": [
+     "Darkhax"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23169509,
+  "sha256": "20e63979221540b18eabaaa0a8e54ee9df8a9230927a13d07406530f1f025d63",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-092726b4df8ae2777155/dynamiccrosshair-attributefix.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-092726b4df8ae2777155/dynamiccrosshair-attributefix.2.uncmod"
+  ]
  }
 ]
