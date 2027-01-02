@@ -4,13 +4,14 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Insta Grow](https://modrinth.com/mod/insta-grow) | 1.2.0+mod | CC0-1.0 | [source](https://github.com/256Arts/Minecraft-Insta-Grow) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Enchantment Descriptions](https://modrinth.com/mod/enchantment-descriptions) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/Enchantment-Descriptions) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 2.0.0+fabric-26.4 | LGPL-3.0-only | [source](https://github.com/Schauweg/Smooth-Swapping) |
 | [Smooth Gui](https://modrinth.com/mod/smooth-gui) | 2.1.2+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/SmoothGui) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.2+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
 | [Ore Vein Miner](https://modrinth.com/mod/ore-vein-miner) | 26.4+mod | AGPL-3.0-only |  |

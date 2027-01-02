@@ -30001,5 +30001,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b0f1bffb1ddd34bed49a/chat-heads-clumps-enchantment-descriptions-chatanimation-smooth-swapping-smooth-.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b0f1bffb1ddd34bed49a/chat-heads-clumps-enchantment-descriptions-chatanimation-smooth-swapping-smooth-.2.uncmod"
   ]
+ },
+ {
+  "id": "0c2a328a9ba4f471e106",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "QhkM6JJS",
+   "PBs6hru1"
+  ],
+  "at": 1798880497171,
+  "seconds": 842,
+  "mods": [
+   {
+    "project": "u1sw4GTQ",
+    "slug": "insta-grow",
+    "name": "Insta Grow",
+    "summary": "Instantly grow saplings into trees (even when they don't meet vanilla's requirements)",
+    "icon": "https://cdn.modrinth.com/data/u1sw4GTQ/3f902bc034c4da9da48ada00351897a17e9d2fdb.png",
+    "downloads": 1630,
+    "version": "1.2.0+mod",
+    "license": "CC0-1.0",
+    "source": "https://github.com/256Arts/Minecraft-Insta-Grow",
+    "fabric": "insta_grow",
+    "authors": [
+     "256ArtsDeveloper"
+    ],
+    "about": "Bone meal a sapling, or sneak-place one, and it becomes a full tree instantly.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 22780488,
+  "sha256": "90e7713cf1f8f04aca2ee517a73f859b2f28ed08204a96ba457c845b2da4f420",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0c2a328a9ba4f471e106/insta-grow.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-0c2a328a9ba4f471e106/insta-grow.2.uncmod"
+  ]
  }
 ]
