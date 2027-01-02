@@ -4,6 +4,9 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
+| [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Trim Preview](https://modrinth.com/mod/trim-preview-scientify) | 1.0.0+26.4.1 | MIT |  |
 | [PieChart](https://modrinth.com/mod/piechart) | 2.0.3+26.4.1 | Apache-2.0 | [source](https://github.com/Elpu7/PieChart) |
@@ -12,12 +15,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [NBT Autocomplete](https://modrinth.com/mod/nbt-autocomplete) | 2.1-fabric-26.4 | LGPL-3.0-only | [source](https://github.com/mt1006/mc-nbtac-mod) |
 | [DupeMe!](https://modrinth.com/mod/dupeme) | 1.6.1+26.4.1-fabric | BSD-3-Clause | [source](https://github.com/pog5/DupeMe) |
 | [String Duper Restorer](https://modrinth.com/mod/string-duper-fix-remover) | 1.13 | AGPL-3.0-or-later | [source](https://github.com/ticua07/stringduperfix/) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Elib](https://modrinth.com/mod/elib) | 2.0.2+26.4.1 | Apache-2.0 | [source](https://github.com/Elpu7/Elib) |
 | [Infinity Full Bright](https://modrinth.com/mod/infinity-full-bright) | 1.0 | MIT |  |
 | [Super Powers](https://modrinth.com/mod/svm-powers) | 1.86.1+mod | MIT |  |
 | [Gnetum](https://modrinth.com/mod/gnetum) | 4.8.0+26.4.1-fabric | LGPL-3.0-only | [source](https://github.com/decce6/Gnetum) |
-| [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
 | [AttributeFix](https://modrinth.com/mod/attributefix) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/AttributeFix) |
 | [Ping Wheel](https://modrinth.com/mod/ping-wheel) | 1.13.1 | MIT | [source](https://github.com/LukenSkyne/Minecraft-Ping-Wheel) |
@@ -71,7 +72,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Better Nether Map](https://modrinth.com/mod/better-nether-map) | 4.3.0+26.1 | MIT | [source](https://github.com/Jummit/better-nether-map) |
 | [WaveyElytra](https://modrinth.com/mod/waveyelytra) | 1.0.1+26.4 | MIT | [source](https://github.com/EnotikSergo/waveyelytra) |
 | [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
-| [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
 | [More Chat History](https://modrinth.com/mod/morechathistory) | 2.0.0 | CC0-1.0 | [source](https://github.com/JackFredMods/MoreChatHistory) |
