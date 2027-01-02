@@ -34185,5 +34185,136 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ecc38f806ff04b13ac98/gravity-changer-unofficial-port.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-ecc38f806ff04b13ac98/gravity-changer-unofficial-port.2.uncmod"
   ]
+ },
+ {
+  "id": "eedaf1446d26b8060474",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8NK9x1R9",
+   "5gm6MHc3",
+   "PBs6hru1",
+   "k4hDkApQ",
+   "pzdze2tj",
+   "SLjnfuBd"
+  ],
+  "at": 1798899250366,
+  "seconds": 893,
+  "mods": [
+   {
+    "project": "OhduvhIc",
+    "slug": "veinminer",
+    "name": "VeinMiner",
+    "summary": "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative",
+    "icon": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
+    "downloads": 120716971,
+    "version": "2.14.1",
+    "license": "AGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ],
+    "about": "Mine the whole vein at the same time with a single block break",
+    "page": "https://modrinth.com/mod/veinminer",
+    "issues": "https://dc.mutils.net/",
+    "needs": []
+   },
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23261359,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69608057,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "wEhW4ceB",
+    "slug": "tree-vein-miner",
+    "name": "Tree Vein Miner",
+    "summary": "Tree Vein Miner Removes entire trees (logs and leaves) when crouching",
+    "icon": "https://cdn.modrinth.com/data/wEhW4ceB/13afc2a73d24ba8aa7b32e0d032a02fae5380ff7_96.webp",
+    "downloads": 1217541,
+    "version": "26.4+mod",
+    "license": "AGPL-3.0-only",
+    "source": null,
+    "fabric": "mr_tree_veinminer",
+    "authors": [
+     "quillphen"
+    ],
+    "about": "Tree Vein Miner Removes entire trees (logs and leaves) when crouching",
+    "page": "https://modrinth.com/datapack/tree-vein-miner",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 24345150,
+  "sha256": "c0916dd8b8f0c806cb07cebca11cba3d9cc23a1b4500baf6f5a5f7cd38e8b4e6",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-eedaf1446d26b8060474/veinminer-dynamiccrosshair-mouse-tweaks-tree-vein-miner.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-eedaf1446d26b8060474/veinminer-dynamiccrosshair-mouse-tweaks-tree-vein-miner.2.uncmod"
+  ]
  }
 ]
