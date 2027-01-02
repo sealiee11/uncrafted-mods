@@ -4,9 +4,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Ore Vein Miner](https://modrinth.com/mod/ore-vein-miner) | 26.4+mod | AGPL-3.0-only |  |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Safe Crystals](https://modrinth.com/mod/safecrystal) | S1 | MIT | [source](https://github.com/mrkoszos/nocrystalbreak) |
 | [Crystal Carpet Addition](https://modrinth.com/mod/crystalcarpetaddition) | 1.15.1+mc26.4 | GPL-3.0-only | [source](https://github.com/Crystal0404/CrystalCarpetAddition) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Carpet](https://modrinth.com/mod/carpet) | 26.4.1 | MIT | [source](https://github.com/gnembon/fabric-carpet) |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [MultiGolem](https://modrinth.com/mod/multigolem) | 0.8.3+mc26.4.1 | MIT | [source](https://github.com/TnTBass/multigolem) |
@@ -74,7 +75,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [AutoTotem](https://modrinth.com/mod/auto-totem-replace) | 1.0.0 | GPL-3.0-only | [source](https://github.com/tranarchy/utility-mods) |
 | [AutoReplants](https://modrinth.com/mod/autoreplants) | 1.3.1 | MIT | [source](https://github.com/Mxlted/AutoReplants) |
 | [Armor Stand Arms](https://modrinth.com/mod/armor-stand-arms) | v2.7.3+mod | MIT | [source](https://codeberg.org/jodeks-datapacks/armor-stand-arms) |
-| [Ore Vein Miner](https://modrinth.com/mod/ore-vein-miner) | 26.4+mod | AGPL-3.0-only |  |
 | [Signed Paintings](https://modrinth.com/mod/signed-paintings) | 1.2.19-mc26.4 | LGPL-3.0-only | [source](https://github.com/Nettakrim/Signed-Paintings) |
 | [Optimal Aim](https://modrinth.com/mod/optimal-aim) | 1.1.7 | Apache-2.0 | [source](https://github.com/sootysplash/optimal-aim) |
 | [HitRange](https://modrinth.com/mod/hitrange) | 1.10.0+mc26.4-fabric | MIT | [source](https://github.com/uku3lig/hitrange) |
