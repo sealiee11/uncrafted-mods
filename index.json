@@ -36949,5 +36949,242 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-80208e4fac4eab68155a/pandas-falling-trees.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-80208e4fac4eab68155a/pandas-falling-trees.2.uncmod"
   ]
+ },
+ {
+  "id": "f3039db1ee315d2c63e9",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "AzTyvqTN",
+   "k4hDkApQ",
+   "PBs6hru1",
+   "TFjJK1xm",
+   "IcyPWWdE",
+   "EkSNXhIQ",
+   "ZVKXjiHB",
+   "d5ro3xDs",
+   "UFBvdLef",
+   "l7g01Nk8",
+   "m3XFVcWH",
+   "zUMrDrb4"
+  ],
+  "at": 1798912790384,
+  "seconds": 921,
+  "mods": [
+   {
+    "project": "DnNYdJsx",
+    "slug": "chatanimation",
+    "name": "Chat Animation [Smooth Chat]",
+    "summary": "Makes chat messages appear with a smooth animation.",
+    "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+    "downloads": 26186973,
+    "version": "1.3.7+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Ezzenix/ChatAnimation",
+    "fabric": "chatanimation",
+    "authors": [
+     "Ezzenix"
+    ],
+    "about": "Adds animations to the chat.",
+    "page": "https://modrinth.com/mod/chatanimation",
+    "issues": "https://github.com/Ezzenix/ChatAnimation/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ZcR9weSm",
+    "slug": "dynamiccrosshair",
+    "name": "Dynamic Crosshair",
+    "summary": "A mod that hides or changes the crosshair dependent on context",
+    "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+    "downloads": 23265394,
+    "version": "9.16+26.4-fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Crendgrim/DynamicCrosshair",
+    "fabric": "dynamiccrosshair",
+    "authors": [
+     "Crendgrim"
+    ],
+    "about": "Makes the crosshair change shape based on what is targeted.",
+    "page": "",
+    "issues": "https://github.com/Crendgrim/DynamicCrosshair/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "h2jngREY",
+    "slug": "trek",
+    "name": "Trek",
+    "summary": "Bored of vanilla structure generation? This pack is for you!",
+    "icon": "https://cdn.modrinth.com/data/h2jngREY/e4d877248cf243e4e99cd71464417388ea332835_96.webp",
+    "downloads": 13389960,
+    "version": "B0.6.2.2+mod",
+    "license": "MIT",
+    "source": null,
+    "fabric": "mr_trek",
+    "authors": [
+     "hotsuop",
+     "Hugger",
+     "ALDgamer"
+    ],
+    "about": "Bored of vanilla structure generation? This pack is for you!",
+    "page": "https://modrinth.com/datapack/trek",
+    "issues": "https://github.com/hotsu0p/Trek/issues",
+    "needs": []
+   },
+   {
+    "project": "6FtRfnLg",
+    "slug": "do-a-barrel-roll",
+    "name": "Do a Barrel Roll",
+    "summary": "Microsoft flight simulator for Minecraft elytras.",
+    "icon": "https://cdn.modrinth.com/data/6FtRfnLg/adc87c81f55b75a07d29349452c1c8da0ad925a4_96.webp",
+    "downloads": 12246018,
+    "version": "3.8.5+26.4.1-fabric",
+    "license": "GPL-3.0-only",
+    "source": "https://codeberg.org/enjarai/do-a-barrel-roll",
+    "fabric": "do_a_barrel_roll",
+    "authors": [
+     "enjarai"
+    ],
+    "about": "Microsoft flight simulator for Minecraft elytras.",
+    "page": "https://enjarai.dev/",
+    "issues": "https://github.com/enjarai/do-a-barrel-roll/issues",
+    "needs": []
+   },
+   {
+    "project": "ydZic5r4",
+    "slug": "smooth-swapping",
+    "name": "Smooth Swapping",
+    "summary": "Moves items smoothly in inventories",
+    "icon": "https://cdn.modrinth.com/data/ydZic5r4/2d949628d59149ec28c08f50f61d2984dd81ecbb_96.webp",
+    "downloads": 9555897,
+    "version": "2.0.0+fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Schauweg/Smooth-Swapping",
+    "fabric": "smooth_swapping",
+    "authors": [
+     "Schauweg",
+     "Riflusso"
+    ],
+    "about": "Animates item swapping inside Inventories",
+    "page": "",
+    "issues": "https://github.com/Schauweg/Smooth-Swapping/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "jorDmSKv",
+    "slug": "magnum-torch",
+    "name": "Magnum Torch",
+    "summary": "Powerful torches to prevent mob spawns around your home in a large area.",
+    "icon": "https://cdn.modrinth.com/data/jorDmSKv/65c75991e74bce0593d1fe804cf8fa9b37d1ebbd_96.webp",
+    "downloads": 9040923,
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/magnumtorch",
+    "fabric": "magnumtorch",
+    "authors": [
+     "Fuzs"
+    ],
+    "about": "Powerful torches to prevent mob spawns around your home in a large area.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/magnum-torch",
+    "issues": "https://github.com/Fuzss/magnum-torch/issues",
+    "needs": []
+   },
+   {
+    "project": "R7334f4T",
+    "slug": "downloadableducks-merl",
+    "name": "Merl",
+    "summary": "Adds Merl and her workshop into your game. Complete with gun",
+    "icon": "https://cdn.modrinth.com/data/R7334f4T/123ed6d61a211d26a5ad9e39dec875347719c4aa_96.webp",
+    "downloads": 869,
+    "version": "1.0.0-26.4",
+    "license": "MIT",
+    "source": "https://github.com/downloadableduck/merl",
+    "fabric": "merl",
+    "authors": [
+     "downloadableduck"
+    ],
+    "about": "Adds Merl into your game",
+    "page": "https://fabricmc.net/",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "IwCkru1D",
+    "slug": "cicada",
+    "name": "CICADA",
+    "icon": "https://cdn.modrinth.com/data/IwCkru1D/53eee5642c7c426729b8313628b83f8513322484.png",
+    "version": "0.15.4+26.4.1",
+    "license": "MIT",
+    "source": "https://codeberg.org/enjarai/cicada-lib",
+    "fabric": "cicada",
+    "authors": [
+     "enjarai"
+    ]
+   },
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.2+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "QAGBst4M",
+    "slug": "puzzles-lib",
+    "name": "Puzzles Lib",
+    "icon": "https://cdn.modrinth.com/data/QAGBst4M/c78216c61f65b6ce82593e4e92e9c358402bb524_96.webp",
+    "version": "26.4.6",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/puzzleslib",
+    "fabric": "puzzleslib",
+    "authors": [
+     "Fuzs"
+    ]
+   },
+   {
+    "project": "ohNO6lps",
+    "slug": "forge-config-api-port",
+    "name": "Forge Config API Port",
+    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+    "version": "26.4.4",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Fuzss/forgeconfigapiport",
+    "fabric": "forgeconfigapiport",
+    "authors": [
+     "Fuzs"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 36091987,
+  "sha256": "4c6f6684e3cc3054879825cdf2b3edbde6186375394778d4163cedadcec6a49f",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f3039db1ee315d2c63e9/chatanimation-dynamiccrosshair-trek-do-a-barrel-roll-smooth-swapping-magnum-torc.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f3039db1ee315d2c63e9/chatanimation-dynamiccrosshair-trek-do-a-barrel-roll-smooth-swapping-magnum-torc.2.uncmod"
+  ]
  }
 ]
