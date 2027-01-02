@@ -4,6 +4,11 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [Optimal Aim](https://modrinth.com/mod/optimal-aim) | 1.1.7 | Apache-2.0 | [source](https://github.com/sootysplash/optimal-aim) |
+| [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
+| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [Krypton](https://modrinth.com/mod/krypton) | 0.3.3 | LGPL-3.0-only | [source](https://github.com/astei/krypton) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
@@ -16,7 +21,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Auto Reconnect Reforged](https://modrinth.com/mod/autoreconnectrf) | 3.104.0+26.3 | LGPL-3.0-only | [source](https://github.com/TerminalMC/AutoReconnect) |
 | [Trigger Sit](https://modrinth.com/mod/trigger-sit) | 1.0.28 | MIT |  |
 | [Show My Maps](https://modrinth.com/mod/show-my-maps) | 1.4.2+26.4.1 | MIT | [source](https://github.com/DragonX1901/show-my-maps) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Searchables](https://modrinth.com/mod/searchables) | 1.0.1 | MIT | [source](https://github.com/jaredlll08/searchables) |
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.9.12+26.4-fabric | LGPL-3.0-or-later | [source](https://github.com/isXander/YetAnotherConfigLib) |
 | [Glowing Trims Mod](https://modrinth.com/mod/glowing-trims-mod) | fabric-1.1.26.4.x | MIT |  |
@@ -39,8 +43,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
-| [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
-| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | 1.14.4+kotlin.2.5.0 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-language-kotlin/) |
 | [Freecam](https://modrinth.com/mod/freecam) | 1.6.1 | MIT | [source](https://github.com/MinecraftFreecam/Freecam) |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.7+fabric-26.4 | MIT | [source](https://github.com/Ezzenix/ChatAnimation) |
 | [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair) | 9.16+26.4-fabric | LGPL-3.0-only | [source](https://github.com/Crendgrim/DynamicCrosshair) |
@@ -59,7 +61,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Async Hotbars](https://modrinth.com/mod/hotbar-lag-fixer) | 1.1.1 | GPL-3.0-only | [source](https://github.com/xpncvr/hotbar-lag-fixer) |
 | [InvMove](https://modrinth.com/mod/invmove) | 0.9.6+26.3-fabric | LGPL-3.0-only | [source](https://github.com/PieKing1215/InvMove) |
 | [HitRange](https://modrinth.com/mod/hitrange) | 1.10.0+mc26.4-fabric | MIT | [source](https://github.com/uku3lig/hitrange) |
-| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Controlify (Controller support)](https://modrinth.com/mod/controlify) | 4.1.0+mc26.4 | LGPL-3.0-or-later | [source](https://github.com/isXander/Controlify) |
 | [Insta Grow](https://modrinth.com/mod/insta-grow) | 1.2.0+mod | CC0-1.0 | [source](https://github.com/256Arts/Minecraft-Insta-Grow) |
 | [Enchantment Descriptions](https://modrinth.com/mod/enchantment-descriptions) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/Enchantment-Descriptions) |
@@ -110,7 +111,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [AutoReplants](https://modrinth.com/mod/autoreplants) | 1.3.1 | MIT | [source](https://github.com/Mxlted/AutoReplants) |
 | [Armor Stand Arms](https://modrinth.com/mod/armor-stand-arms) | v2.7.3+mod | MIT | [source](https://codeberg.org/jodeks-datapacks/armor-stand-arms) |
 | [Signed Paintings](https://modrinth.com/mod/signed-paintings) | 1.2.19-mc26.4 | LGPL-3.0-only | [source](https://github.com/Nettakrim/Signed-Paintings) |
-| [Optimal Aim](https://modrinth.com/mod/optimal-aim) | 1.1.7 | Apache-2.0 | [source](https://github.com/sootysplash/optimal-aim) |
 | [Mace "Faah" Sound Effect](https://modrinth.com/mod/mace-meme-faah-sfx) | 1.1.1+26.4-fabric | MIT |  |
 | [Orbitalstrike Cannon](https://modrinth.com/mod/orbitalstrike-plugin) | OrbitalStrike-Fabric-1.0.1 | MIT | [source](https://github.com/xFairyzz/orbitalstrike) |
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | 26.4.3 | MPL-2.0 | [source](https://github.com/Fuzss/armorstatues) |

@@ -32709,5 +32709,110 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d847d061e0b46fc029f5/chat-heads-krypton-clumps-controlling-morechathistory-forcecloseworldloadingscre.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d847d061e0b46fc029f5/chat-heads-krypton-clumps-controlling-morechathistory-forcecloseworldloadingscre.2.uncmod"
   ]
+ },
+ {
+  "id": "cf020d1201247c775a1e",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "PNtplZhQ",
+   "PBs6hru1",
+   "FFM7lJli",
+   "niRl5TE1",
+   "5gm6MHc3"
+  ],
+  "at": 1798894075559,
+  "seconds": 475,
+  "mods": [
+   {
+    "project": "dvXkdgAc",
+    "slug": "optimal-aim",
+    "name": "Optimal Aim",
+    "summary": "Optimal aim renders a cube on other entities to aid in aiming and best utilizing your reach. Aimed towards pvp.",
+    "icon": "https://cdn.modrinth.com/data/dvXkdgAc/935b3c3c7c0e019c9e63b2707d080cac1ad493c1_96.webp",
+    "downloads": 390752,
+    "version": "1.1.7",
+    "license": "Apache-2.0",
+    "source": "https://github.com/sootysplash/optimal-aim",
+    "fabric": "optimalaim",
+    "authors": [
+     "Sootysplash"
+    ],
+    "about": "This mod renders a cube at the best place to aim for optimal reach utilization.",
+    "page": "https://github.com/sootysplash",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "JuksLGBQ",
+    "slug": "optigui",
+    "name": "OptiGUI",
+    "summary": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp",
+    "downloads": 29637898,
+    "version": "2.3.0-beta.11+26.4",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/opekope2/OptiGUI",
+    "fabric": "optigui",
+    "authors": [
+     "opekope2"
+    ],
+    "about": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+    "page": "https://opekope2.dev/OptiGUI",
+    "issues": "https://github.com/opekope2/OptiGUI/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14928705,
+  "sha256": "3fc8d9f6cf2fd56a0ed631c91e26b4d197df9ddf2f356c3a22cfacf6dec2edab",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cf020d1201247c775a1e/optimal-aim-optigui.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/433332903599a3c8d8f3b077b70b84ce641bf889/optimal-aim-optigui.uncmod"
  }
 ]
