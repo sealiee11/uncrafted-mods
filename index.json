@@ -25365,6 +25365,61 @@
   ]
  },
  {
+  "id": "3d48424dce75282bbce4",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "LWpeIDEg",
+   "PBs6hru1"
+  ],
+  "at": 1798861249458,
+  "seconds": 950,
+  "mods": [
+   {
+    "project": "w4DHPxym",
+    "slug": "orbitalstrike-plugin",
+    "name": "Orbitalstrike Cannon",
+    "summary": "Orbitalstrike cannon plugin with Stab and Nuke shot Like Wemmbu or Dog Cannon like Flamefrags",
+    "icon": "https://cdn.modrinth.com/data/w4DHPxym/f002a64f0479cdc47143db9c3962f110d3fc7b75_96.webp",
+    "downloads": 151795,
+    "version": "OrbitalStrike-Fabric-1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/xFairyzz/orbitalstrike",
+    "fabric": "orbitalstrike",
+    "authors": [
+     "Fairyzz"
+    ],
+    "about": "Orbital strikes: Nuke, Stab, Dogs, Stasis, Wither, Warden Cannon, Totem Stasis and ChunkEater.",
+    "page": "https://modrinth.com/plugin/orbitalstrike-plugin",
+    "issues": "https://discord.gg/KyFbUSRfUx",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 22834830,
+  "sha256": "2383adbd4c9b589e19189183ace57a845e059c7aa59b17e5ac75f5785506df5e",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3d48424dce75282bbce4/orbitalstrike-plugin.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-3d48424dce75282bbce4/orbitalstrike-plugin.2.uncmod"
+  ]
+ },
+ {
   "id": "3638e9b0e6ac4d5c97e7",
   "base": "949c34240cb11e44",
   "versions": [

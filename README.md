@@ -14,6 +14,7 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [ukulib](https://modrinth.com/mod/ukulib) | 2.3.0+26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/ukulib) |
+| [Orbitalstrike Cannon](https://modrinth.com/mod/orbitalstrike-plugin) | OrbitalStrike-Fabric-1.0.1 | MIT | [source](https://github.com/xFairyzz/orbitalstrike) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | 26.4.3 | MPL-2.0 | [source](https://github.com/Fuzss/armorstatues) |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 26.4.6 | MPL-2.0 | [source](https://github.com/Fuzss/puzzleslib) |
@@ -165,7 +166,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Sit](https://modrinth.com/mod/bl4cks-sit) | v1.5.3 | MIT | [source](https://github.com/bl4ckscor3/Sit) |
 | [Better Clouds](https://modrinth.com/mod/better-clouds) | 1.16.0-beta.8 | MPL-2.0 | [source](https://github.com/Qendolin/better-clouds) |
 | [Explosive Enhancement](https://modrinth.com/mod/explosive-enhancement) | 1.4.2-26.4 | MIT | [source](https://github.com/Superkat32/Explosive-Enhancement) |
-| [Orbitalstrike Cannon](https://modrinth.com/mod/orbitalstrike-plugin) | OrbitalStrike-Fabric-1.0.1 | MIT | [source](https://github.com/xFairyzz/orbitalstrike) |
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | fabric-26.4-2.3.9 | AGPL-3.0-or-later | [source](https://codeberg.org/Inventory-Profiles-Next-Mod/IPN) |
 | [libIPN](https://modrinth.com/mod/libipn) | fabric-26.4-6.10.0 | AGPL-3.0-or-later | [source](https://github.com/blackd/libIPN) |
 | [Attribute PVP Helper Reforged](https://modrinth.com/mod/attribute-pvp-helper-reforged) | 26.4.1-1.1.0 | MIT | [source](https://github.com/HMLabs-Gaming/attribute-pvp-helper) |
