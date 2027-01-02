@@ -33145,5 +33145,74 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-14cc85a5049124b60702/waveyelytra.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/21cfd2e3d40c5cede0183668098e79fe67a26de1/waveyelytra.uncmod"
+ },
+ {
+  "id": "f7fb13d690038e881b31",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "kyGtszbV",
+   "PBs6hru1",
+   "FFM7lJli"
+  ],
+  "at": 1798895722491,
+  "seconds": 541,
+  "mods": [
+   {
+    "project": "fdtm99de",
+    "slug": "better-nether-map",
+    "name": "Better Nether Map",
+    "summary": "Makes maps work better in the Nether and in other cave dimensions.",
+    "icon": "https://cdn.modrinth.com/data/fdtm99de/icon.png",
+    "downloads": 5536215,
+    "version": "4.3.0+26.1",
+    "license": "MIT",
+    "source": "https://github.com/Jummit/better-nether-map",
+    "fabric": "nethermap",
+    "authors": [
+     "Jummit"
+    ],
+    "about": "Makes maps work better in the Nether and all other cave dimensions.",
+    "page": "https://modrinth.com/mod/better-nether-map",
+    "issues": "https://github.com/Jummit/better-nether-map/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "9s6osm5g",
+    "slug": "cloth-config",
+    "name": "Cloth Config API",
+    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+    "version": "26.4.173+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/shedaniel/ClothConfig/",
+    "fabric": "cloth-config",
+    "authors": [
+     "shedaniel"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23004401,
+  "sha256": "935b5fbd38153914c94f61234b735f9ae140f0547aeb7f09440fdd2bd8d047cf",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f7fb13d690038e881b31/better-nether-map.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f7fb13d690038e881b31/better-nether-map.2.uncmod"
+  ]
  }
 ]

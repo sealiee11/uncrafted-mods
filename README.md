@@ -4,8 +4,10 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
-| [WaveyElytra](https://modrinth.com/mod/waveyelytra) | 1.0.1+26.4 | MIT | [source](https://github.com/EnotikSergo/waveyelytra) |
+| [Better Nether Map](https://modrinth.com/mod/better-nether-map) | 4.3.0+26.1 | MIT | [source](https://github.com/Jummit/better-nether-map) |
 | [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
+| [WaveyElytra](https://modrinth.com/mod/waveyelytra) | 1.0.1+26.4 | MIT | [source](https://github.com/EnotikSergo/waveyelytra) |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | 2.14.1 | AGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [VeinMiner Hotkey](https://modrinth.com/mod/veinminer-client) | 2.14.1 | LGPL-3.0-only | [source](https://github.com/MiraculixxT/Veinminer) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
@@ -18,7 +20,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [PVP Tweaks](https://modrinth.com/mod/pvptweak) | 2.0.0-mc26.4 | GPL-3.0-only | [source](https://github.com/viper-trick/pvp-tweaks) |
 | [Optimal Aim](https://modrinth.com/mod/optimal-aim) | 1.1.7 | Apache-2.0 | [source](https://github.com/sootysplash/optimal-aim) |
 | [OptiGUI](https://modrinth.com/mod/optigui) | 2.3.0-beta.11+26.4 | LGPL-3.0-or-later | [source](https://github.com/opekope2/OptiGUI) |
-| [Cloth Config API](https://modrinth.com/mod/cloth-config) | 26.4.173+fabric | LGPL-3.0-only | [source](https://github.com/shedaniel/ClothConfig/) |
 | [Krypton](https://modrinth.com/mod/krypton) | 0.3.3 | LGPL-3.0-only | [source](https://github.com/astei/krypton) |
 | [Clumps](https://modrinth.com/mod/clumps) | 26.4.1.1 | MIT | [source](https://github.com/jaredlll08/Clumps) |
 | [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
