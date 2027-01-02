@@ -25967,5 +25967,138 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-896f1ac3d48e0e55c5f4/omniminer-with-bedrock-edition.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-896f1ac3d48e0e55c5f4/omniminer-with-bedrock-edition.2.uncmod"
   ]
+ },
+ {
+  "id": "57b3e98dfbc6977fdb08",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ZVKXjiHB",
+   "sPL4lfyP",
+   "PBs6hru1",
+   "cFubOcXN",
+   "5QONc4PT",
+   "8wGZf6qK"
+  ],
+  "at": 1798862752268,
+  "seconds": 967,
+  "mods": [
+   {
+    "project": "ydZic5r4",
+    "slug": "smooth-swapping",
+    "name": "Smooth Swapping",
+    "summary": "Moves items smoothly in inventories",
+    "icon": "https://cdn.modrinth.com/data/ydZic5r4/2d949628d59149ec28c08f50f61d2984dd81ecbb_96.webp",
+    "downloads": 9549360,
+    "version": "2.0.0+fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Schauweg/Smooth-Swapping",
+    "fabric": "smooth_swapping",
+    "authors": [
+     "Schauweg",
+     "Riflusso"
+    ],
+    "about": "Animates item swapping inside Inventories",
+    "page": "",
+    "issues": "https://github.com/Schauweg/Smooth-Swapping/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "dw7LChq9",
+    "slug": "patpat",
+    "name": "PatPat [Mod & Plugin]",
+    "summary": "Allows you to pat ANY loved and unloved living mobs in Minecraft!",
+    "icon": "https://cdn.modrinth.com/data/dw7LChq9/125417ed34406a044dd53fdf9a7fdfe210a6fcf0_96.webp",
+    "downloads": 3793379,
+    "version": "1.3.3+26.4+fabric",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/LopyMine/PatPat",
+    "fabric": "patpat",
+    "authors": [
+     "LopyMine, nikita51"
+    ],
+    "about": "Allows you to pat ANY loved and unloved living mobs in Minecraft!",
+    "page": "https://modrinth.com/mod/patpat",
+    "issues": "https://github.com/LopyMine/patpat/issues",
+    "needs": []
+   },
+   {
+    "project": "j14zbnyL",
+    "slug": "titanium-budgetgamer1503",
+    "name": "Titanium",
+    "summary": "Extreme FPS Booster & Renderer Optimizer companion for Sodium.",
+    "icon": "https://cdn.modrinth.com/data/j14zbnyL/89b9363c271e5f10651455c78bdbbd43fea8e010_96.webp",
+    "downloads": 12440,
+    "version": "1.2.0",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/budgetgamer1503/titanium",
+    "fabric": "titanium",
+    "authors": [
+     "budgetgamer1503"
+    ],
+    "about": "Extreme FPS Booster & Renderer Optimizer companion for Sodium by budgetgamer1503",
+    "page": "https://github.com/budgetgamer1503/Titanium",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "wZNh7SDS",
+    "slug": "smooth-hud",
+    "name": "SmoothHud",
+    "summary": "animate the selected hotbar slot highlight when switching slots",
+    "icon": "https://cdn.modrinth.com/data/wZNh7SDS/1ef7604cae0bc291a616c3db1620d01ed75d9cd5_96.webp",
+    "downloads": 384015,
+    "version": "1.3.2",
+    "license": "LGPL-3.0-or-later",
+    "source": "https://github.com/treegfx2/smoothHud",
+    "fabric": "smoothhud",
+    "authors": [
+     "treegfx"
+    ],
+    "about": "Animate the selected hotbar slot highlight when switching slots.",
+    "page": "https://modrinth.com/mod/smooth-hud",
+    "issues": "https://github.com/treegfx2/smoothHud/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "pWM8kTBg",
+    "slug": "shwgconfig",
+    "name": "Shwg Config",
+    "icon": "https://cdn.modrinth.com/data/pWM8kTBg/e3d795b13314015e29fb3af9dc2c179e7b2248fd.png",
+    "version": "0.3.1-alpha.1+fabric-26.4",
+    "license": "MIT",
+    "source": "https://github.com/Schauweg/Shwg-Config",
+    "fabric": "shwgconfig",
+    "authors": [
+     "Schauweg"
+    ]
+   },
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 23881667,
+  "sha256": "c3fe3bc58b30a4d8340bc7686f32e8e39512f2cab33d2cf16b9bdbde36706432",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-57b3e98dfbc6977fdb08/smooth-swapping-patpat-titanium-budgetgamer1503-smooth-hud.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-57b3e98dfbc6977fdb08/smooth-swapping-patpat-titanium-budgetgamer1503-smooth-hud.2.uncmod"
+  ]
  }
 ]
