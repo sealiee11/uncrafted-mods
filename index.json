@@ -32133,5 +32133,46 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-edcdd8e870e86162e052/controlling-mouse-tweaks-titanium-budgetgamer1503.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/e7c34bdb7f300d36e63f5470920681c6faffffb1/controlling-mouse-tweaks-titanium-budgetgamer1503.uncmod"
+ },
+ {
+  "id": "1f10c0a56b50e98bf59e",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ozHmcLLh"
+  ],
+  "at": 1798890372547,
+  "seconds": 552,
+  "mods": [
+   {
+    "project": "5CwatzO7",
+    "slug": "auto-totem-replace",
+    "name": "AutoTotem",
+    "summary": "Automatically replaces totems in your offhand from your inventory",
+    "icon": "https://cdn.modrinth.com/data/5CwatzO7/b07302e3dfccadfeb53a1c314c0961dbeefda3cf.png",
+    "downloads": 21523,
+    "version": "1.0.0",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/tranarchy/utility-mods",
+    "fabric": "peek",
+    "authors": [
+     "tranarchy"
+    ],
+    "about": "Automatically replaces totems in your offhand from your inventory",
+    "page": "https://modrinth.com/mod/auto-totem-replace",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14275249,
+  "sha256": "73adb906f3df858906e2ddbbfc0aa5fd30c37a98f5e6821328c4963d0ca2c8da",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-1f10c0a56b50e98bf59e/auto-totem-replace.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/242e28eca214e9ab428a79a6f405d84a3d4a7f2f/auto-totem-replace.uncmod"
  }
 ]

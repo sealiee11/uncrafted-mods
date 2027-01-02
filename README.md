@@ -4,6 +4,7 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [AutoTotem](https://modrinth.com/mod/auto-totem-replace) | 1.0.0 | GPL-3.0-only | [source](https://github.com/tranarchy/utility-mods) |
 | [Controlling](https://modrinth.com/mod/controlling) | 26.4.1 | MIT | [source](https://github.com/jaredlll08/Controlling) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Titanium](https://modrinth.com/mod/titanium-budgetgamer1503) | 1.2.0 | LGPL-3.0-only | [source](https://github.com/budgetgamer1503/titanium) |
@@ -97,7 +98,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Auto Reauth](https://modrinth.com/mod/auto-reauth) | 0.4.1 | MIT | [source](https://github.com/Basicprogrammer10/auto-reauth) |
 | [Auto Elytra](https://modrinth.com/mod/auto_elytra) | 2.0.1U26.X | MIT | [source](https://github.com/Anti-Vision/auto_elytra) |
 | [Midnight Assist (Auto Aim)](https://modrinth.com/mod/midnight-assist) | 1.4.0 | MIT | [source](https://github.com/RaekonEK/Midnight-Assist/) |
-| [AutoTotem](https://modrinth.com/mod/auto-totem-replace) | 1.0.0 | GPL-3.0-only | [source](https://github.com/tranarchy/utility-mods) |
 | [AutoReplants](https://modrinth.com/mod/autoreplants) | 1.3.1 | MIT | [source](https://github.com/Mxlted/AutoReplants) |
 | [Armor Stand Arms](https://modrinth.com/mod/armor-stand-arms) | v2.7.3+mod | MIT | [source](https://codeberg.org/jodeks-datapacks/armor-stand-arms) |
 | [Signed Paintings](https://modrinth.com/mod/signed-paintings) | 1.2.19-mc26.4 | LGPL-3.0-only | [source](https://github.com/Nettakrim/Signed-Paintings) |
