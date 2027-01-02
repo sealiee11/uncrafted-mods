@@ -28523,5 +28523,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-51a2afa5b56e488f82e5/mouse-tweaks-chat-heads-clumps-debugify-controlling.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-51a2afa5b56e488f82e5/mouse-tweaks-chat-heads-clumps-debugify-controlling.2.uncmod"
   ]
+ },
+ {
+  "id": "d252a2c48031715d4c41",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "xVcGW8Mv",
+   "PBs6hru1"
+  ],
+  "at": 1798875971270,
+  "seconds": 511,
+  "mods": [
+   {
+    "project": "fVvOG8t3",
+    "slug": "anchors-no-shield-delay",
+    "name": "Anchor's No Shield Delay",
+    "summary": "does someone hits you while your shield is on then use this mod to remove it",
+    "icon": "https://cdn.modrinth.com/data/fVvOG8t3/482be6e43379900541525640a47412d40b52f534_96.webp",
+    "downloads": 49636,
+    "version": "2.0.0",
+    "license": "MIT",
+    "source": null,
+    "fabric": "anchors_no_shield_delay",
+    "authors": [
+     "anchorxd0981"
+    ],
+    "about": "Client-side mod that removes the shield block raise delay (0-tick blocking) and adds a switchable Low Shield first-person view. Works in single player, LAN and modded servers without a server-side install.",
+    "page": "",
+    "issues": "",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14372317,
+  "sha256": "4ff93ecbe9f02322dcac9fc39bab6fcb51c6311e3700bf84f85b55055987cf4f",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-d252a2c48031715d4c41/anchors-no-shield-delay.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/866a04158e5cf65824f49ba8e9a1f7ac26135f86/anchors-no-shield-delay.uncmod"
  }
 ]
