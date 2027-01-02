@@ -35080,5 +35080,60 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b724b113798ec3eecfa1/easy-magic.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-b724b113798ec3eecfa1/easy-magic.2.uncmod"
   ]
+ },
+ {
+  "id": "cbf3f3b2c155b643f19a",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "VDCzGVvW",
+   "PBs6hru1"
+  ],
+  "at": 1798906442952,
+  "seconds": 465,
+  "mods": [
+   {
+    "project": "omQJyNZU",
+    "slug": "emerald-equipment",
+    "name": "Emerald Equipment",
+    "summary": "This mod adds emerald tools, armor, and horse armor. Emerald tools will be faster at mining than most tools. Emerald tier items have values between iron and diamond tiers.",
+    "icon": "https://cdn.modrinth.com/data/omQJyNZU/86bd7aa2b7e71b5a0852b15a118c6f68b1fbc198_96.webp",
+    "downloads": 91300,
+    "version": "2.3.0",
+    "license": "MIT",
+    "source": null,
+    "fabric": "emeraldequipment",
+    "authors": [
+     "Exline"
+    ],
+    "about": "This mod adds emerald armor and tools!",
+    "page": "https://www.curseforge.com/members/exlinegames/projects",
+    "issues": "https://discord.gg/9UVGJGyqbv",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 0,
+  "room": 59,
+  "size": 22795572,
+  "sha256": "805b4a51b42c4520f1fb39fca4f2c4b3a3332ab854ce92b467dd585a693bf2b0",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cbf3f3b2c155b643f19a/emerald-equipment.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-cbf3f3b2c155b643f19a/emerald-equipment.2.uncmod"
+  ]
  }
 ]
