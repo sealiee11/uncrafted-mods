@@ -4,9 +4,18 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 
 | Mods | Version | License | Source |
 | --- | --- | --- | --- |
+| [NBT Autocomplete](https://modrinth.com/mod/nbt-autocomplete) | 2.1-fabric-26.4 | LGPL-3.0-only | [source](https://github.com/mt1006/mc-nbtac-mod) |
+| [NBT Copy](https://modrinth.com/mod/nbt-copy) | 1.0.5-fabric-26.1 | LGPL-3.0-only | [source](https://codeberg.org/mt1006/mc-metalfences-mod) |
+| [Item Editor - Component & NBT](https://modrinth.com/mod/item-editor) | 26.4-b29 | GPL-3.0-only | [source](https://github.com/noramibu/Item-Editor) |
+| [Nbt Display](https://modrinth.com/mod/nbt-display) | 1.0.2+26.3 | MIT | [source](https://github.com/K1miram/nbt-display) |
+| [NBT Exporter](https://modrinth.com/mod/nbtexporter) | 2.0.3 | EPL-2.0 | [source](https://github.com/0KepOnline/NBTExporter) |
+| [NBT Peek](https://modrinth.com/mod/nbtpeek) | 1.3.0 | MIT | [source](https://github.com/flyingfinger1/NBTPeek) |
+| [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | 1.1.7+26.4.1-fabric | MIT | [source](https://github.com/TelepathicGrunt/StructureLayoutOptimizer) |
+| [UUID Command](https://modrinth.com/mod/uuid-command) | 0.2.0-26.4 | LGPL-3.0-only | [source](https://github.com/eclipseisoffline/uuidcommand) |
+| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
+| [Resourceful Config](https://modrinth.com/mod/resourceful-config) | 7.0.0 | MIT | [source](https://github.com/Team-Resourceful/Resourceful-Config) |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.13.1 | LGPL-3.0-only | [source](https://github.com/Tschipp/CarryOn) |
 | [Traveler's Backpack](https://modrinth.com/mod/travelersbackpack) | 26.4.1-11.5.3 | LGPL-3.0-only | [source](https://github.com/Tiviacz1337/Travelers-Backpack) |
-| [Fabric API](https://modrinth.com/mod/fabric-api) | 0.170.1+26.4.1 | Apache-2.0 | [source](https://github.com/FabricMC/fabric-api) |
 | [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port) | 26.4.4 | MPL-2.0 | [source](https://github.com/Fuzss/forgeconfigapiport) |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 26.4-2.32-fabric | BSD-3-Clause | [source](https://github.com/YaLTeR/MouseTweaks) |
 | [Krypton](https://modrinth.com/mod/krypton) | 0.3.3 | LGPL-3.0-only | [source](https://github.com/astei/krypton) |
@@ -30,10 +39,8 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [Prickle](https://modrinth.com/mod/prickle) | 26.4.1.1 | LGPL-2.1-only | [source](https://github.com/Darkhax-Minecraft/PrickleMC) |
 | [Shwg Config](https://modrinth.com/mod/shwgconfig) | 0.3.1-alpha.2+fabric-26.4 | MIT | [source](https://github.com/Schauweg/Shwg-Config) |
 | [ukulib](https://modrinth.com/mod/ukulib) | 2.3.0+26.4-fabric | MPL-2.0 | [source](https://github.com/uku3lig/ukulib) |
-| [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | 1.1.7+26.4.1-fabric | MIT | [source](https://github.com/TelepathicGrunt/StructureLayoutOptimizer) |
 | [Fast Server Pings](https://modrinth.com/mod/fastserverpings) | 1.1.6+26.4 | MIT | [source](https://github.com/vansencool/FastServerPings) |
 | [Async Hotbars](https://modrinth.com/mod/hotbar-lag-fixer) | 1.1.1 | GPL-3.0-only | [source](https://github.com/xpncvr/hotbar-lag-fixer) |
-| [Resourceful Config](https://modrinth.com/mod/resourceful-config) | 7.0.0 | MIT | [source](https://github.com/Team-Resourceful/Resourceful-Config) |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 1.3.8 | MPL-2.0 | [source](https://github.com/dzwdz/chat_heads) |
 | [InvMove](https://modrinth.com/mod/invmove) | 0.9.6+26.3-fabric | LGPL-3.0-only | [source](https://github.com/PieKing1215/InvMove) |
 | [HitRange](https://modrinth.com/mod/hitrange) | 1.10.0+mc26.4-fabric | MIT | [source](https://github.com/uku3lig/hitrange) |
@@ -80,8 +87,6 @@ Fabric mods compiled for the Uncrafted web client. Get them in the game under Mo
 | [EclipseUI](https://modrinth.com/mod/eclipseui) | 1.1.1+mc26.4.1-fabric | MIT | [source](https://github.com/coredex-source/EclipseUI) |
 | [Music Notification](https://modrinth.com/mod/music-notification) | 3.5.0 | LGPL-3.0-only | [source](https://github.com/KosmoMoustache/MusicNotification) |
 | [Status Effect Bars](https://modrinth.com/mod/status-effect-bars) | 1.0.13 | LGPL-3.0-only | [source](https://github.com/A5b84/status-effect-bars) |
-| [NBT Autocomplete](https://modrinth.com/mod/nbt-autocomplete) | 2.1-fabric-26.4 | LGPL-3.0-only | [source](https://github.com/mt1006/mc-nbtac-mod) |
-| [NBT Copy](https://modrinth.com/mod/nbt-copy) | 1.0.5-fabric-26.1 | LGPL-3.0-only | [source](https://codeberg.org/mt1006/mc-metalfences-mod) |
 | [Durability Viewer Updated](https://modrinth.com/mod/durability-viewer-updated) | 26.4.1-1.14.0 | MIT | [source](https://github.com/fantahund/DurabilityViewer) |
 | [Merl](https://modrinth.com/mod/downloadableducks-merl) | 1.0.0-26.4 | MIT | [source](https://github.com/downloadableduck/merl) |
 | [SmoothHud](https://modrinth.com/mod/smooth-hud) | 1.3.2 | LGPL-3.0-or-later | [source](https://github.com/treegfx2/smoothHud) |

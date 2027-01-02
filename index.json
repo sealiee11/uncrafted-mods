@@ -31752,5 +31752,219 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-126d8677d7bca64350e5/carry-on-travelersbackpack.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-126d8677d7bca64350e5/carry-on-travelersbackpack.2.uncmod"
   ]
+ },
+ {
+  "id": "9b8e5d0af8a55c1b5651",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "XgwNNyXi",
+   "PBs6hru1",
+   "WzH0lEPZ",
+   "YuJ5xjHv",
+   "si3FBqTA",
+   "9sOfJ8Cv",
+   "zYlOtEYa",
+   "LMoUD09i",
+   "wgWQV1e7",
+   "tBxDJS5B"
+  ],
+  "at": 1798888363761,
+  "seconds": 1315,
+  "mods": [
+   {
+    "project": "UR0ocuEt",
+    "slug": "nbt-autocomplete",
+    "name": "NBT Autocomplete",
+    "summary": "Adds suggestions for NBT tags in commands",
+    "icon": "https://cdn.modrinth.com/data/UR0ocuEt/3114a4cea537fed3e2d86156b555a5b3d7bdd5ca.png",
+    "downloads": 2314528,
+    "version": "2.1-fabric-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/mt1006/mc-nbtac-mod",
+    "fabric": "nbtac",
+    "authors": [
+     "mt1006"
+    ],
+    "about": "Adds suggestions for NBT tags.",
+    "page": "https://modrinth.com/mod/nbt-autocomplete",
+    "issues": "https://github.com/mt1006/mc-nbtac-mod/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "XIIGRXeq",
+    "slug": "nbt-copy",
+    "name": "NBT Copy",
+    "summary": "Adds copy button for the \"/data get\" command output",
+    "icon": "https://cdn.modrinth.com/data/XIIGRXeq/3a922be8a8af3b255ee2e57160d7bb3287168df6.png",
+    "downloads": 120238,
+    "version": "1.0.5-fabric-26.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://codeberg.org/mt1006/mc-metalfences-mod",
+    "fabric": "nbtcopy",
+    "authors": [
+     "mt1006"
+    ],
+    "about": "Adds copy button for the \"/data get\" command output.",
+    "page": "https://modrinth.com/mod/nbt-copy",
+    "issues": "https://github.com/mt1006/mc-nbtcopy-mod/issues",
+    "needs": []
+   },
+   {
+    "project": "FFDotM4D",
+    "slug": "item-editor",
+    "name": "Item Editor - Component & NBT",
+    "summary": "Client-side item, component and NBT editor for Fabric. Customize held items, edit NBT data, and modify item components via an extensible GUI.",
+    "icon": "https://cdn.modrinth.com/data/FFDotM4D/b496c7842db1b8bebd472998c6c753b6ce985377_96.webp",
+    "downloads": 35952,
+    "version": "26.4-b29",
+    "license": "GPL-3.0-only",
+    "source": "https://github.com/noramibu/Item-Editor",
+    "fabric": "itemeditor",
+    "authors": [
+     "noramibu"
+    ],
+    "about": "Client-side item editor with an extensible workflow for held items.",
+    "page": "https://modrinth.com/project/item-editor",
+    "issues": "https://github.com/noramibu/Item-Editor/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ONBe45It",
+    "slug": "nbt-display",
+    "name": "Nbt Display",
+    "summary": "Shows item's nbt in tooltip",
+    "icon": "https://cdn.modrinth.com/data/ONBe45It/3320eb19f93a0f59a27681b96ea66644817a2826_96.webp",
+    "downloads": 19232,
+    "version": "1.0.2+26.3",
+    "license": "MIT",
+    "source": "https://github.com/K1miram/nbt-display",
+    "fabric": "nbt-display",
+    "authors": [
+     "Kimiram"
+    ],
+    "about": "Shows item's nbt in tooltip",
+    "page": "https://modrinth.com/project/ONBe45It",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "wkOIQwq8",
+    "slug": "nbtexporter",
+    "name": "NBT Exporter",
+    "summary": "A simple Minecraft mod you can use to export NBT tags of any items.",
+    "icon": "https://cdn.modrinth.com/data/wkOIQwq8/283d1486a474c5430b5fe6a784c133a5f319ff2d_96.webp",
+    "downloads": 10681,
+    "version": "2.0.3",
+    "license": "EPL-2.0",
+    "source": "https://github.com/0KepOnline/NBTExporter",
+    "fabric": "nbtexporter",
+    "authors": [
+     "ScenarioPlanet"
+    ],
+    "about": "Export any items as NBT files!",
+    "page": "https://scenariopla.net/nbtexporter",
+    "issues": "https://github.com/0KepOnline/NBTExporter/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "jVW3VTjq",
+    "slug": "nbtpeek",
+    "name": "NBT Peek",
+    "summary": "Shows an item's NBT / data components in its tooltip and copies them to the clipboard for datapacks, commands and map makers.",
+    "icon": "https://cdn.modrinth.com/data/jVW3VTjq/0b8f3edf3032c21e950f8df97c39ea06c9501ce7_96.webp",
+    "downloads": 109,
+    "version": "1.3.0",
+    "license": "MIT",
+    "source": "https://github.com/flyingfinger1/NBTPeek",
+    "fabric": "nbtpeek",
+    "authors": [
+     "flyingfinger1"
+    ],
+    "about": "Shows an item's NBT / data components in its tooltip and copies them to the clipboard.",
+    "page": "",
+    "issues": "",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "ayPU0OHc",
+    "slug": "structure-layout-optimizer",
+    "name": "Structure Layout Optimizer",
+    "summary": "Attempts to optimize the generation of Jigsaw Structures and NBT pieces",
+    "icon": "https://cdn.modrinth.com/data/ayPU0OHc/0e99f63cf0ba0080df6c35ca50731a849a9decbb_96.webp",
+    "downloads": 10249240,
+    "version": "1.1.7+26.4.1-fabric",
+    "license": "MIT",
+    "source": "https://github.com/TelepathicGrunt/StructureLayoutOptimizer",
+    "fabric": "structure_layout_optimizer",
+    "authors": [
+     "TelepathicGrunt"
+    ],
+    "about": "An attempt at optimizing jigsaw generation",
+    "page": "https://www.curseforge.com/projects/1087831",
+    "issues": "https://github.com/TelepathicGrunt/StructureLayoutOptimizer/issues",
+    "needs": []
+   },
+   {
+    "project": "nKBHyafW",
+    "slug": "uuid-command",
+    "name": "UUID Command",
+    "summary": "This mod adds a simple /uuid command that shows the UUID of any entity currently loaded, and allows you to copy the UUID string or the NBT data representation of the UUID.",
+    "icon": "https://cdn.modrinth.com/data/nKBHyafW/455783f1118203ce2cfe530af14dc401545c3172.png",
+    "downloads": 12025,
+    "version": "0.2.0-26.4",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/eclipseisoffline/uuidcommand",
+    "fabric": "uuidcommand",
+    "authors": [
+     "eclipseisoffline"
+    ],
+    "about": "Adds a /uuid command to Minecraft",
+    "page": "https://modrinth.com/mod/nKBHyafW",
+    "issues": "https://github.com/eclipseisoffline/eclipseisoffline/uuidcommand/issues",
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "M1953qlQ",
+    "slug": "resourceful-config",
+    "name": "Resourceful Config",
+    "icon": "https://cdn.modrinth.com/data/M1953qlQ/cadcab644905f7e9ee92220d29f5c27113eb167b_96.webp",
+    "version": "7.0.0",
+    "license": "MIT",
+    "source": "https://github.com/Team-Resourceful/Resourceful-Config",
+    "fabric": "resourcefulconfig",
+    "authors": [
+     "ThatGravyBoat"
+    ]
+   }
+  ],
+  "world": true,
+  "leftOut": 4,
+  "room": 59,
+  "size": 25173903,
+  "sha256": "9a0e5014b99db6f737a347868a57bebddb64b7ada3958a2f7a462d0c27313d70",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9b8e5d0af8a55c1b5651/nbt-autocomplete-nbt-copy-item-editor-nbt-display-nbtexporter-nbtpeek-structure-.1.uncmod",
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-9b8e5d0af8a55c1b5651/nbt-autocomplete-nbt-copy-item-editor-nbt-display-nbtexporter-nbtpeek-structure-.2.uncmod"
+  ]
  }
 ]
