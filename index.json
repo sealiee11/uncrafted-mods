@@ -31167,5 +31167,96 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-41481063dd191840962c/optigui-chatanimation-freecam-attributefix-smooth-swapping-configmanager-tooltip.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-41481063dd191840962c/optigui-chatanimation-freecam-attributefix-smooth-swapping-configmanager-tooltip.2.uncmod"
   ]
+ },
+ {
+  "id": "e81f09f80c031491bc1b",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "ud57MLiP",
+   "PBs6hru1",
+   "JlOaVcRt",
+   "ttRU5elY"
+  ],
+  "at": 1798884979149,
+  "seconds": 427,
+  "mods": [
+   {
+    "project": "2Ok6dkOD",
+    "slug": "bactromod",
+    "name": "BactroMod",
+    "summary": "Fullbright, low fire, low shield, item scaling, no fog, no pumpkin blur and more all in one mod!",
+    "icon": "https://cdn.modrinth.com/data/2Ok6dkOD/dcf98a7493e9bf1fced4100b3dc1b8c91b1bb04e.png",
+    "downloads": 2906747,
+    "version": "4.5",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/Bactrosaurus/bactromod",
+    "fabric": "bactromod",
+    "authors": [
+     "Bactrosaurus"
+    ],
+    "about": "A lightweight client-side mod with useful visual and gameplay tweaks.",
+    "page": "https://modrinth.com/mod/bactromod",
+    "issues": "https://github.com/Bactrosaurus/bactromod/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "xv94TkTM",
+    "slug": "controlling",
+    "name": "Controlling",
+    "summary": "Adds a search bar to the Key-Bindings menu",
+    "icon": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp",
+    "downloads": 45982254,
+    "version": "26.4.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/Controlling",
+    "fabric": "controlling",
+    "authors": [
+     "Jaredlll08"
+    ],
+    "about": "Adds the ability to search for keybinds using their name in the KeyBinding menu, this allows players to easily find a key binding in the menu.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/controlling",
+    "issues": "https://github.com/jaredlll08/controlling/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "fuuu3xnx",
+    "slug": "searchables",
+    "name": "Searchables",
+    "icon": "https://cdn.modrinth.com/data/fuuu3xnx/206971d54b37b30a2e728b1c194f7f096963d05a_96.webp",
+    "version": "1.0.1",
+    "license": "MIT",
+    "source": "https://github.com/jaredlll08/searchables",
+    "fabric": "searchables",
+    "authors": [
+     "Jaredlll08"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 14406294,
+  "sha256": "749188178c2eec42df050a0d00233a8b91c2863b9816a0f31f3d44dcd3d2f460",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-e81f09f80c031491bc1b/bactromod-controlling.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c11b82120f9d454252a78ccf80f64729b1559487/bactromod-controlling.uncmod"
  }
 ]
