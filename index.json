@@ -26493,5 +26493,64 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-6a8c5515d2d935a9cbb9/chat-heads-tooltip-scroll.uncmod"
   ],
   "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/d6740a2d1b28a445b360aa3a1bc8addab4bcfb75/chat-heads-tooltip-scroll.uncmod"
+ },
+ {
+  "id": "7e049ed36859d485ad3e",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "8CDZT4bq",
+   "3n2ZcTRx",
+   "PBs6hru1",
+   "only:wySVd6d8"
+  ],
+  "at": 1798863881549,
+  "seconds": 824,
+  "mods": [
+   {
+    "project": "wySVd6d8",
+    "slug": "tooltip-scroll",
+    "name": "Tooltip Scroll",
+    "summary": "The premier Fabric mod that allows you to move/scroll tooltips.",
+    "icon": "https://cdn.modrinth.com/data/wySVd6d8/e410db2a8ad103ba6d7d16602f7747424fcbb530.png",
+    "downloads": 3911737,
+    "version": "1.6.0+26.4",
+    "license": "MIT",
+    "source": "https://github.com/Provismet/Tooltip-Scroll-Fabric",
+    "fabric": "tooltipscroll",
+    "authors": [
+     "Provismet"
+    ],
+    "about": "Allows the tooltip GUI to be moved with the scrollwheel or configurable keys.",
+    "page": "https://github.com/Provismet/Tooltip-Scroll-Fabric",
+    "issues": "https://github.com/Provismet/Tooltip-Scroll-Fabric/issues",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "only": "6a8c5515d2d935a9cbb9",
+  "size": 13731879,
+  "sha256": "762f3674998e37fe7ea92445cecdd1bf7558e2640eb4a776e34cc3f671ce9577",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-7e049ed36859d485ad3e/tooltip-scroll.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/3466bc820d83117e1a730b64b5cbf01467a110bf/tooltip-scroll.uncmod"
  }
 ]
