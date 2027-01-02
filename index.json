@@ -24552,5 +24552,110 @@
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-37879be12cf332c904d1/veinminer-veinminer-client-mouse-tweaks-clumps-toms-storage-enhancedvisuals.1.uncmod",
    "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-37879be12cf332c904d1/veinminer-veinminer-client-mouse-tweaks-clumps-toms-storage-enhancedvisuals.2.uncmod"
   ]
+ },
+ {
+  "id": "f0c62773f534cf5e01f4",
+  "base": "949c34240cb11e44",
+  "versions": [
+   "pzdze2tj",
+   "PBs6hru1",
+   "p2BbfNB8",
+   "8NK9x1R9",
+   "5gm6MHc3"
+  ],
+  "at": 1798856018757,
+  "seconds": 884,
+  "mods": [
+   {
+    "project": "aC3cM3Vq",
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "summary": "Enhances inventory management by adding various functions to the mouse buttons. ",
+    "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+    "downloads": 69553707,
+    "version": "26.4-2.32-fabric",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/YaLTeR/MouseTweaks",
+    "fabric": "mousetweaks",
+    "authors": [
+     "Ivan Molodetskikh (YaLTeR)"
+    ],
+    "about": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "issues": "https://github.com/YaLTeR/MouseTweaks/issues",
+    "clientOnly": true,
+    "needs": []
+   },
+   {
+    "project": "dxa0Bm8m",
+    "slug": "veinminer-client",
+    "name": "VeinMiner Hotkey",
+    "summary": "Veinminer Addon - Use a hotkey to veinmine with a dynamic crosshair & block highlighting",
+    "icon": "https://cdn.modrinth.com/data/dxa0Bm8m/3cfaaf9dcd74090bf78a03650ee43bf864d21ea5_96.webp",
+    "downloads": 90965906,
+    "version": "2.14.1",
+    "license": "LGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer_client",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ],
+    "about": "Client addon for Veinminer to add a hotkey and veinmining preview",
+    "page": "https://modrinth.com/mod/veinminer",
+    "issues": "https://dc.mutils.net/",
+    "clientOnly": true,
+    "needs": []
+   }
+  ],
+  "libraries": [
+   {
+    "project": "P7dR8mSH",
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+    "version": "0.170.1+26.4.1",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-api",
+    "fabric": "fabric-api",
+    "authors": [
+     "FabricMC"
+    ]
+   },
+   {
+    "project": "OhduvhIc",
+    "slug": "veinminer",
+    "name": "VeinMiner",
+    "icon": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
+    "version": "2.14.1",
+    "license": "AGPL-3.0-only",
+    "source": "https://github.com/MiraculixxT/Veinminer",
+    "fabric": "veinminer",
+    "authors": [
+     "Miraculixx, Max Bossing"
+    ]
+   },
+   {
+    "project": "Ha28R6CL",
+    "slug": "fabric-language-kotlin",
+    "name": "Fabric Language Kotlin",
+    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+    "version": "1.14.4+kotlin.2.5.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FabricMC/fabric-language-kotlin/",
+    "fabric": "fabric-language-kotlin",
+    "authors": [
+     "FabricMC"
+    ]
+   }
+  ],
+  "world": false,
+  "leftOut": 0,
+  "room": 59,
+  "size": 15060143,
+  "sha256": "970a5cdeb04b6a86fc04b5b418a264caaf321aaf51820a528cba740459f869ea",
+  "files": [
+   "https://cdn.jsdelivr.net/gh/sealiee11/uncrafted-mods@p-f0c62773f534cf5e01f4/mouse-tweaks-veinminer-client.uncmod"
+  ],
+  "url": "https://raw.githubusercontent.com/sealiee11/uncrafted-mods/c42b2b1b9de232534e2ac14f67385c3da39355d2/mouse-tweaks-veinminer-client.uncmod"
  }
 ]
